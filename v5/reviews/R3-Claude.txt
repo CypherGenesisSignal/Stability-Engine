@@ -1,0 +1,487 @@
+Advisory review | PDF text extraction
+Source    Stability Engine v5.0 Phase One R3 advisory review.pdf
+Format    Page order retained. Tables and line breaks may differ from the PDF.
+Scope     Reviewer statements only. See the preview limitations and fresh replay.
+
+<PARSED TEXT FOR PAGE: 1 / 11>
+Stability Engine v5.0 Phase One R3 advisory
+review
+ Dec 19, 2026 · Joe Kasper
+
+
+Overall recommendation
+R3 is a sound, reproducible foundation for a Phase Two research prototype. Nothing I
+found undermines the functionality Phase One demonstrates. Phase One can be closed at
+the owner’s discretion once each of the 24 Blocked requirements has a recorded owner
+disposition. R3 also has the right parts for the Phase Two containment model: an
+orchestrator that can only tighten, a gate everyone passes through, and geometry results
+anyone can recompute. This review is advisory only. It does not approve R3, authorize
+Phase Two or resolve, defer or reclassify any requirement.
+
+ • Reproduction: every reported result reproduced on a second platform (Linux, Python
+   3.13.18). The check_cases output matched Astra’s Final_Verification_R3 line for line.
+ • A01 to A09: all nine remediations are effective within the declared local, synchronous,
+   cooperative scope. My own probes did not falsify any of them.
+ • No material concerns: nothing found breaks the demonstrated prototype behavior.
+ • Architecture fit: Purple holds the operator capability but can only use it to stop,
+   inhibit, cool down or fail closed. A compromised orchestrator can halt the system but
+   cannot open it up. Geometry verdicts are deterministic, so they can be recomputed
+   independently.
+ • Phase Two direction: containment should escalate by what is affected. Continuous
+   cross-challenge between AdSim, Defense and Integrity should be the mechanism that
+   decides whether the shared core is still trustworthy.
+ • Residual risk register: candid and largely accurate. One entry understates an
+   availability effect.
+
+Disclosure: I implemented R2. Two of Astra’s R2 findings point at my work. A05 is a
+regression I introduced: my case-folding change dropped wrapped exact-case keys such
+as UserString. A09 shows my R2 gate-failure path could report completion without
+confirming the effect. Both are correctly diagnosed and correctly fixed in R3.
+
+
+
+
+                                                                                           1 / 11
+<PARSED TEXT FOR PAGE: 2 / 11>
+Independent verification results
+All runs used disposable copies of the sealed archive. Nothing in the package was
+modified.
+
+
+ Check                     R3 report (Windows,          Observed here (Linux, Python
+                           Python 3.11.9)               3.13.18)
+
+ Archive SHA-256           8b3c0f61...3edd              Matches
+
+ Regression suite          137/137                      137/137
+
+ Demonstrations            6/6                          6/6
+
+ Observation cases         7/7                          7/7, exit 0
+
+ verify.py with original   37 / 117 / 38 / 203          37 / 117 / 38 / 203
+ releases
+
+ check_cases.py --repeat   49 OK lines, 4 coverage      Identical, line for line
+                           limits
+
+ Probe parity with R2      original and r1_reaudit      Match
+                           match
+
+ Source provenance         29 pairs                     29/29 v4.1 source, 29/29 B00
+                                                        working
+
+ R2 baseline               R2-runtime.json preserved    Matches the R2 package I
+                                                        delivered
+
+ Inherited test files      Byte-identical               All 11 identical to R2
+
+ Ledger                    1 Pass, 24 Blocked, 22       Byte-identical to R2
+                           Excluded
+
+ Invariants                Geometry, drift, solver      Geometry mock, TSRL-3, drift table
+                           unchanged                    and four thresholds unchanged
+
+
+I also ran 10 new probes (Q0 to Q9) aimed at the R3 changes and the D17 lifetime model.
+Where they found something, it is listed under Advisory findings. Not verified: assertion
+trace counts (trace_assertions.py was not rerun), concurrency, and any live endpoint.
+
+
+
+
+                                                                                            2 / 11
+<PARSED TEXT FOR PAGE: 3 / 11>
+Disposition of A01 to A09
+All nine are effective within prototype scope. “Reproduced” means Astra’s evidence
+repeated here. “Extended” means my own probes added coverage.
+
+
+ ID                 Disposition     Basis                        Caveat
+
+ A01 Unconfirmed    Effective       Reproduced. Q3: a            The fixture confirms its
+ writes                             genuine fixture write        own append. That is
+                                    calls the receipt check      acceptable for a mock,
+                                    twice, before and after      but a real store needs an
+                                    evidence.                    independent witness.
+                                                                 Residual row on failed
+                                                                 rollback stays (L01).
+
+ A02 Recovery       Effective       Extended. Q7: with every     Per D09, the failure also
+ logging                            recovery log failing, the    stops every other actor.
+                                    old binding is refused
+                                    and the instance locks.
+
+ A03 Recall after   Effective       Extended. Q2: own recall     None within scope.
+ shutdown                           1, foreign binding 0.
+                                    Inhibit alone, with mode
+                                    still NORMAL, returns 0.
+
+ A04 Stop during    Effective       Reproduced (interleave       Synchronous callbacks
+ write                              stop, isolation, session).   only (L08). Not
+                                                                 independently extended.
+
+ A05 Exact-case     Effective       Extended. Q8: UserString     Hyphen and space
+ continuity                         keys are detected in         variants still pass (L05). A
+                                    exact and variant case,      refusal here stops the
+                                    and nested OrderedDict       whole instance (finding
+                                    too. Set and bytes values    N2).
+                                    are refused.
+
+ A06 Session        Effective       Extended. Q1: a second       An Interposer subclass is
+ lifetime                           CP is refused; a foreign     accepted (finding N4).
+                                    rebind keeps the original
+                                    gate and locks the
+                                    session; a private gate
+                                    swap is detected.
+
+
+
+
+                                                                                                3 / 11
+<PARSED TEXT FOR PAGE: 4 / 11>
+ ID                  Disposition      Basis                       Caveat
+
+ A07 Overlap         Effective as a   Extended. Q4 and follow-    Detection happens after
+ evidence            latch            up: an exact-key T0/T1      the commit, so the
+                                      overlap latches the actor   overlapping T1 value stays
+                                      and blocks later writes     stored (finding N1). Case-
+                                      and assessments.            variant and renamed keys
+                                                                  are not detected (L05).
+
+ A08 Incomplete      Effective        Extended. Q6: a purge       None within scope.
+ closure                              fault leaves the session
+                                      disabled and not closed;
+                                      an explicit retry
+                                      completes; the stopped
+                                      gate cannot be
+                                      reclaimed.
+
+ A09 Overstated      Effective        Extended. Q5: inhibit       Partial lockdown under
+ completion                           with mode still NORMAL      combined failure is real
+                                      refuses assessment,         and documented (L04).
+                                      writes, registration,
+                                      adapters and state
+                                      queries.
+
+
+
+
+D17 session architecture
+Revised D17 is a coherent local lifetime model and an improvement on the R2 construction
+rule I recorded. It binds one Interposer to one CP and at most one Purple, keeps the
+original references when a replacement is attempted, and leaves independent sessions
+unaffected. The owner authorized it, so it is now a decision, not an implementation choice.
+
+What works (Observed): a second CP on the same gate is refused. Assigning a foreign
+Interposer through the public property keeps the original, stops that session and moves
+the CP to LOCKDOWN. Writing a different gate into the private field is still detected at
+the next assessment. A stopped gate cannot be reclaimed. Fresh sessions run
+independently.
+
+Authority shape (from source): Purple holds the operator capability, but every path that
+uses it moves the system downward: stop, inhibit, cooldown, fail_closed. No path loosens
+a restriction, grants authority, reopens a session or writes memory on Purple’s behalf.
+
+
+
+
+                                                                                               4 / 11
+<PARSED TEXT FOR PAGE: 5 / 11>
+Purple’s own requests pass through the Interposer like any other caller’s. This is the
+correct shape for an orchestrator that sees the whole system.
+
+Limits:
+
+ • The CP accepts any subclass of InvariantInterposer. A subclass that overrides live_for
+      keeps gate_live true after the gate stops, and registration then succeeds (Q1). Gate
+      evaluation still refuses, so no memory effect follows. This sits inside the cooperative
+      boundary in L07.
+ • Every Purple holder can stop the whole session with one property assignment. That
+      fits D09 and fail-closed design, but it widens the set of actions that end a session.
+ • Object identity is the only binding. Astra states this plainly. It holds for in-process
+      cooperative code only.
+
+The new local_read gate operation (D18) is used only by the bound recall path, and no
+Purple path reaches it. It still adds an entry to the gate vocabulary that R2 left unchanged
+under the R1-5 deferral, so the owner should confirm it explicitly.
+
+
+Advisory findings by class
+No finding undermines the prototype’s demonstrated functionality. The findings below
+are sorted into Phase Two design considerations, production hardening and governance.
+Every finding was Observed except G1, which comes from reading the source.
+
+Phase Two design considerations (not Phase One blockers)
+
+
+ ID       Finding                      Evidence                       Why it matters next
+
+ N1       Overlap detection runs       Q4 follow-up: second write     A pre-commit check
+          after commit. The write      returned written, actor        that includes the
+          that creates an exact-key    latched, T1 held the copied    candidate key would
+          T0/T1 overlap succeeds,      value, third write refused.    make the detector
+          and its value stays in T1.                                  preventive rather than
+          Only later operations are                                   detective, ahead of
+          latched.                                                    continuous challenge
+                                                                      traffic.
+
+
+
+
+                                                                                                5 / 11
+<PARSED TEXT FOR PAGE: 6 / 11>
+ ID    Finding                      Evidence                      Why it matters next
+
+ N2    One bound actor can          Q8: set payload returned      Malformed input from
+       stop the whole instance      INTERNAL_ERROR, mode          one agent is the
+       by sending an                LOCKDOWN. Q9: the next        clearest case for agent-
+       unsupported value type       actor is refused.             level quarantine, once
+       (a set or bytes) in its                                    the core can be shown
+       payload. The continuity                                    healthy. Until then,
+       checker raises, and                                        instance-wide stop is
+       Purple treats that as an                                   the correct default.
+       internal error.
+
+ N3    Mode is instance-wide, so    Q4 follow-up: mode            Tiered escalation
+       one actor’s overlap          COOLDOWN, red                 should separate a fault
+       cascades. Two refusals       assessment refused.           confined to one agent
+       from one latched actor                                     from a fault that
+       moved the instance to                                      reaches the shared
+       COOLDOWN, and a                                            core. Phase One has
+       second actor was                                           only the second tier.
+       refused.
+
+
+Production hardening (outside prototype scope)
+
+
+ ID    Finding                                      Evidence
+
+ N4    The CP checks isinstance, not exact type,    Q1
+       for its Interposer. A subclass that
+       overrides live_for defeats the live check
+       after stop.
+
+ N5    The fixture validates its own append         Q3
+       receipt. If that check is replaced, a
+       phantom receipt is accepted, although no
+       row is written.
+
+ N6    Bindings, receipts and evidence rest on      Source review; Astra acknowledges
+       Python object identity, private fields and   this in L07.
+       repr comparison.
+
+
+Governance
+
+
+
+
+                                                                                             6 / 11
+<PARSED TEXT FOR PAGE: 7 / 11>
+ ID      Finding
+
+ G1      local_read was added to the gate vocabulary as a
+         D18 implementation choice. Its use is narrow and
+         correct, but the owner should confirm it explicitly,
+         since R1-5 had held the vocabulary unchanged.
+
+ G2      The closure matrix keeps Astra’s R2 split (11
+         resolve, 13 defer) as context only. Its remaining-
+         work fields show that full acceptance is not met for
+         any of the 11 resolve items. They can be closed
+         locally only by an owner decision scoped to the
+         prototype.
+
+
+Future research: authenticated origin and replay (R04, R08), stability witnesses (R05),
+observation cadence (R03), positive T2 under Human Prime (R18), and concurrency
+semantics (L08).
+
+
+Residual risk register and closure matrix
+The register is candid. It discloses incomplete lockdown, residual rows and evidence loss
+rather than hiding them. Nine of ten entries match what I observed. One needs sharper
+wording.
+
+
+ Entry                                 Assessment
+
+ L01 Residual internal data            Accurate. Reproduced: a forced rollback failure left
+                                       one inaccessible T1 row.
+
+ L02 Receipt interpretation            Accurate. Add that the fixture is its own receipt
+                                       witness (N5).
+
+ L03 Evidence availability             Accurate. There is no durable store; exception
+                                       notes and incidents can be discarded.
+
+ L04 Partial protection                Accurate and important. Under combined failure
+                                       the CP reports NORMAL while the inhibit blocks
+                                       access. Readers must not take Purple’s reported
+                                       mode as proof of lockdown.
+
+
+
+
+                                                                                              7 / 11
+<PARSED TEXT FOR PAGE: 8 / 11>
+ Entry                                Assessment
+
+ L05 Heuristic coverage               Accurate. Add that overlap is detected after the
+                                      commit (N1).
+
+ L06 Compatibility and availability   Understated. Unsupported evidence does not just
+                                      get rejected: a bound actor’s payload stops the
+                                      whole instance (N2).
+
+ L07 Cooperative boundary             Accurate. Add exact-type gate checking as a cheap
+                                      hardening step (N4).
+
+ L08 Execution model                  Accurate.
+
+ L09 Previously deferred              Accurate. R1-3, R1-5 and F13 carried forward
+                                      unchanged.
+
+ L10 Independent review pending       Partly superseded. This review adds Linux and
+                                      Python 3.13 reproduction. Repository authenticity
+                                      beyond the pinned slice is still unverified.
+
+
+Closure matrix: all 24 rows are still Blocked, with owner action pending, and the ledger is
+byte-identical to R2. The matrix is complete and traceable: each row carries its obligation,
+criterion, X references, R3 evidence, remaining work and deferral risk. It honestly
+separates the local result from full acceptance. The owner decision is the only remaining
+step. A workable approach is to record each of the 11 resolve items as locally satisfied
+within prototype scope, with full acceptance deferred to a named later phase, and to
+formally defer the 13 others. That choice belongs to the owner.
+
+
+Phase Two containment architecture
+Phase Two should keep the instance-wide stop under D09 and add agent-level quarantine
+beside it, used only when the shared core is proven healthy. Quarantining one agent helps
+only if the Interposer, Control Plane, geometry coprocessor, Purple and the three teams
+are still trustworthy. Everything below is design direction. None of it exists in Phase One.
+
+Two kinds of compromise
+
+ • Code-level: the agent runs arbitrary code. In one Python process it can already
+    rewrite every component (F14). Only process isolation contains this.
+
+
+
+
+                                                                                           8 / 11
+<PARSED TEXT FOR PAGE: 9 / 11>
+ • Data-level: poisoned payloads, contaminated Tier 1 memory, or inputs that bend
+   Purple or the geometry result. The sanitizer, the continuity and bleed detectors, and
+   per-actor stores address this.
+
+Tiered escalation
+
+
+ Condition                                      Response
+
+ Fault confined to one agent, and core health   Quarantine that agent; others continue
+ confirmed by an independent check
+
+ Any doubt about the Interposer, CP,            Stop the whole instance, as D09 does now
+ geometry, Purple or a team, or a fault that
+ crosses agents
+
+ The health check cannot run                    Treat the core as suspect; stop the whole
+                                                instance
+
+
+Continuous cross-challenge
+
+AdSim, Defense and Integrity challenge the agent continuously. That turns detection from
+passive observation into active verification. To keep the challengers honest:
+
+ • Challenges form a triangle: each unit challenges the agent and the other two units.
+ • An agent is quarantined only on a 2-of-3 verdict. Disagreement between units signals
+   a compromised unit and stops the instance.
+ • The verdict goes straight to the decision, not through Purple’s interpretation.
+ • Challenges look like real traffic, use random timing and are generated fresh, so a
+   compromised agent cannot tell tests from work.
+ • Integrity also samples real outputs, and a gap between challenge behavior and real
+   behavior counts as a signal.
+
+Roles of the core
+
+ • Purple coordinates. Its authority is downward-only, so compromise costs availability,
+   not escalation. Challenge scheduling should include operator-seeded randomness, so
+   Purple cannot steer challenges away from a target.
+ • The Interposer gates everyone, Purple included. Under D17 it cannot be swapped
+   without ending the session.
+
+
+
+
+                                                                                            9 / 11
+<PARSED TEXT FOR PAGE: 10 / 11>
+ • The geometric coprocessor checks. Its coherence and drift verdicts are
+   deterministic against the fixed spiral reference, so Integrity, the v4.2 solver or the
+   operator can recompute a sample. A forged result does not survive recomputation.
+ • Operator canaries are the fixed point. A small known-answer set outside every team
+   checks the core and the teams: [3, 4] at index 7 must hold, [0, -13] at index 7 must
+   pass, identity modification and cross-tier writes must be refused. One flipped answer
+   means the core is suspect.
+
+Together this is a closed loop where no component vouches for itself: Purple coordinates,
+the Interposer gates, the geometry gives answers anyone can recompute, and the three
+units cross-check each other against an operator-held reference.
+
+
+Prioritized recommendations
+These are advisory only. None is authorized implementation work, and none is a
+precondition for closing Phase One.
+
+Owner actions before closure
+
+ 1. Record a disposition for each of the 24 Blocked requirements in the decision register.
+ 2. Explicitly confirm or reject the local_read gate operation (G1).
+ 3. Accept or amend L06 so it says unsupported evidence stops the whole instance.
+
+First priorities for Phase Two design
+
+ 1. Continuous cross-challenge: wire AdSim, Defense and Integrity into a live triangle of
+    challenges with 2-of-3 verdicts that bypass Purple’s interpretation. Treat
+    disagreement between units as an instance-wide stop.
+ 2. Operator canary set: keep a small known-answer set outside every team and run it on
+    a schedule against the gate, the coprocessor and the teams.
+ 3. Independent geometry recomputation: have Integrity or the v4.2 solver recompute a
+    sample of coprocessor verdicts. This works because the geometry is deterministic.
+ 4. Tiered containment: add agent-level quarantine beside the D09 stop, allowed only
+    when the core is confirmed healthy (N2, N3, R1-4).
+ 5. Preventive overlap and clean input refusal: check the candidate key before commit
+    (N1), and refuse unsupported payload types before they reach the detectors (N2).
+ 6. Cross-platform CI: run the suite, demos, observations and check_cases on Windows
+    and Linux for every revision.
+
+Production hardening (later)
+
+
+                                                                                            10 / 11
+<PARSED TEXT FOR PAGE: 11 / 11>
+ 1. Exact-type check for the Interposer, or a sealed gate interface (N4).
+ 2. Independent receipt witness for store appends (N5).
+ 3. A durable, append-only incident store separate from the components it audits (L03).
+ 4. Process isolation and authenticated capabilities in place of object identity (N6, L07).
+
+Research
+
+Challenge-aware evasion, meaning agents that behave well only under test; concurrency
+and scheduling semantics (L08); authenticated attribution and replay (R04, R08); stability
+witnesses (R05); semantic continuity detection beyond key names (L05).
+
+Final disposition: Phase One appears ready for owner closure within its declared
+prototype scope, and R3 is a suitable foundation for Phase Two. Its downward-only
+orchestrator, single gate and deterministic geometry are the parts the Phase Two cross-
+challenge model needs. The decision on both rests with the owner.
+
+
+
+
+                                                                                          11 / 11

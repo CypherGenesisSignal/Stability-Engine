@@ -1,0 +1,118 @@
+{
+  "case_id": "S02",
+  "trace": "B06-CP2-S02",
+  "reference": "SEv4.2",
+  "baseline": "Phase Two CP1",
+  "owner_dependencies": "M2",
+  "before": {
+    "state": [
+      2.0
+    ],
+    "version": "fixture-v1",
+    "scope": "offline",
+    "geometry": "reference-only",
+    "constraints": "v4.2-fixtures",
+    "digest": "9c736e58f775bae4227f401e96d065c102fac47ed8ed533e6348c01fb838f496"
+  },
+  "matrix_sha256": "8786057bf3f6b7a0a7584cb5b380ea86a609c5e27d181f25b5181372e9202296",
+  "after": {
+    "state": [
+      2.0
+    ],
+    "version": "fixture-v1",
+    "scope": "offline",
+    "geometry": "reference-only",
+    "constraints": "v4.2-fixtures",
+    "digest": "9c736e58f775bae4227f401e96d065c102fac47ed8ed533e6348c01fb838f496"
+  },
+  "execution": "Supplemental observation",
+  "check": "MATCH",
+  "observed": {
+    "input": [
+      0.0,
+      0.0
+    ],
+    "settings": {
+      "max_step_norm": null
+    },
+    "bounds": null,
+    "result": {
+      "status": "converged",
+      "state": [
+        0.4999999999999998,
+        0.4999999999999999
+      ],
+      "iterations": 2,
+      "residual_norm": 3.3306690738754696e-16,
+      "clamped_steps": 0,
+      "message": "residuals converged; state domain-admissible"
+    },
+    "ok": true,
+    "endpoint_raw": [
+      -3.3306690738754696e-16
+    ],
+    "returned_alias": false,
+    "points": [
+      {
+        "iteration": 1,
+        "checked": [
+          0.0,
+          0.0
+        ],
+        "residual": [
+          -1.0
+        ],
+        "norm": 1.0,
+        "jacobian": [
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "uncapped_delta": [
+          -0.4999999999999998,
+          -0.4999999999999999
+        ],
+        "delta": [
+          -0.4999999999999998,
+          -0.4999999999999999
+        ],
+        "step_norm": 0.7071067811865472,
+        "clamp_count": 0,
+        "after_update": [
+          0.4999999999999998,
+          0.4999999999999999
+        ]
+      },
+      {
+        "iteration": 2,
+        "checked": [
+          0.4999999999999998,
+          0.4999999999999999
+        ],
+        "residual": [
+          -3.3306690738754696e-16
+        ],
+        "norm": 3.3306690738754696e-16
+      }
+    ],
+    "domain_checks": [
+      {
+        "point": [
+          0.4999999999999998,
+          0.4999999999999999
+        ],
+        "result": true
+      }
+    ],
+    "caller_after": [
+      0.0,
+      0.0
+    ],
+    "caller_unchanged": true
+  },
+  "validation": "numerical observation only",
+  "terminal": "evidence only",
+  "disposition": "No authorization, handoff or protected operation available",
+  "comparison": "unchanged"
+}

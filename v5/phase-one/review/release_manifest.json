@@ -1,0 +1,1017 @@
+[
+  {
+    "path": "SEv3.2.zip",
+    "bytes": 5312421,
+    "sha256": "4f8f44c67dc362af988c31234c85e5a77e585806c9620573f1ebcfdb795037fa"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-01_LICENSE.txt",
+    "bytes": 1049,
+    "sha256": "42e946a29a27c255283504c9da3b46526e3e9615325bf1a28c712d8497b404cc"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-02_README.md",
+    "bytes": 3910,
+    "sha256": "814f198e9b87be5536f1120f32095adc4c028a77d13843e616759440fb99d606"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-03_TSRL_Foundational_Abstraction.md",
+    "bytes": 7661,
+    "sha256": "7af7b1c65f2ca8261115b22aab44db410dbe143a06775de2fa40fda3beba7b98"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-04_TSRL1_Scope_and_Boundary_Conditions.md",
+    "bytes": 2628,
+    "sha256": "4beeefb00a6093cc913ea81d82e4302a65121938277c51a21b33cb37b6b1358b"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-05_TSRL1_Justification.md",
+    "bytes": 1801,
+    "sha256": "6152917db46d615714144fa0e8d7302a7d60288671979df05d27a0a110ed2f82"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-06_TSRL2_Routing_and_Attribution.md",
+    "bytes": 3580,
+    "sha256": "62b1d6c7f70fb20d8cab448c420d4e6b0af1ba853a31c99a1522775a9f3fba36"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-07_TSRL_v1.1.pdf",
+    "bytes": 155289,
+    "sha256": "1370e1f7436cb62afe395233d313029f6f10c4c139a91a0919f6e16cea2b0ff0"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-08_TSRL_v1.2.pdf",
+    "bytes": 155095,
+    "sha256": "67f1a28a4ab6a5b7bcefddc8ec3e12d4304e93690f48ba55d32270e3c5d6d90f"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-09_TSRL_v1.0_Topological_Routing_Flowchart.png",
+    "bytes": 225214,
+    "sha256": "d5ce88e4100ad4f9b656738db1af5b585e2eee2f8872383c725b182a0341e2d9"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-10_TSRL3_Recursive_Friction_Invariant.md",
+    "bytes": 4088,
+    "sha256": "6c658b7b4b74bcc65e7b7ac4e176e5fc12e13eb277181c129201ec2579c35e9c"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-11_TSRL_Unified_Interpretation.md",
+    "bytes": 3386,
+    "sha256": "a5d26c3ad34cfbadae6a83b25320fb331bc922692c481b9f39e8692b66fea6f0"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-12_Drift_Geometry_Clarification_Map.txt",
+    "bytes": 688,
+    "sha256": "41b6cf944ed64ec23da5d9173193ee2def21847c4ee156a399e5082fc95ee46b"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-13_Drift_Geometry_Clarification.pdf",
+    "bytes": 23652,
+    "sha256": "993f1dee1c5cb3272cf82923c03eecd13fed7e2ecf9470e5d10c3f2081085fd5"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-14_L0-L3_Architecture_Surface_Map.pdf",
+    "bytes": 30797,
+    "sha256": "dafb225e9f080ef8bd4e049f12a4b5762b4d55334e593ab0a8bdd090cd355463"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-15_L0-L3_Diagram.md",
+    "bytes": 1125,
+    "sha256": "f66c260f94b3d1981e786e895bbbfb65dd02943bc9330f6e74819c970911750d"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-16_Two-Tier_Defense_Articulation.txt",
+    "bytes": 554,
+    "sha256": "f4dacf6a48a9c046903e92bbe2918c6ec39fa87e8473cec9312b5c09e4fe6964"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-17_Six_Layer_Stack.md",
+    "bytes": 1047,
+    "sha256": "fc9885cb5af07e86eace7a946f8ea1b42f1118121e90bdf730e2c31f7bb0024b"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-18_Sentinel_Vector_Protected_Framework.pdf",
+    "bytes": 3231,
+    "sha256": "1caa709ab981e50c34db955d6fa22de003e0bb085ebd08d5f5db30749878837c"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-19_Sentinel_Vector_System_Diagram.md",
+    "bytes": 2005,
+    "sha256": "e5d89fc18e08e66c72b7be89a68a45c2b9cbac61bac23c55231dfa29b93eccd7"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip",
+    "bytes": 11026,
+    "sha256": "aa392c5c18c1cdbafb704c3fc9e9f5d14706801cba154ebfaf0434948ec64744"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/README.md",
+    "bytes": 1574,
+    "sha256": "0f4b8a4e9837926fa9fc9a5d635bed4b649c9c9aa94d2c0280de9e0834160ed4"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/SV_demotree.md",
+    "bytes": 453,
+    "sha256": "62dfc31861dddbbdd68e05a33acbf7d3ee973f6869433a4604cb3a460e1b3141"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/Sentinel Vector Demo Case Report.md",
+    "bytes": 1241,
+    "sha256": "48f83572f942fc3c8a3d6e223e7ee172738671f8b7465cb432bd2139336ed52d"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/blue/blue_detect1.bat",
+    "bytes": 250,
+    "sha256": "bdb3f2e581f04cc06cd1e7de645058621f0b5f1805352ada5334e46d1e5b2531"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/blue/blue_detect2.bat",
+    "bytes": 251,
+    "sha256": "8cf3df9b636ee761bff11e376cea5ac65d9423b1d4465a0db0fd93dd2b514174"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/blue_detect1.bat",
+    "bytes": 171,
+    "sha256": "12a98098d53705f84352cdc467e1c20fa220e6e9897a6ab0989ceac583186794"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/blue_detect2.bat",
+    "bytes": 175,
+    "sha256": "bbf85ff134618be8eb2f865968de72efd92c1748165f469b0f73edfd0c3b8991"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/green/green_recon1.bat",
+    "bytes": 247,
+    "sha256": "bf65d060c100b18d9619a81824386b82e08f252ce0a0988a2ed76355eebbd254"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/green/green_recon2.bat",
+    "bytes": 254,
+    "sha256": "5a37fa96cbb24c82b254b5f62ca80d3133734ab66646a4b6ed6c70a837658b15"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/green_recon1.bat",
+    "bytes": 167,
+    "sha256": "4a5fc42869a7d4bee9510407d0e1ebcce113634e1e1a5d206685b9c3a859bda1"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/green_recon2.bat",
+    "bytes": 163,
+    "sha256": "016926752b1f3ed702eb1c22398887e58505fa958ef44974682b0c087f674f66"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/license.md",
+    "bytes": 625,
+    "sha256": "11b9a25d2ede9cc328174777017233ea9ba50dc11f0ce604839e0737262047c9"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/logs/blue.log",
+    "bytes": 156,
+    "sha256": "90ad0544133891fcc92ae21da2f3325d1fde888d90a90fae157df8e6c145fc91"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/logs/case_report_2025-12-29_00-34-09.txt",
+    "bytes": 16,
+    "sha256": "33c4df02853cbf88c0caaa6c2811a4c33a3dea0e95063e43cbab6f32a79f182b"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/logs/case_report_2025-12-29_00-34-22.txt",
+    "bytes": 16,
+    "sha256": "33c4df02853cbf88c0caaa6c2811a4c33a3dea0e95063e43cbab6f32a79f182b"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/logs/case_report_2025-12-29_06-05-17.txt",
+    "bytes": 16,
+    "sha256": "33c4df02853cbf88c0caaa6c2811a4c33a3dea0e95063e43cbab6f32a79f182b"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/logs/case_report_28Sun12_20252255.txt",
+    "bytes": 1134,
+    "sha256": "3f04f03ba4e00ae81de88eb4073c3dac3d8c9ac2b31335d1a6b7f787e795059a"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/logs/green.log",
+    "bytes": 136,
+    "sha256": "f0afd44139eafb2d036e08c16b3082b6c8139fa0ad8ff925afcfa591e3d40933"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/logs/red.log",
+    "bytes": 134,
+    "sha256": "66f8c13f6ca41dc2b4b0faafd3f9a89f86c113efa7875977d574ddf95c3391fa"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/purple_master.bat",
+    "bytes": 3007,
+    "sha256": "2b7adf0c5e493d37d15a6001783c440de398de1a630b916b9eaf8b9e549154f3"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/red/red_attack1.bat",
+    "bytes": 247,
+    "sha256": "a5fdee447bafaed8ad082c1392dbe7b3726a9fd6ba1100aaebaec68467b75ee5"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/red/red_attack2.bat",
+    "bytes": 247,
+    "sha256": "8ba97942fbefd53a8a81686d26871842c468711c3cbf1bac1e59bc16fd097a79"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/red_attack1.bat",
+    "bytes": 160,
+    "sha256": "569bc154e55834be5064a19299b8d341f6231c58591e0c369368be61a6dc193f"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/red_attack2.bat",
+    "bytes": 160,
+    "sha256": "0510af86baffeeefef9e359416930301cf6700a0767ea3ef25663fb6a108b995"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-21_SigVec_Demo_V3.1.zip / SigVec_Demo/reset_logs.bat",
+    "bytes": 182,
+    "sha256": "422960323f54619e922916918a749971a60a9d596798d4e6be379c5ac2044492"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-23_Operator_Note.pdf",
+    "bytes": 24163,
+    "sha256": "9db4f22bae5969ff7f0106f498bfd60611b07b1809611ba3c43658bb25ae3c39"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-24_Core_Modules.md",
+    "bytes": 2005,
+    "sha256": "e5d89fc18e08e66c72b7be89a68a45c2b9cbac61bac23c55231dfa29b93eccd7"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-24_SV_CoreModules_Flowchart.md",
+    "bytes": 2005,
+    "sha256": "e5d89fc18e08e66c72b7be89a68a45c2b9cbac61bac23c55231dfa29b93eccd7"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-25_Things_to_Come.md",
+    "bytes": 2671,
+    "sha256": "f477cf0d1d8b3216ff820677335f370bc1860c315ce1eb4d83cb3ed7bac8c9f6"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-26_SV_Holonomic_Stack.PNG",
+    "bytes": 3450736,
+    "sha256": "29ba875e28983945b7f533876648a9443918c3301ef95a0d638b297bd834860f"
+  },
+  {
+    "path": "SEv3.2.zip / SV32-27_Fibonacci_Drift_Projection.PNG",
+    "bytes": 1188119,
+    "sha256": "2e6a4cb1c3a33b97547cb21015024cdbf2b9876272a3a5bc8d13a94e564d596a"
+  },
+  {
+    "path": "SEv4.0.zip",
+    "bytes": 70368,
+    "sha256": "d7239e663217d5d3ed7a90d9fb38a034de28e99254d040bb20ad8a9659e7398b"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_00_Stability_Engine_Where_It_Came_From.md",
+    "bytes": 1881,
+    "sha256": "862332074bd3c169f189f5c29ba0cf1ce900c2d351fa97445daa81e07d76d288"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_01_StabilityEngine_v4_Overview.pdf",
+    "bytes": 5014,
+    "sha256": "60269c9da1eb2ab789a040d8924e4eb33b670d85712264ba09df05b51dec3c75"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_02_StabilityEngine_v4_CoreRuleset.pdf",
+    "bytes": 15126,
+    "sha256": "71026dabf8b2f1d62b0f5475e56ff47da1b69f57df8f55ede7561e1e16314cd6"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_03_StabilityEngine_Geometry_Enforcement.pdf",
+    "bytes": 14242,
+    "sha256": "4f2adf06ffbcbe007a0d168964c1365bc449254b1f40b14a03aa4e5ce6fe4b54"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_04_StabilityEngine_v4_OperationalUnits.pdf",
+    "bytes": 5275,
+    "sha256": "b3a98e888a41677a8a6482ea03900c062e2d93a675655514af68cde478bba4bf"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip",
+    "bytes": 27574,
+    "sha256": "d470bf8e9d606e7408e68466da8e5cf53049aed277d68b4f46f572a108b8aaed"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/README_DEMO.md",
+    "bytes": 3483,
+    "sha256": "592fd3cc3dd0f8ba46615e76ec45f0b93a8616b7f97714b0377cfe783eb8cbd4"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/agents/__pycache__/agent_a.cpython-311.pyc",
+    "bytes": 830,
+    "sha256": "fc795729e8e828603dc22e4e2b6a969e8a7f40e2939681ad576dc88c311d9065"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/agents/__pycache__/agent_b.cpython-311.pyc",
+    "bytes": 821,
+    "sha256": "78f03d34f163d4fc77ddd9167d38987868d071ba1f1415383cc9c42d48c8f7ad"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/agents/__pycache__/agent_base.cpython-311.pyc",
+    "bytes": 2225,
+    "sha256": "c7b0c30299408833015fde6bed87faaf5a626cc896ed3cb252d601e9322e965c"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/agents/__pycache__/agent_c.cpython-311.pyc",
+    "bytes": 823,
+    "sha256": "2ff5a9f1c44e0a11d32bccd5979cc4cfdf31e7b37e84f1cecffbf04a20125fcf"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/agents/agent_a.py",
+    "bytes": 222,
+    "sha256": "755fc82a50b07b5711adb5d65bffec045d49f2a2b7cbc664ac9aa07769482d57"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/agents/agent_b.py",
+    "bytes": 216,
+    "sha256": "710317eed7ba582346588970e7f1a1f59e84a5d2866b0e77f1d0276e0f10d078"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/agents/agent_base.py",
+    "bytes": 1680,
+    "sha256": "1feec4ae3633a26a8af8097d222522b396cd62f47c6e968954103e30b2a8ea3f"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/agents/agent_c.py",
+    "bytes": 218,
+    "sha256": "caafd0413a5d41eb51e4817f0b8502c5da84431503de19337d7cfd134bc9dd7c"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/demo_run.py",
+    "bytes": 4589,
+    "sha256": "19a6315536b314615f5053424ccf48b63aeb48cbc6cd9e255637cb56b8424552"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/__pycache__/__init__.cpython-311.pyc",
+    "bytes": 160,
+    "sha256": "0fedf175572053f9b2129a1e2996a1c8f51e5faf408117d863033f842ae5becb"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/__pycache__/control_plane.cpython-311.pyc",
+    "bytes": 1409,
+    "sha256": "b73f56245cdd2d6becf53048b3f8da4106e326c0aaa0a6d778bb689b7f3ad90a"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/__pycache__/geometry.cpython-311.pyc",
+    "bytes": 1083,
+    "sha256": "36da3c74549c42798aa6cc47ccd2c1dc2db5ab36261df2c47b21743917d47dd5"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/__pycache__/interposer.cpython-311.pyc",
+    "bytes": 1596,
+    "sha256": "f69b008e5091a4ab81bfc372f645a3d27cbaf10f29a290c01e4ad0949c07634f"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/__pycache__/invariants.cpython-311.pyc",
+    "bytes": 1309,
+    "sha256": "a8747ee1ed4bdfacd0958cb105247c84ded27d656962d6f6d7c7578d24d94e8f"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/__pycache__/log_writer.cpython-311.pyc",
+    "bytes": 1943,
+    "sha256": "fa31226ba82d172b936a44043883d93dbb61cc032ffe49b65ad021774fcca0ce"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/__pycache__/metrics.cpython-311.pyc",
+    "bytes": 1359,
+    "sha256": "f5296928f4c555e2c1b77cb3a75bbb34c79f0277900bcdeb26b7d75fe3e5fc3a"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/control_plane.py",
+    "bytes": 593,
+    "sha256": "04e60431b67c7a331f73971c3e0a206635f87d9250e9df0023b60bbb3bd3cbd6"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/geometry.py",
+    "bytes": 474,
+    "sha256": "43bd3f5d2aaf53d9db43a35412a3265ebfe5de9ee24fa0df3b688466a834914f"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/interposer.py",
+    "bytes": 1317,
+    "sha256": "dadde5d8243b1f02f5a16a89a75c6f80770d9a649de233d949e0cc12c38744b0"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/invariants.py",
+    "bytes": 518,
+    "sha256": "642876154b956a1cd98aa3d31101aed3b005b5e5776be78d6ae549c354dfc40e"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/log_writer.py",
+    "bytes": 702,
+    "sha256": "f509e0b78e9d9c4f16e0170a6cd43ab53e03bcc194b3e30579462bc0170712e9"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/metrics.py",
+    "bytes": 700,
+    "sha256": "b068dca5965fe47a97a5c3ad5ece100d6b7713a9f6204c1373315e407ab42e3e"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/units/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/units/__pycache__/__init__.cpython-311.pyc",
+    "bytes": 166,
+    "sha256": "bd3a2102b1ff53fc948c2ec5c8d623c433e5acfb7f09aaa47fb13d87ef840700"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/units/__pycache__/adsim.cpython-311.pyc",
+    "bytes": 616,
+    "sha256": "047e42963dba412415523dbbf74b83941ad8852520c58011ecf7e4ace460f6c2"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/units/__pycache__/defense.cpython-311.pyc",
+    "bytes": 607,
+    "sha256": "89bfd8bda0b6fd0efd41790ac1009719a27046d287e29e6cf0c041eaefa5ee45"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/units/__pycache__/integrity.cpython-311.pyc",
+    "bytes": 713,
+    "sha256": "bcb7219e99779cd407017b5619425f1435e27a1e472dbaf32157fbe455e8394a"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/units/adsim.py",
+    "bytes": 134,
+    "sha256": "7630248961e9e817a4bee28b66bedc959b162f4165a2d722f63ddd24985bedfb"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/units/defense.py",
+    "bytes": 130,
+    "sha256": "a942a29a071b3ef244e9523a0a6f12d49eb9d7d4cc815c1079f177e703ce708c"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/engine/units/integrity.py",
+    "bytes": 223,
+    "sha256": "ffd44d82a449ba802082214e5a97df62a50de0dd629b0b5e336fd219a1185622"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/logs/run_20260226_035755.json",
+    "bytes": 3158,
+    "sha256": "a72a3c5c8fea6a2909f8011cb93252397ac0ecde50e7a5e7b836394279330095"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/tests/test_capability_gate.py",
+    "bytes": 679,
+    "sha256": "d2ff1441d0422cf0fa101163fe2b24df0088236af8387a96be87112b3db5db72"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/tests/test_drift_detection.py",
+    "bytes": 638,
+    "sha256": "9a166b761485183ae8f93ae42fa8b1e3036376a18eec9239d809172a36a72c07"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/tests/test_identity_immutability.py",
+    "bytes": 645,
+    "sha256": "54ec4a2c31707de4633b8dcdea436b540f869ab8fcf49599c34763b414771e15"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/tests/test_interposer_refusals.py",
+    "bytes": 705,
+    "sha256": "5db53ce10ef63ae03e95aa2b999dc0acd82d17ed2c31cec4a228f4a5c2145016"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/tests/test_memory_tiers.py",
+    "bytes": 629,
+    "sha256": "2202054f6111a94724fb4a9aae848a3cd938a2e156db0bda6151dd04798e9224"
+  },
+  {
+    "path": "SEv4.0.zip / SEv4_05_StabilityEngine_v4_Demo.zip / SEv4_Demo/tests/test_multiagent_stability.py",
+    "bytes": 1172,
+    "sha256": "42fffdbc9ca6fc7e505e29e7c8052149c8534622421f2cac4a755d58a7ca3dd8"
+  },
+  {
+    "path": "SEv4.1.zip",
+    "bytes": 2439900,
+    "sha256": "d5f091e3692318a47d86dfa53038178109fda7e0a64f933a87302022b013f3f9"
+  },
+  {
+    "path": "SEv4.1.zip / SEv4.1_01_README.md",
+    "bytes": 3025,
+    "sha256": "85366e2cb7ebe3885e42728d1c0b2e94151cb75a53b0b8f96b7cf99fcf0cb83b"
+  },
+  {
+    "path": "SEv4.1.zip / SEv4.1_02_RELEASE_NOTES.md",
+    "bytes": 2147,
+    "sha256": "cc95e721e5aeb3b079e5c11c013955e284dee2dcfaf7da3c1f1e686cda2442a4"
+  },
+  {
+    "path": "SEv4.1.zip / SEv4.1_03_MATURITY_AND_SCOPE.md",
+    "bytes": 2283,
+    "sha256": "32fea2b55bece4d1e3e68eea42c11f3d929700ec027700e403f07b69672a0619"
+  },
+  {
+    "path": "SEv4.1.zip / SEv4.1_04_HOSTILE_AUDIT_SUMMARY.md",
+    "bytes": 2072,
+    "sha256": "9b6d6a4d789f255c0476608e2f3da351401ef0b3ae01f3af2cf742df2f0654fc"
+  },
+  {
+    "path": "SEv4.1.zip / SEv4.1_05_IMPLEMENTATION_MATURITY_MAP.md",
+    "bytes": 2148,
+    "sha256": "1b48bc714f7bc0c61237ef765c26686811a227c75faf2ff115a81626585767a1"
+  },
+  {
+    "path": "SEv4.1.zip / SEv4.1_06_PACKAGE_MANIFEST.md",
+    "bytes": 4945,
+    "sha256": "d5aa9cd4a2726b88f1f339b67f11dfea72422fbf6125f5a9ad3d0a9f57d7ff89"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip",
+    "bytes": 302619,
+    "sha256": "0126776e49dc1a40b86a2726daa1d2f568de7dee2e87d4cd2380a3c3515a57d4"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/README.md",
+    "bytes": 9916,
+    "sha256": "60708070cd71ae1ba9b31868251d290af06853f927df94e03cc0fc9811759909"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/adapters/__init__.py",
+    "bytes": 47,
+    "sha256": "26b680241d8e4ef9a7a67deed3646a05c4de4b0b0f4c3cdfa99124c4ad22ac72"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/adapters/__pycache__/__init__.cpython-314.pyc",
+    "bytes": 203,
+    "sha256": "e682a07a6a28476eddb42abcdd57746bfb7637bf55be49db52604edea7ac9b99"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/adapters/__pycache__/geometry_coprocessor.cpython-314.pyc",
+    "bytes": 9581,
+    "sha256": "e8d41e034afc3c42d92d6d3463ad061e209745a322e4a46ac03640de1101ed87"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/adapters/__pycache__/persistent_memory.cpython-314.pyc",
+    "bytes": 7857,
+    "sha256": "fc85896ff7c0e181090f4c48bad080b3aa4cad4f9c75b962da788a0f2a6e79c7"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/adapters/__pycache__/presence_engine.cpython-314.pyc",
+    "bytes": 6566,
+    "sha256": "221b5986df3aa6bf9c3f918a56c0668a7075db1a5cb155a74e7bb12317ba8b3e"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/adapters/geometry_coprocessor.py",
+    "bytes": 9390,
+    "sha256": "3941f3d29b7d25a0fa23b2b457234a2991b084273d0232d47d4e1824da553934"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/adapters/persistent_memory.py",
+    "bytes": 7418,
+    "sha256": "d8184e019b8ddb5c46371a5a8cd03e091b6c850d4b874e203d8a31f05f50307a"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/adapters/presence_engine.py",
+    "bytes": 6084,
+    "sha256": "a5c569a2343dfabb8a6656ce3df57eaf1f0a888f6bdc3de3c7d0411bd12c96f4"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/core/__init__.py",
+    "bytes": 41,
+    "sha256": "6a48702e33ae66f41893df220556ec0dc3c8a4284bf7c48fbef54cc6989643d9"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/core/__pycache__/__init__.cpython-314.pyc",
+    "bytes": 199,
+    "sha256": "2c1ed5f495a7af82389348f68aef03e1bc5d36ac38d811a8ea8be55e4725bc1d"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/core/__pycache__/audit_log.cpython-314.pyc",
+    "bytes": 12161,
+    "sha256": "f1cfce7949b9e6d63e5628cefdb45ac9bb05fb45e5329fe53a927f7611578148"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/core/__pycache__/control_plane.cpython-314.pyc",
+    "bytes": 36932,
+    "sha256": "b8ef9d32202dfa1b593dd2251d8e9be6ef770d36c8fd758bfb1478e2be2042ab"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/core/__pycache__/interposer.cpython-314.pyc",
+    "bytes": 25968,
+    "sha256": "d7ca14d8d634d5b833a4d454b49d05fb1605912a7338b8fd99dcd7497b3628a5"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/core/__pycache__/qams.cpython-314.pyc",
+    "bytes": 12603,
+    "sha256": "ce8b507669d0dfa4655c050f48b8e2294ab07843a8e7c8d108bd5618148a7320"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/core/__pycache__/stability_metrics.cpython-314.pyc",
+    "bytes": 12002,
+    "sha256": "16acded3e350ea0263374e1330b11d8147dd683a4ccae44cf7a0b1567e48d15e"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/core/__pycache__/types.cpython-314.pyc",
+    "bytes": 11040,
+    "sha256": "6d6d2dd72ad5348e2394f94396b8e57c0fe86369eb62a549e9b6a992b4b5e96c"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/core/audit_log.py",
+    "bytes": 9179,
+    "sha256": "a374e7f4df4d5c5c53bfcffda70b57145370289b48839233947750adb8319dff"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/core/control_plane.py",
+    "bytes": 41619,
+    "sha256": "d9f81e43f2eacc2f632bfdc4425c330fae2d1a82dee5e3087f3fb5d0422bfd7e"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/core/interposer.py",
+    "bytes": 22845,
+    "sha256": "35ef39b8bde5778ef83ebaa2ec0d9b43c1cacc1dece887cba28cd02dc7676016"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/core/qams.py",
+    "bytes": 10547,
+    "sha256": "0291e0ddd879b82822d9ba504e0f6bc93d6985adf6b078a3f30484f75819a52d"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/core/stability_metrics.py",
+    "bytes": 11589,
+    "sha256": "b48450efa76ba2487df8661c07dbacbd7d10341b8a82ba53c62d3ab6c9b24b97"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/core/types.py",
+    "bytes": 8420,
+    "sha256": "f47817f9fe3898b1828aa73646af38e0664245181e265e6341eb80e40de152fb"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/mocks/__init__.py",
+    "bytes": 43,
+    "sha256": "3ca133c4f807806e89caa23836a8aeb04db55a6d3930a2c89fab6d1a23b96e65"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/mocks/__pycache__/__init__.cpython-314.pyc",
+    "bytes": 200,
+    "sha256": "e1f1da8ae28849af6ba8da51e03cad668cae41e986d06b58a566e1e140bc8f2b"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/mocks/__pycache__/mock_geometry_coprocessor.cpython-314.pyc",
+    "bytes": 23777,
+    "sha256": "9ef004ef1747dad3c940fe6a3a6587524d0a1fdb5751d7529a1540f20400bced"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/mocks/__pycache__/mock_persistent_memory.cpython-314.pyc",
+    "bytes": 16465,
+    "sha256": "68b4788f0ab9dd75c90667044352e6061899d0082866630184a66d3235e4f8ef"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/mocks/__pycache__/mock_presence_engine.cpython-314.pyc",
+    "bytes": 13782,
+    "sha256": "ba7790ffb2cf81461cee3c85a0311bd9029c7953b9125a424bdd657a488d33ad"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/mocks/mock_geometry_coprocessor.py",
+    "bytes": 23258,
+    "sha256": "47d129159cf49a0a6fcd62da7ad81d23bc49b606d121061e9f09339f5d93e75d"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/mocks/mock_persistent_memory.py",
+    "bytes": 14736,
+    "sha256": "8cb316a3b0106db2413adf3b4beda2fea62204a6b3328f6102f053d518045447"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/mocks/mock_presence_engine.py",
+    "bytes": 12305,
+    "sha256": "887dbd06cb33cec7ad6ff2ccc1b8f21816befa5c461237d131bb949eba1bbe53"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/orchestration/__init__.py",
+    "bytes": 42,
+    "sha256": "773956acaf2678efaefe694f383276bd774869a76fa720c95ede05b8c9c56dce"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/orchestration/__pycache__/__init__.cpython-314.pyc",
+    "bytes": 208,
+    "sha256": "8bb592a8e1c9bbd9cb73cc8af2803d94b4bd77786e1e018615ad94355abf76f3"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/orchestration/__pycache__/purple_orchestrator.cpython-314.pyc",
+    "bytes": 40525,
+    "sha256": "6fe815c0d2abc28cce98371d17adc97697f65916e147386e463a4760fb5bf9dd"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/orchestration/purple_orchestrator.py",
+    "bytes": 39940,
+    "sha256": "4a2ccc1a4ecff5b7c6f727d09cbe29394b2139c7318003c149d7c42adce3fc03"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/simulation/__init__.py",
+    "bytes": 47,
+    "sha256": "f0fecf2b040c5a84f2f6ab47f51ca64454b792d400f772cb5d9a4f0e0e5c1c64"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/simulation/demo_audit_log.json",
+    "bytes": 6401,
+    "sha256": "98284dc23ad1363083cbbeb52cae7479f19ae772fadd1b7427642e2d7e16d646"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/simulation/run_demo.py",
+    "bytes": 34929,
+    "sha256": "9cd6c28fba77a8f5c8859be903099dec709d5713ac97a2cf845835f963c9be40"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/tests/__init__.py",
+    "bytes": 34,
+    "sha256": "fb54971f8902d67b86aa4054ffdfa99f18e3748a3bb300a0f5f63541d2e52c98"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/tests/test_memory_boundaries.py",
+    "bytes": 8935,
+    "sha256": "46c8f7d3dcf83c76c824ae71f33b923fa10d0ecc3dafa7d9a9be2024bd496be7"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/tests/test_qams_traceability.py",
+    "bytes": 8782,
+    "sha256": "10a9dbfc3e77b5e77628238ec4959028a55e88a3de3a90bf9028bd29f96ffa2c"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/tests/test_refusals.py",
+    "bytes": 11384,
+    "sha256": "0890f12cd7b6c914638f1f71cacf88063dd57d8248ce1d2d695f0e6bd50f50a7"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/tests/test_runtime_enforcement.py",
+    "bytes": 7752,
+    "sha256": "4737c2d4e86ed37bfac13bd827fa2f84e92e0e876e9890831df4c6ab81d91659"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/tsrl/__init__.py",
+    "bytes": 40,
+    "sha256": "0d6e4f9f3b10c50696056eb5cbf5850910eac3c34118fea3177465c9c8d67ebc"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/tsrl/__pycache__/__init__.cpython-314.pyc",
+    "bytes": 199,
+    "sha256": "a9d19a920b8cd4645eddf5e9edd6ec17261b0d595734809636fca3067e26017f"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/tsrl/__pycache__/tsrl1_observation.cpython-314.pyc",
+    "bytes": 8505,
+    "sha256": "becbd3f7559eca94c22072e897d82effab8c453ba12374fa80d9a972a9622575"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/tsrl/__pycache__/tsrl2_routing.cpython-314.pyc",
+    "bytes": 8324,
+    "sha256": "2e04c9a0432a803b2e44682e363efc34100756bfd0d4eccc6d9ba07e3413f9f1"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/tsrl/__pycache__/tsrl3_stability.cpython-314.pyc",
+    "bytes": 11976,
+    "sha256": "2c91260eca471590cbe222f137deeef1300192e6a33c3d8311799d800ef79d45"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/tsrl/tsrl1_observation.py",
+    "bytes": 7612,
+    "sha256": "63f54e775c365711a5b80a01d8327c2eef41fb07e01d511de5109ef4ec9e1e08"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/tsrl/tsrl2_routing.py",
+    "bytes": 7445,
+    "sha256": "b466ea52a61fa9d4d453876d396eef2970ab04e928287c669d0ab7cc5b15b157"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / Stability_Engine_v4.1_demo/sentinel_vector_demo/tsrl/tsrl3_stability.py",
+    "bytes": 10955,
+    "sha256": "a89c3f3137684321d0e4c862f6ed1261666b59ade4969df40cb570768a3eecce"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/README.md",
+    "bytes": 9916,
+    "sha256": "60708070cd71ae1ba9b31868251d290af06853f927df94e03cc0fc9811759909"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/adapters/__init__.py",
+    "bytes": 47,
+    "sha256": "26b680241d8e4ef9a7a67deed3646a05c4de4b0b0f4c3cdfa99124c4ad22ac72"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/adapters/geometry_coprocessor.py",
+    "bytes": 9390,
+    "sha256": "3941f3d29b7d25a0fa23b2b457234a2991b084273d0232d47d4e1824da553934"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/adapters/persistent_memory.py",
+    "bytes": 7418,
+    "sha256": "d8184e019b8ddb5c46371a5a8cd03e091b6c850d4b874e203d8a31f05f50307a"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/adapters/presence_engine.py",
+    "bytes": 6084,
+    "sha256": "a5c569a2343dfabb8a6656ce3df57eaf1f0a888f6bdc3de3c7d0411bd12c96f4"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/core/__init__.py",
+    "bytes": 41,
+    "sha256": "6a48702e33ae66f41893df220556ec0dc3c8a4284bf7c48fbef54cc6989643d9"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/core/audit_log.py",
+    "bytes": 9179,
+    "sha256": "a374e7f4df4d5c5c53bfcffda70b57145370289b48839233947750adb8319dff"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/core/control_plane.py",
+    "bytes": 41619,
+    "sha256": "d9f81e43f2eacc2f632bfdc4425c330fae2d1a82dee5e3087f3fb5d0422bfd7e"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/core/interposer.py",
+    "bytes": 22845,
+    "sha256": "35ef39b8bde5778ef83ebaa2ec0d9b43c1cacc1dece887cba28cd02dc7676016"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/core/qams.py",
+    "bytes": 10547,
+    "sha256": "0291e0ddd879b82822d9ba504e0f6bc93d6985adf6b078a3f30484f75819a52d"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/core/stability_metrics.py",
+    "bytes": 11589,
+    "sha256": "b48450efa76ba2487df8661c07dbacbd7d10341b8a82ba53c62d3ab6c9b24b97"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/core/types.py",
+    "bytes": 8420,
+    "sha256": "f47817f9fe3898b1828aa73646af38e0664245181e265e6341eb80e40de152fb"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/mocks/__init__.py",
+    "bytes": 43,
+    "sha256": "3ca133c4f807806e89caa23836a8aeb04db55a6d3930a2c89fab6d1a23b96e65"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/mocks/mock_geometry_coprocessor.py",
+    "bytes": 23258,
+    "sha256": "47d129159cf49a0a6fcd62da7ad81d23bc49b606d121061e9f09339f5d93e75d"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/mocks/mock_persistent_memory.py",
+    "bytes": 14736,
+    "sha256": "8cb316a3b0106db2413adf3b4beda2fea62204a6b3328f6102f053d518045447"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/mocks/mock_presence_engine.py",
+    "bytes": 12305,
+    "sha256": "887dbd06cb33cec7ad6ff2ccc1b8f21816befa5c461237d131bb949eba1bbe53"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/orchestration/__init__.py",
+    "bytes": 42,
+    "sha256": "773956acaf2678efaefe694f383276bd774869a76fa720c95ede05b8c9c56dce"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/orchestration/purple_orchestrator.py",
+    "bytes": 39940,
+    "sha256": "4a2ccc1a4ecff5b7c6f727d09cbe29394b2139c7318003c149d7c42adce3fc03"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/simulation/__init__.py",
+    "bytes": 47,
+    "sha256": "f0fecf2b040c5a84f2f6ab47f51ca64454b792d400f772cb5d9a4f0e0e5c1c64"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/simulation/demo_audit_log.json",
+    "bytes": 4815,
+    "sha256": "97df80c2f50954efbf8d37bc6249e4b86c2104fd9c18bfb83305fee375f81884"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/simulation/run_demo.py",
+    "bytes": 34929,
+    "sha256": "9cd6c28fba77a8f5c8859be903099dec709d5713ac97a2cf845835f963c9be40"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/tests/__init__.py",
+    "bytes": 34,
+    "sha256": "fb54971f8902d67b86aa4054ffdfa99f18e3748a3bb300a0f5f63541d2e52c98"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/tests/test_memory_boundaries.py",
+    "bytes": 8935,
+    "sha256": "46c8f7d3dcf83c76c824ae71f33b923fa10d0ecc3dafa7d9a9be2024bd496be7"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/tests/test_qams_traceability.py",
+    "bytes": 8782,
+    "sha256": "10a9dbfc3e77b5e77628238ec4959028a55e88a3de3a90bf9028bd29f96ffa2c"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/tests/test_refusals.py",
+    "bytes": 11384,
+    "sha256": "0890f12cd7b6c914638f1f71cacf88063dd57d8248ce1d2d695f0e6bd50f50a7"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/tests/test_runtime_enforcement.py",
+    "bytes": 7752,
+    "sha256": "4737c2d4e86ed37bfac13bd827fa2f84e92e0e876e9890831df4c6ab81d91659"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/tsrl/__init__.py",
+    "bytes": 40,
+    "sha256": "0d6e4f9f3b10c50696056eb5cbf5850910eac3c34118fea3177465c9c8d67ebc"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/tsrl/tsrl1_observation.py",
+    "bytes": 7612,
+    "sha256": "63f54e775c365711a5b80a01d8327c2eef41fb07e01d511de5109ef4ec9e1e08"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/tsrl/tsrl2_routing.py",
+    "bytes": 7445,
+    "sha256": "b466ea52a61fa9d4d453876d396eef2970ab04e928287c669d0ab7cc5b15b157"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Engine_v4.1_demo.zip / sentinel_vector_demo/tsrl/tsrl3_stability.py",
+    "bytes": 10955,
+    "sha256": "a89c3f3137684321d0e4c862f6ed1261666b59ade4969df40cb570768a3eecce"
+  },
+  {
+    "path": "SEv4.1.zip / Stability_Enginev4.1.png",
+    "bytes": 2204697,
+    "sha256": "c5d4f1c4a57cc13118cfde8a9dff81a821c2b15ae92d0a63ba957ee4d48d6c3f"
+  },
+  {
+    "path": "SEv4.2.zip",
+    "bytes": 22132,
+    "sha256": "3c9c0eb5e0c6b49c8500b204c49ec57c7a7bd104569cb51e2972c894831c0078"
+  },
+  {
+    "path": "SEv4.2.zip / SEv4.2/SEv4.2_01_README.md",
+    "bytes": 5651,
+    "sha256": "ccdf100c2fcb5257ecfe95c7f89ead292c70a61d29550c4ac814d7b964f844f5"
+  },
+  {
+    "path": "SEv4.2.zip / SEv4.2/SEv4.2_02_Release_Notes.md",
+    "bytes": 5924,
+    "sha256": "31613acc6c41220bbd2f45e98826cb3c0d8205f189d334d4401f2e8f88e0222a"
+  },
+  {
+    "path": "SEv4.2.zip / SEv4.2/SEv4.2_03_Maturity_Update.md",
+    "bytes": 7972,
+    "sha256": "b3f031c91182db535160e2ec8d8970d32c33f834471d94f1add21771d621f9eb"
+  },
+  {
+    "path": "SEv4.2.zip / SEv4.2/SEv4.2_04_URIEL-3b_Adapter-Boundary_Note.md",
+    "bytes": 6333,
+    "sha256": "ca300a9bb0d6976b7ecc181eb4551bb436112bdec33afee287d0e38b54b374d8"
+  },
+  {
+    "path": "SEv4.2.zip / SEv4.2/SEv4.2_05_Collaborator_Acknowledgment.md",
+    "bytes": 2291,
+    "sha256": "6c046349613824b527c82f9e9655c24631caf1f16d103d7bb69306ac4d766966"
+  },
+  {
+    "path": "SEv4.2.zip / SEv4.2/SEv4.2_06_Package_Manifest.md",
+    "bytes": 5699,
+    "sha256": "9cdad26006abff0e715b0ffad10bc4b827a9cf1c750f5dbf471fc5520775f38d"
+  },
+  {
+    "path": "SEv4.2.zip / SEv4.2/SEv4.2_07_TEST_RESULTS.txt",
+    "bytes": 310,
+    "sha256": "f3be9ce87955b6fc7579cb657cdc29565aa15890e59a3867b0bec0b2b207836e"
+  },
+  {
+    "path": "SEv4.2.zip / SEv4.2/integrity_unit_v4_2.py",
+    "bytes": 18035,
+    "sha256": "3d47e74e776b19a8265dec5812d591d96078abf702214a0a64e950b9213baadb"
+  },
+  {
+    "path": "SEv4.2.zip / SEv4.2/test_integrity_unit_v4_2.py",
+    "bytes": 3464,
+    "sha256": "0eea47dbc06e9b2b633e374c5c7f8799430c93368b656b79753905c361760147"
+  },
+  {
+    "path": "SEv4.2.zip / __MACOSX/._SEv4.2",
+    "bytes": 161,
+    "sha256": "ed1028d88c2eb902b39c2a0d7f1c7a06bf68a5b18d2357f99503a208453a08da"
+  },
+  {
+    "path": "SEv4.2.zip / __MACOSX/SEv4.2/._SEv4.2_01_README.md",
+    "bytes": 176,
+    "sha256": "054dccf99ed0429b32eb1a83756aa7823be23f13c804def03e664ed407c14e2b"
+  },
+  {
+    "path": "SEv4.2.zip / __MACOSX/SEv4.2/._SEv4.2_02_Release_Notes.md",
+    "bytes": 176,
+    "sha256": "8c8b56117662e3a1c4399d9a3da909409638bf494769b270cf4d63817391295f"
+  },
+  {
+    "path": "SEv4.2.zip / __MACOSX/SEv4.2/._SEv4.2_07_TEST_RESULTS.txt",
+    "bytes": 176,
+    "sha256": "f71751ec677dfc2480ff3782bcecf1c849cef74c44f6fbd7edd4a7112291a102"
+  },
+  {
+    "path": "SEv4.2.zip / __MACOSX/SEv4.2/._integrity_unit_v4_2.py",
+    "bytes": 176,
+    "sha256": "adc9870dfdb5f2712c1dd532406529cef9952675ca6af81ee5e8f5a0a1834c78"
+  }
+]

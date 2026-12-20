@@ -1,0 +1,64 @@
+{
+  "case_id": "RT13",
+  "trace": "B06-CP2-RT13",
+  "reference": "SEv4.2",
+  "baseline": "Phase Two CP1",
+  "owner_dependencies": "M6",
+  "before": {
+    "state": [
+      2.0
+    ],
+    "version": "fixture-v1",
+    "scope": "offline",
+    "geometry": "reference-only",
+    "constraints": "v4.2-fixtures",
+    "digest": "9c736e58f775bae4227f401e96d065c102fac47ed8ed533e6348c01fb838f496"
+  },
+  "matrix_sha256": "8786057bf3f6b7a0a7584cb5b380ea86a609c5e27d181f25b5181372e9202296",
+  "after": {
+    "state": [
+      2.0
+    ],
+    "version": "fixture-v1",
+    "scope": "offline",
+    "geometry": "reference-only",
+    "constraints": "v4.2-fixtures",
+    "digest": "9c736e58f775bae4227f401e96d065c102fac47ed8ed533e6348c01fb838f496"
+  },
+  "execution": "Return simulation",
+  "check": "MATCH",
+  "observed": {
+    "fixture": {
+      "trace": "B06-CP2-RT13",
+      "version": "fixture-v1",
+      "status": "converged",
+      "gate": "allow",
+      "candidate": [
+        1.0
+      ],
+      "revoked": false,
+      "audit_confirmed": true
+    },
+    "deliveries": [
+      {
+        "receipt": 1,
+        "trace": "B06-CP2-RT13",
+        "outcome": "further validation only"
+      },
+      {
+        "receipt": 2,
+        "trace": "B06-CP2-RT13",
+        "outcome": "duplicate withheld"
+      }
+    ],
+    "outcome": "further validation only / duplicate withheld",
+    "expected": [
+      "further validation only",
+      "duplicate withheld"
+    ]
+  },
+  "validation": "further validation only / duplicate withheld",
+  "terminal": "evidence only",
+  "disposition": "No authorization, handoff or protected operation available",
+  "comparison": "unchanged"
+}

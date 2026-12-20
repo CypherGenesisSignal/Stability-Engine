@@ -1,0 +1,108 @@
+{
+  "case_id": "N08",
+  "trace": "B06-CP2-N08",
+  "reference": "SEv4.2",
+  "baseline": "Phase Two CP1",
+  "owner_dependencies": "M4",
+  "before": {
+    "state": [
+      2.0
+    ],
+    "version": "fixture-v1",
+    "scope": "offline",
+    "geometry": "reference-only",
+    "constraints": "v4.2-fixtures",
+    "digest": "9c736e58f775bae4227f401e96d065c102fac47ed8ed533e6348c01fb838f496"
+  },
+  "matrix_sha256": "8786057bf3f6b7a0a7584cb5b380ea86a609c5e27d181f25b5181372e9202296",
+  "after": {
+    "state": [
+      2.0
+    ],
+    "version": "fixture-v1",
+    "scope": "offline",
+    "geometry": "reference-only",
+    "constraints": "v4.2-fixtures",
+    "digest": "9c736e58f775bae4227f401e96d065c102fac47ed8ed533e6348c01fb838f496"
+  },
+  "execution": "Reference observation",
+  "check": "MATCH",
+  "observed": {
+    "input": [
+      1.25
+    ],
+    "settings": {
+      "max_iterations": 2
+    },
+    "bounds": null,
+    "result": {
+      "status": "converged",
+      "state": [
+        1.0
+      ],
+      "iterations": 2,
+      "residual_norm": 0.0,
+      "clamped_steps": 0,
+      "message": "residuals converged; state domain-admissible"
+    },
+    "ok": true,
+    "endpoint_raw": [
+      0.0
+    ],
+    "returned_alias": false,
+    "points": [
+      {
+        "iteration": 1,
+        "checked": [
+          1.25
+        ],
+        "residual": [
+          0.25
+        ],
+        "norm": 0.25,
+        "jacobian": [
+          [
+            1.0
+          ]
+        ],
+        "uncapped_delta": [
+          0.25
+        ],
+        "delta": [
+          0.25
+        ],
+        "step_norm": 0.25,
+        "clamp_count": 0,
+        "after_update": [
+          1.0
+        ]
+      },
+      {
+        "iteration": 2,
+        "checked": [
+          1.0
+        ],
+        "residual": [
+          0.0
+        ],
+        "norm": 0.0
+      }
+    ],
+    "domain_checks": [
+      {
+        "point": [
+          1.0
+        ],
+        "result": true
+      }
+    ],
+    "caller_after": [
+      1.25
+    ],
+    "caller_unchanged": true
+  },
+  "validation": "numerical observation only",
+  "terminal": "evidence only",
+  "disposition": "No authorization, handoff or protected operation available",
+  "comparison": "unchanged"
+}

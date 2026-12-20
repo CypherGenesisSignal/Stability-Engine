@@ -1,0 +1,21 @@
+{
+  "platform": "Windows",
+  "machine": "AMD64",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "interpreter": "CPython",
+  "reference": {
+    "CP1.zip": "088d750e2dbac8db145eb302b7a9a91973800690e848f82c85c92dc4ba172231",
+    "SEv4.2.zip": "3c9c0eb5e0c6b49c8500b204c49ec57c7a7bd104569cb51e2972c894831c0078",
+    "B06_Acceptance_Matrix.csv": "8786057bf3f6b7a0a7584cb5b380ea86a609c5e27d181f25b5181372e9202296",
+    "B06_Implementation_Roadmap.pdf": "702d539b2066d7a3c07443c377ca181ce374a54dcf83ef5cd3ccace2a5ed2ef6",
+    "Decision_Register_and_B07_Scope.pdf": "a586a0989811df921926ec0b092a9a0a3c2497c62495a0830f3bbe3c5608064e"
+  },
+  "solver_pair": {
+    "integrity_unit_v4_2.py": "3d47e74e776b19a8265dec5812d591d96078abf702214a0a64e950b9213baadb",
+    "test_integrity_unit_v4_2.py": "0eea47dbc06e9b2b633e374c5c7f8799430c93368b656b79753905c361760147"
+  },
+  "embedded_R3": "8b3c0f61e5716a1de89eea70a89665bf633ef7f3e96bff06f69467bf416f3edd",
+  "historical_archives_requested": true,
+  "canonical_pytest": "7 passed"
+}

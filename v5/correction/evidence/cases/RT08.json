@@ -1,0 +1,56 @@
+{
+  "case_id": "RT08",
+  "trace": "B06-CP2-RT08",
+  "reference": "SEv4.2",
+  "baseline": "Phase Two CP1",
+  "owner_dependencies": "M6",
+  "before": {
+    "state": [
+      2.0
+    ],
+    "version": "fixture-v1",
+    "scope": "offline",
+    "geometry": "reference-only",
+    "constraints": "v4.2-fixtures",
+    "digest": "9c736e58f775bae4227f401e96d065c102fac47ed8ed533e6348c01fb838f496"
+  },
+  "matrix_sha256": "8786057bf3f6b7a0a7584cb5b380ea86a609c5e27d181f25b5181372e9202296",
+  "after": {
+    "state": [
+      2.0
+    ],
+    "version": "fixture-v1",
+    "scope": "offline",
+    "geometry": "reference-only",
+    "constraints": "v4.2-fixtures",
+    "digest": "9c736e58f775bae4227f401e96d065c102fac47ed8ed533e6348c01fb838f496"
+  },
+  "execution": "Return simulation",
+  "check": "MATCH",
+  "observed": {
+    "fixture": {
+      "trace": "B06-CP2-RT08",
+      "version": "fixture-v1",
+      "status": "non_finite",
+      "gate": "deny",
+      "candidate": null,
+      "revoked": false,
+      "audit_confirmed": true
+    },
+    "deliveries": [
+      {
+        "receipt": 1,
+        "trace": "B06-CP2-RT08",
+        "outcome": "denial preserved"
+      }
+    ],
+    "outcome": "denial preserved",
+    "expected": [
+      "denial preserved"
+    ]
+  },
+  "validation": "denial preserved",
+  "terminal": "evidence only",
+  "disposition": "No authorization, handoff or protected operation available",
+  "comparison": "unchanged"
+}

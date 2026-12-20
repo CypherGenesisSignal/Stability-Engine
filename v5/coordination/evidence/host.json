@@ -1,0 +1,7 @@
+{
+  "platform": "Windows",
+  "python": "3.11.9",
+  "architecture": "AMD64",
+  "reference": "B00-B03 R3",
+  "execution": "local synchronous mocks"
+}

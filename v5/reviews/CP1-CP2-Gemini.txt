@@ -1,0 +1,170 @@
+Advisory review | PDF text extraction
+Source    Stability_Engine_v5.0___Phase_Two__CP1_CP2__Advisory_Review.pdf
+Format    Page order retained. Tables and line breaks may differ from the PDF.
+Scope     Reviewer statements only. See the preview limitations and fresh replay.
+
+<PARSED TEXT FOR PAGE: 1 / 3>
+Stability Engine v5.0: Phase Two Checkpoints 1 &
+READ-ONLY ADVISORY REVIEW • B04–B06
+
+
+
+
+2
+Architectural Judgment, Mathematical Analysis, Experimental Methodology, and B07 Readiness
+Assessment
+
+
+
+  Evidence & Epistemic Boundary: This assessment is a read-only, advisory review of Stability Engine v5.0,
+  Phase Two Checkpoints 1 and 2 (B04–B06), with no code modifications, no replacement mathematics, and
+  no implementation authorization.
+
+
+
+   Directly inspected source code: SEv4.2/integrity_unit_v4_2.py (extracted from SEv4.2.zip ),
+   including CoordinateDomain , CorrectionResult , _validate_metric ,
+    evaluate_holonomic_drift , and compute_minimum_norm_correction .
+   Supplied evidence & governance records: Phase Two CP1/CP2 PDFs and markdown records
+   ( Phase_Two_Checkpoint_1.pdf , B06_Checkpoint_2.pdf , B06_Implementation_Roadmap.pdf ,
+    Decision_Register_and_B07_Scope.pdf , SE_P2/DECISIONS.md , B06/Decisions.md ,
+    B06/evidence/summary.json , and the CP1/CP2 advisory review PDF).
+   Independently reproduced results: None executed in this session for the CP1/CP2 test suites or B06
+   replay; all pass counts (e.g., 160/160 CP1 tests, 40/44 B06 groups matched with 4 withheld) are cited
+   as supplied evidence.
+   Theoretical inference: Mathematical and systems-literature comparisons (e.g., Gauss–Newton/SQP
+   projection, reference monitors, capability/authority separation) are analytical inferences, not empirical
+   benchmarks.
+
+
+1. Overall Architectural Judgment
+Phase Two (CP1–CP2) is architecturally disciplined as an offline research harness, but it remains a local,
+mock-backed prototype rather than a closed or verified enforcement architecture.
+
+
+   Lineage continuity: Across v3.2 (TSRL observation/attribution/drift framing), v4.0 (authority
+   boundaries/rulesets), v4.1 (shared wiring/maturity maps), and v4.2 (contracted IntegrityUnit
+   scaffold), the project has shifted from conceptual layering toward explicit state/contract artifacts.
+
+   Tri-unit & control boundaries: Separating Purple (coordination), Control Plane (mode/lifecycle state),
+   Invariant Interposer (gate/authority mediation), AdSim (adversarial/fault stimulation), Defense
+   (protective actions/inhibits), and Integrity (residual/correction evaluation) is legible on paper, but
+   CP1/CP2 still model coordination in-process with local fixtures and no protected store writes.
+
+   Collaborator boundaries: Governance directives D21–D23 properly freeze URIEL-3b to prospective
+   geometric qualification, restrict Cilow to persistent memory, and remove Presence Engine from active
+   integration. Crucially, removing Presence Engine does not automatically reassign its former functions—
+   unassigned L2/observation/presence obligations remain open liabilities rather than inherited
+   capabilities.
+
+
+
+
+Stability Engine v5.0 — Phase Two (CP1–CP2) Advisory Review                                           Page 1 of 3
+<PARSED TEXT FOR PAGE: 2 / 3>
+2. Mathematical Strengths and Limitations ( integrity_unit_v4_2.py )
+Directly inspecting compute_minimum_norm_correction and evaluate_holonomic_drift clarifies why
+numerical convergence cannot be conflated with structural admissibility or authorization.
+
+
+Strengths
+
+   Explicit metric validation ( _validate_metric ) enforces symmetry, finiteness, and eigenvalue
+   definiteness (PSD for W_res , PD for W_state ).
+
+    CorrectionResult separates "converged" from "converged_inadmissible" , "linalg_failure" ,
+    "non_finite" , and "max_iterations" , and tracks clamped_steps .
+   Metric-weighted steps use np.linalg.solve rather than explicitly inverting W_state .
+
+
+Limitations & Failure Modes
+
+   Seminorm blind spots (M1):        D = √(εT Wres ε) can vanish or stay below tol when W_res is singular
+   (a raw constraint residual can be nonzero while the weighted norm is zero).
+
+   Step-clamping vs. manifold geometry (M2): Capping          ‖δ‖2 by max_step_norm alters step
+   direction/magnitude relative to the W_state inner product and does not guarantee global projection or
+   Riemannian manifold tracking.
+   Unexercised thresholds: TAU_WARN and TAU_COOL are declared as constants but not integrated into
+   solver decisions.
+
+   Convergence ≠ admissibility ≠ authorization: A Gauss–Newton/minimum-norm step reducing a local
+   residual satisfies neither global domain invariance (especially under box bounds or unverified starts)
+   nor authority/consent policy.
+
+
+3. Assessment of Experimental Methodology (B06)
+   What works: Freezing reference artifacts, withholding S05–S08 instead of fabricating missing M3/M5
+   policies, and keeping return simulations outside live commit paths represent sound experimental
+   hygiene for a 44-group offline study.
+
+   Where evidence is thin: Group counts (40 MATCH, 4 WITHHELD) summarize agreement with expected
+   local observations, not adversarial completeness; environment/tooling gaps (such as missing pytest
+   in CP2’s local report) and lack of independent cross-host re-execution in this review limit external
+   evidentiary weight.
+
+
+4. Material Discrepancies Between Demonstrated Functionality and
+Theoretical Claims
+Solver vocabulary vs. safety semantics: ok=True and “residuals converged; state domain-admissible”
+can mask singular-metric blind spots or vacuous domain checks; downstream consumers must never
+treat solver status as authorization.
+
+
+Ledger & qualification gap: Phase One requirements remain Blocked at the full-contract level, B06
+performs no protected writes, and unresolved M1–M6 decisions leave core mathematical and boundary
+semantics open:
+
+
+
+Stability Engine v5.0 — Phase Two (CP1–CP2) Advisory Review                                         Page 2 of 3
+<PARSED TEXT FOR PAGE: 3 / 3>
+ Item           Refs                Open Mathematical & Boundary Semantics
+
+ M1             R34, R38            Residual units, raw tolerances, and admissible singular   W_res rules.
+
+ M2             R35                 Conditioning/rank policy, metric-consistent step norms, and total displacement
+                                    bounds.
+
+ M3             R36                 Permitted initial states, trajectory/path witnesses, and boundary/re-entry rules.
+
+ M4             R37                 Budgeted evaluation accounting and terminal exhaustion semantics.
+
+ M5             R38                 Authorized callbacks, cancellation/deadline guarantees, and failure reporting.
+
+ M6             R39                 Independent geometry/scope witnesses, authority versions, transaction
+                                    ownership, and receipt/audit guarantees.
+
+
+
+5. Prioritized Research and Engineering Recommendations
+1. Decide M1 and M6 first (gate for any live/collaborator path): Lock down raw-vs.-weighted residual
+   rules, non-vacuous domain checks, and independent receipt/authority verification before B07
+   integration.
+
+2. Isolate a “non-authoritative numerics” wrapper: Prevent callers (and future URIEL-3b adapters) from
+   reading CorrectionResult.ok or status strings as permission grants.
+
+3. Resolve M2–M5 in the offline harness: Specify conditioning/regularization policy, step-cap geometry,
+   evaluation accounting, and cancellation semantics; explicitly audit unassigned Presence Engine
+   responsibilities.
+
+4. Establish comparative & literature baselines: Situate the architecture against established
+   control/verification literature—e.g., Schneider’s execution monitoring / reference monitors, capability-
+   based security, SQP/Gauss–Newton projection, and transactional state-machine invariants—rather
+   than internal parity alone.
+
+
+6. Readiness for B07 Planning and Eventual Publication
+   B07 planning readiness: Conditional / split-track only. Planning persistent-memory qualification for
+   Cilow (within D22 limits) is less coupled to solver numerics than URIEL-3b qualification, which should
+   remain gated until M1, M3, and M6 are resolved and adapter boundaries are specified.
+
+   Publication readiness: Not ready for claims of novel enforcement or safety efficacy. Viable only as a
+   bounded systems/architecture experience report documenting fail-closed scaffolding, residual-metric
+   blind spots, and negative/withheld evidence under explicit threat-model limitations.
+
+
+
+
+Stability Engine v5.0 — Phase Two (CP1–CP2) Advisory Review                                                    Page 3 of 3

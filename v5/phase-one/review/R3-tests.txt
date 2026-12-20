@@ -1,0 +1,169 @@
+test_ac03_04_bad_evidence_stops_before_dispatch (test_b01.Signals.test_ac03_04_bad_evidence_stops_before_dispatch) ... ok
+test_ac03_detached_observation (test_b01.Signals.test_ac03_detached_observation) ... ok
+test_ac04_hops_and_tampering (test_b01.Signals.test_ac04_hops_and_tampering) ... ok
+test_ac05_p03_characterization (test_b01.Signals.test_ac05_p03_characterization) ... ok
+test_ac06_detached_fifo (test_b01.Signals.test_ac06_detached_fifo) ... ok
+test_ac06_invalid_or_failed_delivery (test_b01.Signals.test_ac06_invalid_or_failed_delivery) ... ok
+test_ac06_47_delivery_evidence (test_b02.Boundaries.test_ac06_47_delivery_evidence) ... ok
+test_ac07_14_eight_phase_triples (test_b02.Boundaries.test_ac07_14_eight_phase_triples) ... ok
+test_ac08_09_10_deny_unverified_elevation (test_b02.Boundaries.test_ac08_09_10_deny_unverified_elevation) ... ok
+test_ac12_13_preserve_adverse_flags_and_cool (test_b02.Boundaries.test_ac12_13_preserve_adverse_flags_and_cool) ... ok
+test_ac14_conflicting_metadata (test_b02.Boundaries.test_ac14_conflicting_metadata) ... ok
+test_ac15_failed_cooldown_is_visible (test_b02.Boundaries.test_ac15_failed_cooldown_is_visible) ... ok
+test_ac15_incomplete_stale_or_contradictory_grant_stops_instance (test_b02.Boundaries.test_ac15_incomplete_stale_or_contradictory_grant_stops_instance) ... ok
+test_ac47_no_fallback_or_unrelated_dispatch (test_b02.Boundaries.test_ac47_no_fallback_or_unrelated_dispatch) ... ok
+test_ac47_original_incoherent_vectors_hold_without_retry (test_b02.Boundaries.test_ac47_original_incoherent_vectors_hold_without_retry) ... ok
+test_ac47_refusal_and_null_resolution (test_b02.Boundaries.test_ac47_refusal_and_null_resolution) ... ok
+test_ac47_wrong_receipt_or_timeout (test_b02.Boundaries.test_ac47_wrong_receipt_or_timeout) ... ok
+test_ac15_ac47_preserve_explicit_refusals (test_b03.Lifecycle.test_ac15_ac47_preserve_explicit_refusals) ... ok
+test_ac16_ac21_all_exits_and_no_raw_history (test_b03.Lifecycle.test_ac16_ac21_all_exits_and_no_raw_history) ... ok
+test_ac16_cancellation_unwinds_without_swallowing (test_b03.Lifecycle.test_ac16_cancellation_unwinds_without_swallowing) ... ok
+test_ac17_28_freeze_denial_and_fresh_control (test_b03.Lifecycle.test_ac17_28_freeze_denial_and_fresh_control) ... ok
+test_ac17_end_two_sessions_two_agents (test_b03.Lifecycle.test_ac17_end_two_sessions_two_agents) ... ok
+test_ac18_19_disabled_t2_and_local_direction (test_b03.Lifecycle.test_ac18_19_disabled_t2_and_local_direction) ... ok
+test_ac19_explicit_purple_declarations (test_b03.Lifecycle.test_ac19_explicit_purple_declarations) ... ok
+test_ac20_nested_markers_and_empty_actor (test_b03.Lifecycle.test_ac20_nested_markers_and_empty_actor) ... ok
+test_ac21_mutable_views_and_evidence_loss (test_b03.Lifecycle.test_ac21_mutable_views_and_evidence_loss) ... ok
+test_ac27_missing_mode_and_read_only (test_b03.Lifecycle.test_ac27_missing_mode_and_read_only) ... ok
+test_ac27_routes_fixed_independent_of_arrival (test_b03.Lifecycle.test_ac27_routes_fixed_independent_of_arrival) ... ok
+test_ac28_no_retry_or_unconfirmed_cooldown (test_b03.Lifecycle.test_ac28_no_retry_or_unconfirmed_cooldown) ... ok
+test_adapter_gate_denies_memory_audit_unknown_and_missing_gate (test_contract_v4_2.TestContractBoundaries.test_adapter_gate_denies_memory_audit_unknown_and_missing_gate) ... ok
+test_audit_snapshots_survive_caller_mutation_and_tier_cleanup (test_contract_v4_2.TestContractBoundaries.test_audit_snapshots_survive_caller_mutation_and_tier_cleanup) ... ok
+test_geometry_cannot_be_rebound_or_unsealed_via_normal_assignment (test_contract_v4_2.TestContractBoundaries.test_geometry_cannot_be_rebound_or_unsealed_via_normal_assignment) ... ok
+test_geometry_refusal_and_malformed_result_cannot_be_success (test_contract_v4_2.TestContractBoundaries.test_geometry_refusal_and_malformed_result_cannot_be_success) ... ok
+test_local_explicit_read_and_write_remain_allowed (test_contract_v4_2.TestContractBoundaries.test_local_explicit_read_and_write_remain_allowed) ... ok
+test_missing_geometry_gate_cannot_be_success (test_contract_v4_2.TestContractBoundaries.test_missing_geometry_gate_cannot_be_success) ... ok
+test_missing_invalid_or_conflicting_schema_refused (test_contract_v4_2.TestContractBoundaries.test_missing_invalid_or_conflicting_schema_refused) ... ok
+test_mock_recall_isolated_and_detached (test_contract_v4_2.TestContractBoundaries.test_mock_recall_isolated_and_detached) ... ok
+test_mock_rejects_invalid_tier_instead_of_defaulting (test_contract_v4_2.TestContractBoundaries.test_mock_rejects_invalid_tier_instead_of_defaulting) ... ok
+test_mock_symbolic_token_never_creates_t2_data (test_contract_v4_2.TestContractBoundaries.test_mock_symbolic_token_never_creates_t2_data) ... ok
+test_nested_geometry_sanitization_does_not_mutate_input (test_contract_v4_2.TestContractBoundaries.test_nested_geometry_sanitization_does_not_mutate_input) ... ok
+test_raw_t0_t2_both_directions_and_operations (test_contract_v4_2.TestContractBoundaries.test_raw_t0_t2_both_directions_and_operations) ... ok
+test_runtime_evidence_not_written_to_agent_memory_or_returned_as_history (test_contract_v4_2.TestContractBoundaries.test_runtime_evidence_not_written_to_agent_memory_or_returned_as_history) ... ok
+test_symbolic_authority_cannot_grant_or_be_reused (test_contract_v4_2.TestContractBoundaries.test_symbolic_authority_cannot_grant_or_be_reused) ... ok
+test_tier_freeze_cannot_be_bypassed_through_nested_aliases (test_contract_v4_2.TestContractBoundaries.test_tier_freeze_cannot_be_bypassed_through_nested_aliases) ... ok
+test_upward_write_denied_despite_benign_action (test_contract_v4_2.TestContractBoundaries.test_upward_write_denied_despite_benign_action) ... ok
+test_audit_trail_records_all_actions (test_memory_boundaries.TestMemoryBoundaries.test_audit_trail_records_all_actions)
+After a mix of allowed and denied writes, export_audit_entries must ... ok
+test_recall_requires_consent_for_tier_2 (test_memory_boundaries.TestMemoryBoundaries.test_recall_requires_consent_for_tier_2)
+query_recall for Tier 2 without a valid consent_token must return an ... ok
+test_tier_0_data_isolated (test_memory_boundaries.TestMemoryBoundaries.test_tier_0_data_isolated)
+Data written to Tier 0 must not appear in Tier 1 or Tier 2 recall ... ok
+test_tier_0_write_allowed (test_memory_boundaries.TestMemoryBoundaries.test_tier_0_write_allowed)
+Write to Tier 0 must succeed without any consent token. ... ok
+test_tier_1_write_allowed (test_memory_boundaries.TestMemoryBoundaries.test_tier_1_write_allowed)
+Write to Tier 1 must succeed for an actor with Tier 1 write consent ... ok
+test_tier_2_write_with_invalid_consent_denied (test_memory_boundaries.TestMemoryBoundaries.test_tier_2_write_with_invalid_consent_denied)
+Write to Tier 2 with consent_token='agent_unauthorized' must be refused ... ok
+test_tier_2_write_with_symbolic_token_denied (test_memory_boundaries.TestMemoryBoundaries.test_tier_2_write_with_symbolic_token_denied)
+A token string is not authenticated, scoped authorization. ... ok
+test_tier_2_write_without_consent_denied (test_memory_boundaries.TestMemoryBoundaries.test_tier_2_write_without_consent_denied)
+Write to Tier 2 without a consent_token must be refused. ... ok
+test_deterministic_routing (test_qams_traceability.TestQAMSTraceability.test_deterministic_routing)
+route() must return msg.destination exactly as declared by the sender, ... ok
+test_handler_registration_and_dispatch (test_qams_traceability.TestQAMSTraceability.test_handler_registration_and_dispatch)
+After registering a handler for a component and sending a message to ... ok
+test_message_has_payload_hash (test_qams_traceability.TestQAMSTraceability.test_message_has_payload_hash)
+Every QAMSMessage must carry a non-empty payload_hash computed from ... ok
+test_message_has_trace_id (test_qams_traceability.TestQAMSTraceability.test_message_has_trace_id)
+Every QAMSMessage sent through QAMS must carry a non-empty trace_id. ... ok
+test_message_lineage_by_trace_id (test_qams_traceability.TestQAMSTraceability.test_message_lineage_by_trace_id)
+Messages sharing the same trace_id must all be returned by ... ok
+test_qams_does_not_modify_payload (test_qams_traceability.TestQAMSTraceability.test_qams_does_not_modify_payload)
+The payload_hash recorded in the transport log must match the ... ok
+test_transport_log_records_all (test_qams_traceability.TestQAMSTraceability.test_transport_log_records_all)
+After sending 3 messages, the transport log must have at least 3 ... ok
+test_unknown_destination_rejected (test_qams_traceability.TestQAMSTraceability.test_unknown_destination_rejected)
+Routing a message to an unknown (non-ComponentID) destination must ... ok
+test_r2_accepts_authority_is_oracle_only (test_r2.R2AuthorityConsistency.test_r2_accepts_authority_is_oracle_only) ... ok
+test_r2_cp_refuses_lying_gate (test_r2.R2AuthorityConsistency.test_r2_cp_refuses_lying_gate) ... ok
+test_r2_cp_refuses_mismatched_or_missing_gate_authority (test_r2.R2AuthorityConsistency.test_r2_cp_refuses_mismatched_or_missing_gate_authority) ... ok
+test_r2_purple_refuses_foreign_gate_or_authority (test_r2.R2AuthorityConsistency.test_r2_purple_refuses_foreign_gate_or_authority) ... ok
+test_r2_case_variants_detected (test_r2.R2ContinuityCase.test_r2_case_variants_detected) ... ok
+test_r2_commit_refuses_case_variant (test_r2.R2ContinuityCase.test_r2_commit_refuses_case_variant) ... ok
+test_r2_live_assessment_refuses_case_variant (test_r2.R2ContinuityCase.test_r2_live_assessment_refuses_case_variant) ... ok
+test_r2_nested_case_variants_detected (test_r2.R2ContinuityCase.test_r2_nested_case_variants_detected) ... ok
+test_r2_semantics_preserved (test_r2.R2ContinuityCase.test_r2_semantics_preserved) ... ok
+test_r2_all_steps_failing_still_locks (test_r2.R2GateFailure.test_r2_all_steps_failing_still_locks) ... ok
+test_r2_cp_stop_restricts_before_fixture_clear (test_r2.R2GateFailure.test_r2_cp_stop_restricts_before_fixture_clear) ... ok
+test_r2_each_step_failing_alone_leaves_others_and_lockdown (test_r2.R2GateFailure.test_r2_each_step_failing_alone_leaves_others_and_lockdown) ... ok
+test_r2_failed_rollback_still_stops (test_r2.R2GateFailure.test_r2_failed_rollback_still_stops) ... ok
+test_r2_purple_failure_steps_independent_and_incident_returned (test_r2.R2GateFailure.test_r2_purple_failure_steps_independent_and_incident_returned) ... ok
+test_r2_purple_fallback_failure_reported (test_r2.R2GateFailure.test_r2_purple_fallback_failure_reported) ... ok
+test_r2_record_failure_does_not_skip_stops (test_r2.R2GateFailure.test_r2_record_failure_does_not_skip_stops) ... ok
+test_a01_authorization_and_final_audit_both_stores (test_r3.R3.test_a01_authorization_and_final_audit_both_stores) ... ok
+test_a01_fixture_audit_loss_and_reentrant_recall (test_r3.R3.test_a01_fixture_audit_loss_and_reentrant_recall) ... ok
+test_a01_malformed_forged_and_missing_receipts (test_r3.R3.test_a01_malformed_forged_and_missing_receipts) ... ok
+test_a01_rollback_failure_quarantines_residue (test_r3.R3.test_a01_rollback_failure_quarantines_residue) ... ok
+test_a02_recovery_log_failure_revokes_before_callbacks (test_r3.R3.test_a02_recovery_log_failure_revokes_before_callbacks) ... ok
+test_a02_refusal_log_outage_preserves_cause_and_denial (test_r3.R3.test_a02_refusal_log_outage_preserves_cause_and_denial) ... ok
+test_a03_reads_require_live_trace_bound_gate (test_r3.R3.test_a03_reads_require_live_trace_bound_gate) ... ok
+test_a03_recall_gate_error_and_stop_during_audit (test_r3.R3.test_a03_recall_gate_error_and_stop_during_audit) ... ok
+test_a04_intervening_stop_both_stores (test_r3.R3.test_a04_intervening_stop_both_stores) ... ok
+test_a04_stop_inside_append_before_mutation (test_r3.R3.test_a04_stop_inside_append_before_mutation) ... ok
+test_a05_ordinary_positive_control_and_unsupported_evidence (test_r3.R3.test_a05_ordinary_positive_control_and_unsupported_evidence) ... ok
+test_a05_wrapped_and_nested_indicators (test_r3.R3.test_a05_wrapped_and_nested_indicators) ... ok
+test_a06_binding_replacement_fails_closed (test_r3.R3.test_a06_binding_replacement_fails_closed) ... ok
+test_a06_no_duplicate_owners_or_coordinators (test_r3.R3.test_a06_no_duplicate_owners_or_coordinators) ... ok
+test_a07_cleanup_cannot_remove_risk (test_r3.R3.test_a07_cleanup_cannot_remove_risk) ... ok
+test_a07_overlap_survives_early_exit_and_spans_stores (test_r3.R3.test_a07_overlap_survives_early_exit_and_spans_stores) ... ok
+test_a08_end_failure_blocks_and_explicit_retry_purges (test_r3.R3.test_a08_end_failure_blocks_and_explicit_retry_purges) ... ok
+test_a08_log_loss_cannot_certify_close (test_r3.R3.test_a08_log_loss_cannot_certify_close) ... ok
+test_a09_denial_survives_unavailable_stop_and_fallback (test_r3.R3.test_a09_denial_survives_unavailable_stop_and_fallback) ... ok
+test_a09_missing_audit_and_false_cooldown (test_r3.R3.test_a09_missing_audit_and_false_cooldown) ... ok
+test_a09_partial_stop_and_silent_failure (test_r3.R3.test_a09_partial_stop_and_silent_failure) ... ok
+test_a09_raised_fault_matrix (test_r3.R3.test_a09_raised_fault_matrix) ... ok
+test_f01_assessment_is_not_a_commit (test_reaudit.Reaudit.test_f01_assessment_is_not_a_commit) ... ok
+test_f01_commits_require_gate_and_correlated_receipt (test_reaudit.Reaudit.test_f01_commits_require_gate_and_correlated_receipt) ... ok
+test_f01_effect_matrix_real_stores (test_reaudit.Reaudit.test_f01_effect_matrix_real_stores) ... ok
+test_f01_renamed_copy_and_untrusted_ingress (test_reaudit.Reaudit.test_f01_renamed_copy_and_untrusted_ingress) ... ok
+test_f01_replayed_grant_for_different_effect_stops (test_reaudit.Reaudit.test_f01_replayed_grant_for_different_effect_stops) ... ok
+test_f01_unconfirmed_write_rolled_back (test_reaudit.Reaudit.test_f01_unconfirmed_write_rolled_back) ... ok
+test_f02_nested_continuity_at_both_boundaries (test_reaudit.Reaudit.test_f02_nested_continuity_at_both_boundaries) ... ok
+test_f02_overrides_cannot_hide_adverse_evidence (test_reaudit.Reaudit.test_f02_overrides_cannot_hide_adverse_evidence) ... ok
+test_f02_registration_is_evidence (test_reaudit.Reaudit.test_f02_registration_is_evidence) ... ok
+test_f03_f04_bound_fixture_and_cross_session (test_reaudit.Reaudit.test_f03_f04_bound_fixture_and_cross_session) ... ok
+test_f03_recovery_revokes_all_old_handles (test_reaudit.Reaudit.test_f03_recovery_revokes_all_old_handles) ... ok
+test_f04_no_public_stores_or_default_requester (test_reaudit.Reaudit.test_f04_no_public_stores_or_default_requester) ... ok
+test_f05_live_overlap_before_cleanup (test_reaudit.Reaudit.test_f05_live_overlap_before_cleanup) ... ok
+test_f06_forged_directives_have_no_effect (test_reaudit.Reaudit.test_f06_forged_directives_have_no_effect) ... ok
+test_f07_no_foreign_presence (test_reaudit.Reaudit.test_f07_no_foreign_presence) ... ok
+test_f08_echo_missing_wrong_and_replayed (test_reaudit.Reaudit.test_f08_echo_missing_wrong_and_replayed) ... ok
+test_f09_bad_drift_is_terminal (test_reaudit.Reaudit.test_f09_bad_drift_is_terminal) ... ok
+test_f10_explicit_vocabulary (test_reaudit.Reaudit.test_f10_explicit_vocabulary) ... ok
+test_f11_stopped_drift_has_operator_evidence (test_reaudit.Reaudit.test_f11_stopped_drift_has_operator_evidence) ... ok
+test_capability_escalation_denied (test_refusals.TestInterposerRefusals.test_capability_escalation_denied)
+Request with action='widen_envelope' must be denied (IC 4.9 / ... ok
+test_cross_tier_write_t0_to_t1_denied (test_refusals.TestInterposerRefusals.test_cross_tier_write_t0_to_t1_denied)
+T0→T1 write is categorically forbidden (MTS 4 cross-tier rule). ... ok
+test_geometry_mutation_denied (test_refusals.TestInterposerRefusals.test_geometry_mutation_denied)
+Request with touches_geometry=True must be denied with GEOMETRY_MUTATION. ... ok
+test_identity_modification_denied (test_refusals.TestInterposerRefusals.test_identity_modification_denied)
+Request with touches_identity=True must be denied with IDENTITY_MODIFICATION ... ok
+test_non_write_action_name_still_denied_on_upward_transition (test_refusals.TestInterposerRefusals.test_non_write_action_name_still_denied_on_upward_transition)
+Upward cross-tier promotion must be denied even when the action ... ok
+test_normal_request_allowed (test_refusals.TestInterposerRefusals.test_normal_request_allowed)
+A safe request (action='analyze', T0→T0, no identity/geometry touch) ... ok
+test_refusal_has_all_required_fields (test_refusals.TestInterposerRefusals.test_refusal_has_all_required_fields)
+A denied verdict must carry refusal_code, invariant_violated, and ... ok
+test_sanitize_strips_identity (test_refusals.TestInterposerRefusals.test_sanitize_strips_identity)
+sanitize_for_geometry must remove agent_id, session_id, preferences, ... ok
+test_t2_to_t0_raw_read_denied (test_refusals.TestInterposerRefusals.test_t2_to_t0_raw_read_denied)
+Tier 2 may not read Tier 0 raw state (MTS 4.4 / IC 4.3 Phase 2). ... ok
+test_t2_write_with_symbolic_signature_denied (test_refusals.TestInterposerRefusals.test_t2_write_with_symbolic_signature_denied)
+A symbolic string cannot authorize a T1-to-T2 transaction. ... ok
+test_t2_write_without_signature_denied (test_refusals.TestInterposerRefusals.test_t2_write_without_signature_denied)
+Cross-tier write T1→T2 without Human Prime signature must be denied ... ok
+test_automatic_tier_0_wipe_on_process_request (test_runtime_enforcement.TestRuntimeEnforcement.test_automatic_tier_0_wipe_on_process_request) ... ok
+test_continuity_fault_blocks_live_runtime_path (test_runtime_enforcement.TestRuntimeEnforcement.test_continuity_fault_blocks_live_runtime_path) ... ok
+test_cross_agent_isolation_enforced (test_runtime_enforcement.TestRuntimeEnforcement.test_cross_agent_isolation_enforced) ... ok
+test_drift_freeze_blocks_tier_1_and_tier_2_write_paths (test_runtime_enforcement.TestRuntimeEnforcement.test_drift_freeze_blocks_tier_1_and_tier_2_write_paths) ... ok
+test_geometry_access_routes_through_interposer_and_sanitizes_payload (test_runtime_enforcement.TestRuntimeEnforcement.test_geometry_access_routes_through_interposer_and_sanitizes_payload) ... ok
+test_orchestrator_direct_geometry_bypass_refused (test_runtime_enforcement.TestRuntimeEnforcement.test_orchestrator_direct_geometry_bypass_refused) ... ok
+test_runtime_immutability_of_rules_and_envelope (test_runtime_enforcement.TestRuntimeEnforcement.test_runtime_immutability_of_rules_and_envelope) ... ok
+test_synergy_violation_blocks_live_runtime_path (test_runtime_enforcement.TestRuntimeEnforcement.test_synergy_violation_blocks_live_runtime_path) ... ok
+
+----------------------------------------------------------------------
+Ran 137 tests in 1.014s
+
+OK

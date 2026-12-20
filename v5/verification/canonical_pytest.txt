@@ -1,0 +1,12 @@
+============================= test session starts =============================
+collecting ... collected 7 items
+
+test_integrity_unit_v4_2.py::test_unweighted_correction_converges PASSED [ 14%]
+test_integrity_unit_v4_2.py::test_weighted_correction_converges PASSED   [ 28%]
+test_integrity_unit_v4_2.py::test_domain_rejection_returns_converged_inadmissible PASSED [ 42%]
+test_integrity_unit_v4_2.py::test_metric_validation_rejects_invalid[matrix0-pd-non-symmetric] PASSED [ 57%]
+test_integrity_unit_v4_2.py::test_metric_validation_rejects_invalid[matrix1-pd-non-positive-definite] PASSED [ 71%]
+test_integrity_unit_v4_2.py::test_metric_validation_rejects_invalid[matrix2-psd-non-positive-semidefinite] PASSED [ 85%]
+test_integrity_unit_v4_2.py::test_max_iterations_when_unsatisfiable PASSED [100%]
+
+============================== 7 passed in 0.15s ==============================

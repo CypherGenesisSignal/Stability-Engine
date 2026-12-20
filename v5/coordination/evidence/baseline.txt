@@ -1,0 +1,7 @@
+B00 archive and file map verified 37
+Package file checksums verified 117
+B03 runtime files verified 38
+Release records verified 203
+Ran 137 tests in 0.897s OK
+Demo 6/6 OK
+Python 3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]

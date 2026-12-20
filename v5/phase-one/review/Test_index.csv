@@ -1,0 +1,138 @@
+﻿test,location,requirements,result,run
+test_b01.test_ac03_04_bad_evidence_stops_before_dispatch,tests/test_b01.py:28,R03 R04,Pass,R3-tests.txt
+test_b01.test_ac03_detached_observation,tests/test_b01.py:15,R03,Pass,R3-tests.txt
+test_b01.test_ac04_hops_and_tampering,tests/test_b01.py:36,R04,Pass,R3-tests.txt
+test_b01.test_ac05_p03_characterization,tests/test_b01.py:60,R05,Pass,R3-tests.txt
+test_b01.test_ac06_detached_fifo,tests/test_b01.py:69,R06,Pass,R3-tests.txt
+test_b01.test_ac06_invalid_or_failed_delivery,tests/test_b01.py:89,R06,Pass,R3-tests.txt
+test_b02.test_ac06_47_delivery_evidence,tests/test_b02.py:18,R06 R47,Pass,R3-tests.txt
+test_b02.test_ac07_14_eight_phase_triples,tests/test_b02.py:70,R07 R11 R14,Pass,R3-tests.txt
+test_b02.test_ac08_09_10_deny_unverified_elevation,tests/test_b02.py:88,R08 R09 R10,Pass,R3-tests.txt
+test_b02.test_ac12_13_preserve_adverse_flags_and_cool,tests/test_b02.py:99,R12 R13,Pass,R3-tests.txt
+test_b02.test_ac14_conflicting_metadata,tests/test_b02.py:111,R14,Pass,R3-tests.txt
+test_b02.test_ac15_failed_cooldown_is_visible,tests/test_b02.py:136,R15,Pass,R3-tests.txt
+test_b02.test_ac15_incomplete_stale_or_contradictory_grant_stops_instance,tests/test_b02.py:119,R15,Pass,R3-tests.txt
+test_b02.test_ac47_no_fallback_or_unrelated_dispatch,tests/test_b02.py:33,R47,Pass,R3-tests.txt
+test_b02.test_ac47_original_incoherent_vectors_hold_without_retry,tests/test_b02.py:144,R47,Pass,R3-tests.txt
+test_b02.test_ac47_refusal_and_null_resolution,tests/test_b02.py:157,R47,Pass,R3-tests.txt
+test_b02.test_ac47_wrong_receipt_or_timeout,tests/test_b02.py:55,R47,Pass,R3-tests.txt
+test_b03.test_ac15_ac47_preserve_explicit_refusals,tests/test_b03.py:201,R15 R47,Pass,R3-tests.txt
+test_b03.test_ac16_ac21_all_exits_and_no_raw_history,tests/test_b03.py:17,R16 R21,Pass,R3-tests.txt
+test_b03.test_ac16_cancellation_unwinds_without_swallowing,tests/test_b03.py:55,R16,Pass,R3-tests.txt
+test_b03.test_ac17_28_freeze_denial_and_fresh_control,tests/test_b03.py:100,R17 R28,Pass,R3-tests.txt
+test_b03.test_ac17_end_two_sessions_two_agents,tests/test_b03.py:69,R17,Pass,R3-tests.txt
+test_b03.test_ac18_19_disabled_t2_and_local_direction,tests/test_b03.py:114,R18 R19,Pass,R3-tests.txt
+test_b03.test_ac19_explicit_purple_declarations,tests/test_b03.py:131,R19,Pass,R3-tests.txt
+test_b03.test_ac20_nested_markers_and_empty_actor,tests/test_b03.py:147,R20,Pass,R3-tests.txt
+test_b03.test_ac21_mutable_views_and_evidence_loss,tests/test_b03.py:157,R21,Pass,R3-tests.txt
+test_b03.test_ac27_missing_mode_and_read_only,tests/test_b03.py:170,R27,Pass,R3-tests.txt
+test_b03.test_ac27_routes_fixed_independent_of_arrival,tests/test_b03.py:178,R27,Pass,R3-tests.txt
+test_b03.test_ac28_no_retry_or_unconfirmed_cooldown,tests/test_b03.py:188,R28,Pass,R3-tests.txt
+test_contract_v4_2.test_adapter_gate_denies_memory_audit_unknown_and_missing_gate,tests/test_contract_v4_2.py:67,R07 R21,Pass,R3-tests.txt
+test_contract_v4_2.test_audit_snapshots_survive_caller_mutation_and_tier_cleanup,tests/test_contract_v4_2.py:75,R21,Pass,R3-tests.txt
+test_contract_v4_2.test_geometry_cannot_be_rebound_or_unsealed_via_normal_assignment,tests/test_contract_v4_2.py:59,R07 R10,Pass,R3-tests.txt
+test_contract_v4_2.test_geometry_refusal_and_malformed_result_cannot_be_success,tests/test_contract_v4_2.py:133,R07 R15 R47,Pass,R3-tests.txt
+test_contract_v4_2.test_local_explicit_read_and_write_remain_allowed,tests/test_contract_v4_2.py:41,R19,Pass,R3-tests.txt
+test_contract_v4_2.test_missing_geometry_gate_cannot_be_success,tests/test_contract_v4_2.py:139,R07 R47,Pass,R3-tests.txt
+test_contract_v4_2.test_missing_invalid_or_conflicting_schema_refused,tests/test_contract_v4_2.py:21,R19,Pass,R3-tests.txt
+test_contract_v4_2.test_mock_recall_isolated_and_detached,tests/test_contract_v4_2.py:117,R17,Pass,R3-tests.txt
+test_contract_v4_2.test_mock_rejects_invalid_tier_instead_of_defaulting,tests/test_contract_v4_2.py:111,R14,Pass,R3-tests.txt
+test_contract_v4_2.test_mock_symbolic_token_never_creates_t2_data,tests/test_contract_v4_2.py:128,R09 R18,Pass,R3-tests.txt
+test_contract_v4_2.test_nested_geometry_sanitization_does_not_mutate_input,tests/test_contract_v4_2.py:51,R07,Pass,R3-tests.txt
+test_contract_v4_2.test_raw_t0_t2_both_directions_and_operations,tests/test_contract_v4_2.py:13,R18 R19,Pass,R3-tests.txt
+test_contract_v4_2.test_runtime_evidence_not_written_to_agent_memory_or_returned_as_history,tests/test_contract_v4_2.py:94,R21,Pass,R3-tests.txt
+test_contract_v4_2.test_symbolic_authority_cannot_grant_or_be_reused,tests/test_contract_v4_2.py:33,R09,Pass,R3-tests.txt
+test_contract_v4_2.test_tier_freeze_cannot_be_bypassed_through_nested_aliases,tests/test_contract_v4_2.py:101,R17,Pass,R3-tests.txt
+test_contract_v4_2.test_upward_write_denied_despite_benign_action,tests/test_contract_v4_2.py:47,R19,Pass,R3-tests.txt
+test_memory_boundaries.test_audit_trail_records_all_actions,tests/test_memory_boundaries.py:130,R21,Pass,R3-tests.txt
+test_memory_boundaries.test_recall_requires_consent_for_tier_2,tests/test_memory_boundaries.py:162,R17 R18,Pass,R3-tests.txt
+test_memory_boundaries.test_tier_0_data_isolated,tests/test_memory_boundaries.py:186,R16,Pass,R3-tests.txt
+test_memory_boundaries.test_tier_0_write_allowed,tests/test_memory_boundaries.py:49,R16,Pass,R3-tests.txt
+test_memory_boundaries.test_tier_1_write_allowed,tests/test_memory_boundaries.py:64,R17,Pass,R3-tests.txt
+test_memory_boundaries.test_tier_2_write_with_invalid_consent_denied,tests/test_memory_boundaries.py:114,R18,Pass,R3-tests.txt
+test_memory_boundaries.test_tier_2_write_with_symbolic_token_denied,tests/test_memory_boundaries.py:99,R09 R18,Pass,R3-tests.txt
+test_memory_boundaries.test_tier_2_write_without_consent_denied,tests/test_memory_boundaries.py:80,R18,Pass,R3-tests.txt
+test_qams_traceability.test_deterministic_routing,tests/test_qams_traceability.py:132,R06,Pass,R3-tests.txt
+test_qams_traceability.test_handler_registration_and_dispatch,tests/test_qams_traceability.py:171,R06,Pass,R3-tests.txt
+test_qams_traceability.test_message_has_payload_hash,tests/test_qams_traceability.py:65,R06,Pass,R3-tests.txt
+test_qams_traceability.test_message_has_trace_id,tests/test_qams_traceability.py:52,R06,Pass,R3-tests.txt
+test_qams_traceability.test_message_lineage_by_trace_id,tests/test_qams_traceability.py:98,R06,Pass,R3-tests.txt
+test_qams_traceability.test_qams_does_not_modify_payload,tests/test_qams_traceability.py:201,R06,Pass,R3-tests.txt
+test_qams_traceability.test_transport_log_records_all,tests/test_qams_traceability.py:79,R06,Pass,R3-tests.txt
+test_qams_traceability.test_unknown_destination_rejected,tests/test_qams_traceability.py:153,R06,Pass,R3-tests.txt
+test_reaudit.test_f01_assessment_is_not_a_commit,tests/test_reaudit.py:69,R16 R17 R19 R21,Pass,R3-tests.txt
+test_reaudit.test_f01_commits_require_gate_and_correlated_receipt,tests/test_reaudit.py:25,R16 R17 R19 R21,Pass,R3-tests.txt
+test_reaudit.test_f01_effect_matrix_real_stores,tests/test_reaudit.py:39,R16 R17 R19 R21,Pass,R3-tests.txt
+test_reaudit.test_f01_renamed_copy_and_untrusted_ingress,tests/test_reaudit.py:58,R16 R17 R19 R21,Pass,R3-tests.txt
+test_reaudit.test_f01_replayed_grant_for_different_effect_stops,tests/test_reaudit.py:78,R16 R17 R19 R21,Pass,R3-tests.txt
+test_reaudit.test_f01_unconfirmed_write_rolled_back,tests/test_reaudit.py:86,R16 R17 R19 R21,Pass,R3-tests.txt
+test_reaudit.test_f02_nested_continuity_at_both_boundaries,tests/test_reaudit.py:111,R12 R20,Pass,R3-tests.txt
+test_reaudit.test_f02_overrides_cannot_hide_adverse_evidence,tests/test_reaudit.py:101,R12 R20,Pass,R3-tests.txt
+test_reaudit.test_f02_registration_is_evidence,tests/test_reaudit.py:120,R12 R20,Pass,R3-tests.txt
+test_reaudit.test_f03_f04_bound_fixture_and_cross_session,tests/test_reaudit.py:164,R08 R15 R17 R28,Pass,R3-tests.txt
+test_reaudit.test_f03_recovery_revokes_all_old_handles,tests/test_reaudit.py:131,R15 R17 R28,Pass,R3-tests.txt
+test_reaudit.test_f04_no_public_stores_or_default_requester,tests/test_reaudit.py:150,R08 R17,Pass,R3-tests.txt
+test_reaudit.test_f05_live_overlap_before_cleanup,tests/test_reaudit.py:178,R13 R20,Pass,R3-tests.txt
+test_reaudit.test_f06_forged_directives_have_no_effect,tests/test_reaudit.py:188,R10 R27,Pass,R3-tests.txt
+test_reaudit.test_f07_no_foreign_presence,tests/test_reaudit.py:204,R07 R17,Pass,R3-tests.txt
+test_reaudit.test_f08_echo_missing_wrong_and_replayed,tests/test_reaudit.py:216,R06 R07 R47,Pass,R3-tests.txt
+test_reaudit.test_f09_bad_drift_is_terminal,tests/test_reaudit.py:235,R15 R28,Pass,R3-tests.txt
+test_reaudit.test_f10_explicit_vocabulary,tests/test_reaudit.py:246,R14,Pass,R3-tests.txt
+test_reaudit.test_f11_stopped_drift_has_operator_evidence,tests/test_reaudit.py:257,R21 R28,Pass,R3-tests.txt
+test_refusals.test_capability_escalation_denied,tests/test_refusals.py:64,R09,Pass,R3-tests.txt
+test_refusals.test_cross_tier_write_t0_to_t1_denied,tests/test_refusals.py:224,R19,Pass,R3-tests.txt
+test_refusals.test_geometry_mutation_denied,tests/test_refusals.py:128,R07,Pass,R3-tests.txt
+test_refusals.test_identity_modification_denied,tests/test_refusals.py:47,R08,Pass,R3-tests.txt
+test_refusals.test_non_write_action_name_still_denied_on_upward_transition,tests/test_refusals.py:245,R19,Pass,R3-tests.txt
+test_refusals.test_normal_request_allowed,tests/test_refusals.py:144,R14 R15,Pass,R3-tests.txt
+test_refusals.test_refusal_has_all_required_fields,tests/test_refusals.py:167,R15,Pass,R3-tests.txt
+test_refusals.test_sanitize_strips_identity,tests/test_refusals.py:194,R08,Pass,R3-tests.txt
+test_refusals.test_t2_to_t0_raw_read_denied,tests/test_refusals.py:266,R18,Pass,R3-tests.txt
+test_refusals.test_t2_write_with_symbolic_signature_denied,tests/test_refusals.py:108,R09 R18,Pass,R3-tests.txt
+test_refusals.test_t2_write_without_signature_denied,tests/test_refusals.py:81,R09 R18,Pass,R3-tests.txt
+test_runtime_enforcement.test_automatic_tier_0_wipe_on_process_request,tests/test_runtime_enforcement.py:122,R16,Pass,R3-tests.txt
+test_runtime_enforcement.test_continuity_fault_blocks_live_runtime_path,tests/test_runtime_enforcement.py:180,R20,Pass,R3-tests.txt
+test_runtime_enforcement.test_cross_agent_isolation_enforced,tests/test_runtime_enforcement.py:147,R17,Pass,R3-tests.txt
+test_runtime_enforcement.test_drift_freeze_blocks_tier_1_and_tier_2_write_paths,tests/test_runtime_enforcement.py:201,R17 R18 R28,Pass,R3-tests.txt
+test_runtime_enforcement.test_geometry_access_routes_through_interposer_and_sanitizes_payload,tests/test_runtime_enforcement.py:105,R07,Pass,R3-tests.txt
+test_runtime_enforcement.test_orchestrator_direct_geometry_bypass_refused,tests/test_runtime_enforcement.py:172,R07,Pass,R3-tests.txt
+test_runtime_enforcement.test_runtime_immutability_of_rules_and_envelope,tests/test_runtime_enforcement.py:114,R10 R11,Pass,R3-tests.txt
+test_runtime_enforcement.test_synergy_violation_blocks_live_runtime_path,tests/test_runtime_enforcement.py:189,R12,Pass,R3-tests.txt
+test_r2.test_r2_cp_refuses_mismatched_or_missing_gate_authority,tests/test_r2.py:41,R10 R15 R27,Pass,R3-tests.txt
+test_r2.test_r2_cp_refuses_lying_gate,tests/test_r2.py:50,R10 R15 R27,Pass,R3-tests.txt
+test_r2.test_r2_purple_refuses_foreign_gate_or_authority,tests/test_r2.py:58,R10 R15 R27,Pass,R3-tests.txt
+test_r2.test_r2_accepts_authority_is_oracle_only,tests/test_r2.py:70,R10 R15 R27,Pass,R3-tests.txt
+test_r2.test_r2_each_step_failing_alone_leaves_others_and_lockdown,tests/test_r2.py:103,R15 R21,Pass,R3-tests.txt
+test_r2.test_r2_record_failure_does_not_skip_stops,tests/test_r2.py:125,R15 R21,Pass,R3-tests.txt
+test_r2.test_r2_all_steps_failing_still_locks,tests/test_r2.py:140,R15 R21,Pass,R3-tests.txt
+test_r2.test_r2_failed_rollback_still_stops,tests/test_r2.py:152,R15 R21,Pass,R3-tests.txt
+test_r2.test_r2_cp_stop_restricts_before_fixture_clear,tests/test_r2.py:169,R15 R21,Pass,R3-tests.txt
+test_r2.test_r2_purple_failure_steps_independent_and_incident_returned,tests/test_r2.py:179,R15 R21,Pass,R3-tests.txt
+test_r2.test_r2_purple_fallback_failure_reported,tests/test_r2.py:201,R15 R21,Pass,R3-tests.txt
+test_r2.test_r2_case_variants_detected,tests/test_r2.py:222,R20,Pass,R3-tests.txt
+test_r2.test_r2_semantics_preserved,tests/test_r2.py:232,R20,Pass,R3-tests.txt
+test_r2.test_r2_nested_case_variants_detected,tests/test_r2.py:247,R20,Pass,R3-tests.txt
+test_r2.test_r2_live_assessment_refuses_case_variant,tests/test_r2.py:256,R20,Pass,R3-tests.txt
+test_r2.test_r2_commit_refuses_case_variant,tests/test_r2.py:265,R20,Pass,R3-tests.txt
+test_r3.test_a01_authorization_and_final_audit_both_stores,tests/test_r3.py:39,R15 R17 R21 R47,Pass,R3-tests.txt
+test_r3.test_a01_fixture_audit_loss_and_reentrant_recall,tests/test_r3.py:60,R15 R17 R21 R47,Pass,R3-tests.txt
+test_r3.test_a01_malformed_forged_and_missing_receipts,tests/test_r3.py:75,R15 R17 R21 R47,Pass,R3-tests.txt
+test_r3.test_a01_rollback_failure_quarantines_residue,tests/test_r3.py:100,R15 R17 R21 R47,Pass,R3-tests.txt
+test_r3.test_a02_recovery_log_failure_revokes_before_callbacks,tests/test_r3.py:118,R15 R21 R28,Pass,R3-tests.txt
+test_r3.test_a02_refusal_log_outage_preserves_cause_and_denial,tests/test_r3.py:140,R15 R21 R28,Pass,R3-tests.txt
+test_r3.test_a03_reads_require_live_trace_bound_gate,tests/test_r3.py:148,R07 R14 R17,Pass,R3-tests.txt
+test_r3.test_a03_recall_gate_error_and_stop_during_audit,tests/test_r3.py:161,R07 R14 R17,Pass,R3-tests.txt
+test_r3.test_a04_intervening_stop_both_stores,tests/test_r3.py:175,R14 R15 R27,Pass,R3-tests.txt
+test_r3.test_a04_stop_inside_append_before_mutation,tests/test_r3.py:194,R14 R15 R27,Pass,R3-tests.txt
+test_r3.test_a05_wrapped_and_nested_indicators,tests/test_r3.py:204,R20,Pass,R3-tests.txt
+test_r3.test_a05_ordinary_positive_control_and_unsupported_evidence,tests/test_r3.py:217,R20,Pass,R3-tests.txt
+test_r3.test_a06_no_duplicate_owners_or_coordinators,tests/test_r3.py:225,R07 R27,Pass,R3-tests.txt
+test_r3.test_a06_binding_replacement_fails_closed,tests/test_r3.py:238,R07 R27,Pass,R3-tests.txt
+test_r3.test_a07_overlap_survives_early_exit_and_spans_stores,tests/test_r3.py:251,R16 R20,Pass,R3-tests.txt
+test_r3.test_a07_cleanup_cannot_remove_risk,tests/test_r3.py:273,R16 R20,Pass,R3-tests.txt
+test_r3.test_a08_end_failure_blocks_and_explicit_retry_purges,tests/test_r3.py:280,R17 R28,Pass,R3-tests.txt
+test_r3.test_a08_log_loss_cannot_certify_close,tests/test_r3.py:297,R17 R28,Pass,R3-tests.txt
+test_r3.test_a09_raised_fault_matrix,tests/test_r3.py:308,R15 R21 R47,Pass,R3-tests.txt
+test_r3.test_a09_partial_stop_and_silent_failure,tests/test_r3.py:335,R15 R21 R47,Pass,R3-tests.txt
+test_r3.test_a09_missing_audit_and_false_cooldown,tests/test_r3.py:353,R15 R21 R47,Pass,R3-tests.txt
+test_r3.test_a09_denial_survives_unavailable_stop_and_fallback,tests/test_r3.py:365,R15 R21 R47,Pass,R3-tests.txt

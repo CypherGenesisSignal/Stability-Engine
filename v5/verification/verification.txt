@@ -1,0 +1,4 @@
+R34-R39: 44 distinct trace records linked to 44 approved matrix rows.
+20 historical plus 6 supplemental plus 14 simulated returns matched local observations.
+4 withheld without execution: S05 S06 S07 S08. No dependent policy accepted.
+No synthetic state or version change observed. No protected state connected.

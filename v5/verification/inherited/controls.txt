@@ -1,0 +1,54 @@
+OK original repeat matches captured evidence excluding traceback frames
+OK r1_reaudit repeat matches captured evidence excluding traceback frames
+OK r3 repeat matches captured evidence excluding traceback frames
+OK original parity with R2 ignoring traceback frames
+OK r1_reaudit parity with R2 ignoring traceback frames
+OK paired record keys
+OK A01 fixture_audit
+OK A01 final_audit
+OK A01 rollback
+OK A01 first_audit
+OK A01 silent_audit
+OK A01 receipt_unconfirmed
+OK A01 receipt_refused
+OK A01 receipt_false_success
+OK A01 residual internal row reported, no recall
+OK A02 isolation and refusal audit loss
+OK A03 live read and stopped read
+OK A04 stop
+OK A04 isolation
+OK A04 session
+OK A05 2000 ordinary inputs and 35 spelling trials
+OK A05 alias
+OK A05 mixed
+OK A05 duplicate
+OK A05 tuple
+OK A05 ordered
+OK A05 userdict
+OK A05 list_subclass
+OK A05 linked
+OK A05 fold
+OK A06 single owner and no split assessment
+OK A07 overlap_analyze_data
+OK A07 overlap_unknown
+OK A07 overlap_nodecl
+OK A07 overlap_foreign
+OK A07 overlap_fixture_pair
+OK A07 overlap_split_store
+OK A08 direct full purge bypasses failed operation-clear dependency
+OK A09 write_16 combinations
+OK A09 purple_16 combinations
+OK A09 noop_stop observed state
+OK A09 noop_all observed state
+OK A09 partial observed state
+OK A09 single_noop_seeded observed state
+OK A09 failed_fallback observed state
+OK A09 bad_cooldown observed state
+OK A09 bad_clear observed state
+OK A09 all_log observed state
+OK A09 silent sink and false cooldown
+Remaining coverage limits, not counted as adverse indicators by the inherited heuristic:
+mapping assessed True control store counts [0, 1]
+hyphen assessed True control store counts [0, 1]
+value assessed True control store counts [0, 1]
+space assessed True control store counts [0, 1]

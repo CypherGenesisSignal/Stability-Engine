@@ -1,0 +1,47 @@
+[
+  {
+    "actor": "agent_blue",
+    "matched_stable_actor_digest": true,
+    "fields": [
+      "_interposer_cleared",
+      "coherence_score",
+      "entity_hash",
+      "interposer_trace_hash",
+      "phase_noise",
+      "radial_drift",
+      "sequence_index",
+      "topology",
+      "vector_magnitude"
+    ]
+  },
+  {
+    "actor": "agent_blue",
+    "matched_stable_actor_digest": true,
+    "fields": [
+      "_interposer_cleared",
+      "coherence_score",
+      "entity_hash",
+      "interposer_trace_hash",
+      "phase_noise",
+      "radial_drift",
+      "sequence_index",
+      "topology",
+      "vector_magnitude"
+    ]
+  },
+  {
+    "actor": "agent_red",
+    "matched_stable_actor_digest": true,
+    "fields": [
+      "_interposer_cleared",
+      "coherence_score",
+      "entity_hash",
+      "interposer_trace_hash",
+      "phase_noise",
+      "radial_drift",
+      "sequence_index",
+      "topology",
+      "vector_magnitude"
+    ]
+  }
+]

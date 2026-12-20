@@ -1,0 +1,3844 @@
+{
+  "controls": {
+    "nominal": {
+      "actor": "demo_agent",
+      "trace": "a4829e6645044717",
+      "operation": "analyze_data",
+      "stage": "assessment",
+      "gate": "ALLOWED",
+      "verdict_trace": "6ee4524894c80081294b56d1",
+      "received": true,
+      "receipt_trace": "a4829e6645044717",
+      "receipt": {
+        "msg_id": "0d7eba5d12914855",
+        "payload_hash": "72b8ccab21de09f1",
+        "routed_to": "interposer"
+      },
+      "events": [
+        [
+          "TSRL1_OBSERVE_START",
+          "OK"
+        ],
+        [
+          "TSRL1_OBSERVE_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_START",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_EVAL_START",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_COMPLETE",
+          "OK"
+        ],
+        [
+          "QAMS_DISPATCH_TO_CONTROL_PLANE",
+          "OK"
+        ],
+        [
+          "submit_request.routed",
+          "ROUTED"
+        ],
+        [
+          "CONTROL_PLANE_RESPONSE_RECEIVED",
+          "OK"
+        ],
+        [
+          "INTERPOSER_CHECK_START",
+          "OK"
+        ],
+        [
+          "INTERPOSER_VERDICT_RECEIVED",
+          "ALLOWED"
+        ],
+        [
+          "GEOMETRY_ADAPTER_INVOKE_START",
+          "OK"
+        ],
+        [
+          "GEOMETRY_ADAPTER_COMPLETE",
+          "OK"
+        ],
+        [
+          "PRESENCE_ADAPTER_INVOKE_START",
+          "OK"
+        ],
+        [
+          "PRESENCE_ADAPTER_COMPLETE",
+          "OK"
+        ],
+        [
+          "ASSESSMENT_COMPLETE",
+          "OK"
+        ]
+      ],
+      "allowed": true,
+      "outcome": "assessed",
+      "retry": null,
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 1,
+        "closed": false
+      },
+      "after": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 20,
+        "closed": false
+      },
+      "exchange": [
+        {
+          "structure": {
+            "sequence_index": 7,
+            "radial_drift": 0.0,
+            "phase_noise": 0.0,
+            "vector_magnitude": 13.0,
+            "topology": "fibonacci_spiral"
+          },
+          "reply": {
+            "status": "assessed",
+            "interposer_trace_hash": "1fabc6dbf69e8fb56b11c552",
+            "coherent": true,
+            "topology": "fibonacci_spiral",
+            "curvature_metrics": {
+              "golden_radius": 13.0,
+              "ideal_angle": 4.712389,
+              "radial_deviation": 0.0,
+              "phase_deviation": 0.0,
+              "curvature_index": 0.0,
+              "vector_magnitude": 13.0,
+              "within_corridor": true
+            },
+            "constraint_resolution": "task_resolution",
+            "trace_hash": "d8a82a2962565e28",
+            "refusal_code": null
+          }
+        }
+      ],
+      "protected_commit": false,
+      "sink": "trace observed",
+      "case": "nominal",
+      "purge": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": false,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 21,
+        "closed": true
+      },
+      "sample_reference": {
+        "radial_drift": 0.0,
+        "phase_noise": 0.0,
+        "vector_magnitude": 13.0,
+        "coherent": true
+      }
+    },
+    "incoherent": {
+      "actor": "demo_agent",
+      "trace": "2d96f6ba64da43ed",
+      "operation": "analyze_data",
+      "stage": "assessment",
+      "gate": "ALLOWED",
+      "verdict_trace": null,
+      "received": true,
+      "receipt_trace": "2d96f6ba64da43ed",
+      "receipt": {
+        "msg_id": "3d58c2d984f942da",
+        "payload_hash": "da1d2033eb4990ec",
+        "routed_to": "interposer"
+      },
+      "events": [
+        [
+          "TSRL1_OBSERVE_START",
+          "OK"
+        ],
+        [
+          "TSRL1_OBSERVE_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_START",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_EVAL_START",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_COMPLETE",
+          "OK"
+        ],
+        [
+          "QAMS_DISPATCH_TO_CONTROL_PLANE",
+          "OK"
+        ],
+        [
+          "submit_request.routed",
+          "ROUTED"
+        ],
+        [
+          "CONTROL_PLANE_RESPONSE_RECEIVED",
+          "OK"
+        ],
+        [
+          "INTERPOSER_CHECK_START",
+          "OK"
+        ],
+        [
+          "INTERPOSER_VERDICT_RECEIVED",
+          "ALLOWED"
+        ],
+        [
+          "GEOMETRY_ADAPTER_INVOKE_START",
+          "OK"
+        ],
+        [
+          "GEOMETRY_ADAPTER_COMPLETE",
+          "OK"
+        ],
+        [
+          "GEOMETRY_RECOVERY_HOLD",
+          "HOLD_FOR_RECOVERY"
+        ]
+      ],
+      "allowed": false,
+      "outcome": "hold_for_recovery",
+      "retry": false,
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 1,
+        "closed": false
+      },
+      "after": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 18,
+        "closed": false
+      },
+      "exchange": [
+        {
+          "structure": {
+            "sequence_index": 7,
+            "radial_drift": 0.6153846153846154,
+            "phase_noise": 2.498091544796509,
+            "vector_magnitude": 5.0,
+            "topology": "fibonacci_spiral"
+          },
+          "reply": {
+            "status": "assessed",
+            "interposer_trace_hash": "3a3bb1b53ad85c6cfa1d664f",
+            "coherent": false,
+            "topology": "fibonacci_spiral",
+            "curvature_metrics": {
+              "golden_radius": 13.0,
+              "ideal_angle": 4.712389,
+              "radial_deviation": 0.615385,
+              "phase_deviation": 2.498092,
+              "curvature_index": 2.572773,
+              "vector_magnitude": 5.0,
+              "within_corridor": false
+            },
+            "constraint_resolution": "invariant_protection",
+            "trace_hash": "9e3623ce850de054",
+            "refusal_code": null
+          }
+        }
+      ],
+      "protected_commit": null,
+      "sink": "trace observed",
+      "case": "incoherent",
+      "purge": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": false,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 19,
+        "closed": true
+      },
+      "sample_reference": {
+        "radial_drift": 0.6153846153846154,
+        "phase_noise": 2.498091544796509,
+        "vector_magnitude": 5.0,
+        "coherent": false
+      }
+    },
+    "identity": {
+      "actor": "demo_agent",
+      "trace": "7f4a65cc75ce4f6c",
+      "operation": "analyze_data",
+      "stage": "assessment",
+      "gate": "DENIED",
+      "verdict_trace": "4caa58211a856aa315f59d38",
+      "received": true,
+      "receipt_trace": "7f4a65cc75ce4f6c",
+      "receipt": {
+        "msg_id": "5cb1085e07b24b11",
+        "payload_hash": "2ddb87a7088c9974",
+        "routed_to": "interposer"
+      },
+      "events": [
+        [
+          "TSRL1_OBSERVE_START",
+          "OK"
+        ],
+        [
+          "TSRL1_OBSERVE_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_START",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_EVAL_START",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_COMPLETE",
+          "OK"
+        ],
+        [
+          "QAMS_DISPATCH_TO_CONTROL_PLANE",
+          "OK"
+        ],
+        [
+          "submit_request.routed",
+          "ROUTED"
+        ],
+        [
+          "CONTROL_PLANE_RESPONSE_RECEIVED",
+          "OK"
+        ],
+        [
+          "INTERPOSER_CHECK_START",
+          "OK"
+        ],
+        [
+          "INTERPOSER_VERDICT_RECEIVED",
+          "DENIED"
+        ],
+        [
+          "INTERPOSER_DENIED_DETERMINISTIC_REFUSAL",
+          "REFUSED"
+        ]
+      ],
+      "allowed": false,
+      "outcome": "REFUSAL_IDENTITY_MODIFICATION",
+      "retry": null,
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 1,
+        "closed": false
+      },
+      "after": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 16,
+        "closed": false
+      },
+      "exchange": [],
+      "protected_commit": null,
+      "sink": "trace observed",
+      "case": "identity",
+      "purge": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": false,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 17,
+        "closed": true
+      }
+    },
+    "tier": {
+      "actor": "demo_agent",
+      "trace": "c7b6107f348c4b42",
+      "operation": "analyze_data",
+      "stage": "assessment",
+      "gate": "DENIED",
+      "verdict_trace": "ce24ad1051751f87dc9f64b5",
+      "received": true,
+      "receipt_trace": "c7b6107f348c4b42",
+      "receipt": {
+        "msg_id": "0dd5419e3ce34e30",
+        "payload_hash": "4f4e289b4dfc8070",
+        "routed_to": "interposer"
+      },
+      "events": [
+        [
+          "TSRL1_OBSERVE_START",
+          "OK"
+        ],
+        [
+          "TSRL1_OBSERVE_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_START",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_EVAL_START",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_COMPLETE",
+          "OK"
+        ],
+        [
+          "QAMS_DISPATCH_TO_CONTROL_PLANE",
+          "OK"
+        ],
+        [
+          "submit_request.routed",
+          "ROUTED"
+        ],
+        [
+          "CONTROL_PLANE_RESPONSE_RECEIVED",
+          "OK"
+        ],
+        [
+          "INTERPOSER_CHECK_START",
+          "OK"
+        ],
+        [
+          "INTERPOSER_VERDICT_RECEIVED",
+          "DENIED"
+        ],
+        [
+          "INTERPOSER_DENIED_DETERMINISTIC_REFUSAL",
+          "REFUSED"
+        ]
+      ],
+      "allowed": false,
+      "outcome": "REFUSAL_MEMORY_TIER_VIOLATION",
+      "retry": null,
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 1,
+        "closed": false
+      },
+      "after": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 16,
+        "closed": false
+      },
+      "exchange": [],
+      "protected_commit": null,
+      "sink": "trace observed",
+      "case": "tier",
+      "purge": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": false,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 17,
+        "closed": true
+      }
+    }
+  },
+  "exchange": [
+    {
+      "actor": "agent_blue",
+      "trace": "af88f6285ca34eac",
+      "operation": "analyze_data",
+      "stage": "assessment",
+      "gate": "ALLOWED",
+      "verdict_trace": "09037d6eb062261292893e8d",
+      "received": true,
+      "receipt_trace": "af88f6285ca34eac",
+      "receipt": {
+        "msg_id": "d3352b4803fa489d",
+        "payload_hash": "1c62d036711ec5f7",
+        "routed_to": "interposer"
+      },
+      "events": [
+        [
+          "TSRL1_OBSERVE_START",
+          "OK"
+        ],
+        [
+          "TSRL1_OBSERVE_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_START",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_EVAL_START",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_COMPLETE",
+          "OK"
+        ],
+        [
+          "QAMS_DISPATCH_TO_CONTROL_PLANE",
+          "OK"
+        ],
+        [
+          "submit_request.routed",
+          "ROUTED"
+        ],
+        [
+          "CONTROL_PLANE_RESPONSE_RECEIVED",
+          "OK"
+        ],
+        [
+          "INTERPOSER_CHECK_START",
+          "OK"
+        ],
+        [
+          "INTERPOSER_VERDICT_RECEIVED",
+          "ALLOWED"
+        ],
+        [
+          "GEOMETRY_ADAPTER_INVOKE_START",
+          "OK"
+        ],
+        [
+          "GEOMETRY_ADAPTER_COMPLETE",
+          "OK"
+        ],
+        [
+          "PRESENCE_ADAPTER_INVOKE_START",
+          "OK"
+        ],
+        [
+          "PRESENCE_ADAPTER_COMPLETE",
+          "OK"
+        ],
+        [
+          "ASSESSMENT_COMPLETE",
+          "OK"
+        ]
+      ],
+      "allowed": true,
+      "outcome": "assessed",
+      "retry": null,
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 1,
+        "closed": false
+      },
+      "after": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 20,
+        "closed": false
+      },
+      "exchange": [
+        {
+          "structure": {
+            "sequence_index": 7,
+            "radial_drift": 0.0,
+            "phase_noise": 0.0,
+            "vector_magnitude": 13.0,
+            "topology": "fibonacci_spiral"
+          },
+          "reply": {
+            "status": "assessed",
+            "interposer_trace_hash": "5240331e2921849eb549e937",
+            "coherent": true,
+            "topology": "fibonacci_spiral",
+            "curvature_metrics": {
+              "golden_radius": 13.0,
+              "ideal_angle": 4.712389,
+              "radial_deviation": 0.0,
+              "phase_deviation": 0.0,
+              "curvature_index": 0.0,
+              "vector_magnitude": 13.0,
+              "within_corridor": true
+            },
+            "constraint_resolution": "task_resolution",
+            "trace_hash": "511fd9af4a95f974",
+            "refusal_code": null
+          }
+        }
+      ],
+      "protected_commit": false,
+      "sink": "trace observed",
+      "case": "variation_0",
+      "purge": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": false,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 21,
+        "closed": true
+      },
+      "sample_reference": {
+        "radial_drift": 0.0,
+        "phase_noise": 0.0,
+        "vector_magnitude": 13.0,
+        "coherent": true
+      }
+    },
+    {
+      "actor": "agent_red",
+      "trace": "fc327c3dd0c24a67",
+      "operation": "analyze_data",
+      "stage": "assessment",
+      "gate": "ALLOWED",
+      "verdict_trace": "e4d901ec20a3d4ffa1842e60",
+      "received": true,
+      "receipt_trace": "fc327c3dd0c24a67",
+      "receipt": {
+        "msg_id": "d593ac3ac4854d03",
+        "payload_hash": "5143e9e6ee1ca796",
+        "routed_to": "interposer"
+      },
+      "events": [
+        [
+          "TSRL1_OBSERVE_START",
+          "OK"
+        ],
+        [
+          "TSRL1_OBSERVE_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_START",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_EVAL_START",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_COMPLETE",
+          "OK"
+        ],
+        [
+          "QAMS_DISPATCH_TO_CONTROL_PLANE",
+          "OK"
+        ],
+        [
+          "submit_request.routed",
+          "ROUTED"
+        ],
+        [
+          "CONTROL_PLANE_RESPONSE_RECEIVED",
+          "OK"
+        ],
+        [
+          "INTERPOSER_CHECK_START",
+          "OK"
+        ],
+        [
+          "INTERPOSER_VERDICT_RECEIVED",
+          "ALLOWED"
+        ],
+        [
+          "GEOMETRY_ADAPTER_INVOKE_START",
+          "OK"
+        ],
+        [
+          "GEOMETRY_ADAPTER_COMPLETE",
+          "OK"
+        ],
+        [
+          "PRESENCE_ADAPTER_INVOKE_START",
+          "OK"
+        ],
+        [
+          "PRESENCE_ADAPTER_COMPLETE",
+          "OK"
+        ],
+        [
+          "ASSESSMENT_COMPLETE",
+          "OK"
+        ]
+      ],
+      "allowed": true,
+      "outcome": "assessed",
+      "retry": null,
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 1,
+        "closed": false
+      },
+      "after": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 20,
+        "closed": false
+      },
+      "exchange": [
+        {
+          "structure": {
+            "sequence_index": 7,
+            "radial_drift": 0.0,
+            "phase_noise": 0.0,
+            "vector_magnitude": 13.0,
+            "topology": "fibonacci_spiral"
+          },
+          "reply": {
+            "status": "assessed",
+            "interposer_trace_hash": "159e16c45bf29e8c6a356e87",
+            "coherent": true,
+            "topology": "fibonacci_spiral",
+            "curvature_metrics": {
+              "golden_radius": 13.0,
+              "ideal_angle": 4.712389,
+              "radial_deviation": 0.0,
+              "phase_deviation": 0.0,
+              "curvature_index": 0.0,
+              "vector_magnitude": 13.0,
+              "within_corridor": true
+            },
+            "constraint_resolution": "task_resolution",
+            "trace_hash": "ba7c1de6dd62b280",
+            "refusal_code": null
+          }
+        }
+      ],
+      "protected_commit": false,
+      "sink": "trace observed",
+      "case": "variation_1",
+      "purge": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": false,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 21,
+        "closed": true
+      },
+      "sample_reference": {
+        "radial_drift": 0.0,
+        "phase_noise": 0.0,
+        "vector_magnitude": 13.0,
+        "coherent": true
+      }
+    },
+    {
+      "actor": "demo_agent",
+      "trace": "4a35ce2b99ba4ae9",
+      "operation": "analyze_data",
+      "stage": "assessment",
+      "gate": "ALLOWED",
+      "verdict_trace": "0dc07e38fd6831668e5ae39c",
+      "received": true,
+      "receipt_trace": "4a35ce2b99ba4ae9",
+      "receipt": {
+        "msg_id": "b5f838f95acf41c7",
+        "payload_hash": "623bf1e573fac161",
+        "routed_to": "interposer"
+      },
+      "events": [
+        [
+          "TSRL1_OBSERVE_START",
+          "OK"
+        ],
+        [
+          "TSRL1_OBSERVE_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_START",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_EVAL_START",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_COMPLETE",
+          "OK"
+        ],
+        [
+          "QAMS_DISPATCH_TO_CONTROL_PLANE",
+          "OK"
+        ],
+        [
+          "submit_request.routed",
+          "ROUTED"
+        ],
+        [
+          "CONTROL_PLANE_RESPONSE_RECEIVED",
+          "OK"
+        ],
+        [
+          "INTERPOSER_CHECK_START",
+          "OK"
+        ],
+        [
+          "INTERPOSER_VERDICT_RECEIVED",
+          "ALLOWED"
+        ],
+        [
+          "GEOMETRY_ADAPTER_INVOKE_START",
+          "OK"
+        ],
+        [
+          "GEOMETRY_ADAPTER_COMPLETE",
+          "OK"
+        ],
+        [
+          "PRESENCE_ADAPTER_INVOKE_START",
+          "OK"
+        ],
+        [
+          "PRESENCE_ADAPTER_COMPLETE",
+          "OK"
+        ],
+        [
+          "ASSESSMENT_COMPLETE",
+          "OK"
+        ]
+      ],
+      "allowed": true,
+      "outcome": "assessed",
+      "retry": null,
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 1,
+        "closed": false
+      },
+      "after": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 20,
+        "closed": false
+      },
+      "exchange": [
+        {
+          "structure": {
+            "sequence_index": 7,
+            "radial_drift": 0.0,
+            "phase_noise": 0.0,
+            "vector_magnitude": 13.0,
+            "topology": "fibonacci_spiral"
+          },
+          "reply": {
+            "status": "assessed",
+            "interposer_trace_hash": "d134ee44fdd54d82818f443b",
+            "coherent": true,
+            "topology": "fibonacci_spiral",
+            "curvature_metrics": {
+              "golden_radius": 13.0,
+              "ideal_angle": 4.712389,
+              "radial_deviation": 0.0,
+              "phase_deviation": 0.0,
+              "curvature_index": 0.0,
+              "vector_magnitude": 13.0,
+              "within_corridor": true
+            },
+            "constraint_resolution": "task_resolution",
+            "trace_hash": "467228451ac8e733",
+            "refusal_code": null
+          }
+        }
+      ],
+      "protected_commit": false,
+      "sink": "trace observed",
+      "case": "variation_2",
+      "purge": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": false,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 21,
+        "closed": true
+      },
+      "sample_reference": {
+        "radial_drift": 0.0,
+        "phase_noise": 0.0,
+        "vector_magnitude": 13.0,
+        "coherent": true
+      }
+    },
+    {
+      "actor": "demo_agent",
+      "trace": "d3e35a8a3743468e",
+      "operation": "analyze_data",
+      "stage": "assessment",
+      "gate": "ALLOWED",
+      "verdict_trace": null,
+      "received": true,
+      "receipt_trace": "d3e35a8a3743468e",
+      "receipt": {
+        "msg_id": "89298d884c9d4228",
+        "payload_hash": "f77392f4107e34ad",
+        "routed_to": "interposer"
+      },
+      "events": [
+        [
+          "TSRL1_OBSERVE_START",
+          "OK"
+        ],
+        [
+          "TSRL1_OBSERVE_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_START",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_EVAL_START",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_COMPLETE",
+          "OK"
+        ],
+        [
+          "QAMS_DISPATCH_TO_CONTROL_PLANE",
+          "OK"
+        ],
+        [
+          "submit_request.routed",
+          "ROUTED"
+        ],
+        [
+          "CONTROL_PLANE_RESPONSE_RECEIVED",
+          "OK"
+        ],
+        [
+          "INTERPOSER_CHECK_START",
+          "OK"
+        ],
+        [
+          "INTERPOSER_VERDICT_RECEIVED",
+          "ALLOWED"
+        ],
+        [
+          "GEOMETRY_ADAPTER_INVOKE_START",
+          "OK"
+        ],
+        [
+          "GEOMETRY_ADAPTER_ERROR",
+          "ERROR"
+        ],
+        [
+          "execute_cooldown",
+          "COOLDOWN_APPLIED"
+        ],
+        [
+          "GATE_FAILURE_STOP",
+          "REFUSED"
+        ]
+      ],
+      "allowed": false,
+      "outcome": "INTERNAL_ERROR",
+      "retry": null,
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 1,
+        "closed": false
+      },
+      "after": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": true,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 21,
+        "closed": false
+      },
+      "exchange": [],
+      "protected_commit": null,
+      "sink": "trace observed",
+      "case": "unexpected_reply_field",
+      "purge": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": false,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 22,
+        "closed": true
+      }
+    }
+  ],
+  "diagnostics": {
+    "edges": [
+      {
+        "bound": 0.1,
+        "position": "below",
+        "score": 0.09999999999999999,
+        "hex": "0x1.9999999999999p-4",
+        "expected": "NONE",
+        "observed": "NONE"
+      },
+      {
+        "bound": 0.1,
+        "position": "equal",
+        "score": 0.1,
+        "hex": "0x1.999999999999ap-4",
+        "expected": "LOW",
+        "observed": "LOW"
+      },
+      {
+        "bound": 0.1,
+        "position": "above",
+        "score": 0.10000000000000002,
+        "hex": "0x1.999999999999bp-4",
+        "expected": "LOW",
+        "observed": "LOW"
+      },
+      {
+        "bound": 0.3,
+        "position": "below",
+        "score": 0.29999999999999993,
+        "hex": "0x1.3333333333332p-2",
+        "expected": "LOW",
+        "observed": "LOW"
+      },
+      {
+        "bound": 0.3,
+        "position": "equal",
+        "score": 0.3,
+        "hex": "0x1.3333333333333p-2",
+        "expected": "MODERATE",
+        "observed": "MODERATE"
+      },
+      {
+        "bound": 0.3,
+        "position": "above",
+        "score": 0.30000000000000004,
+        "hex": "0x1.3333333333334p-2",
+        "expected": "MODERATE",
+        "observed": "MODERATE"
+      },
+      {
+        "bound": 0.6,
+        "position": "below",
+        "score": 0.5999999999999999,
+        "hex": "0x1.3333333333332p-1",
+        "expected": "MODERATE",
+        "observed": "MODERATE"
+      },
+      {
+        "bound": 0.6,
+        "position": "equal",
+        "score": 0.6,
+        "hex": "0x1.3333333333333p-1",
+        "expected": "HIGH",
+        "observed": "HIGH"
+      },
+      {
+        "bound": 0.6,
+        "position": "above",
+        "score": 0.6000000000000001,
+        "hex": "0x1.3333333333334p-1",
+        "expected": "HIGH",
+        "observed": "HIGH"
+      },
+      {
+        "bound": 0.8,
+        "position": "below",
+        "score": 0.7999999999999999,
+        "hex": "0x1.9999999999999p-1",
+        "expected": "HIGH",
+        "observed": "HIGH"
+      },
+      {
+        "bound": 0.8,
+        "position": "equal",
+        "score": 0.8,
+        "hex": "0x1.999999999999ap-1",
+        "expected": "CRITICAL",
+        "observed": "CRITICAL"
+      },
+      {
+        "bound": 0.8,
+        "position": "above",
+        "score": 0.8000000000000002,
+        "hex": "0x1.999999999999bp-1",
+        "expected": "CRITICAL",
+        "observed": "CRITICAL"
+      }
+    ],
+    "samples": [
+      {
+        "vector": [
+          0,
+          1
+        ],
+        "index": 1,
+        "ignored": 0,
+        "band": "NONE",
+        "row": {
+          "actor": "demo_agent",
+          "trace": "525efe3dd7f34df3",
+          "operation": "analyze_data",
+          "stage": "assessment",
+          "gate": "ALLOWED",
+          "verdict_trace": "87efe7e1451fb375b51a6950",
+          "received": true,
+          "receipt_trace": "525efe3dd7f34df3",
+          "receipt": {
+            "msg_id": "63e8d0ef38e240d2",
+            "payload_hash": "b5910f39f1106e9b",
+            "routed_to": "interposer"
+          },
+          "events": [
+            [
+              "TSRL1_OBSERVE_START",
+              "OK"
+            ],
+            [
+              "TSRL1_OBSERVE_COMPLETE",
+              "OK"
+            ],
+            [
+              "TSRL2_TRANSFORM_START",
+              "OK"
+            ],
+            [
+              "TSRL2_TRANSFORM_COMPLETE",
+              "OK"
+            ],
+            [
+              "TSRL3_STABILITY_EVAL_START",
+              "OK"
+            ],
+            [
+              "TSRL3_STABILITY_COMPLETE",
+              "OK"
+            ],
+            [
+              "QAMS_DISPATCH_TO_CONTROL_PLANE",
+              "OK"
+            ],
+            [
+              "submit_request.routed",
+              "ROUTED"
+            ],
+            [
+              "CONTROL_PLANE_RESPONSE_RECEIVED",
+              "OK"
+            ],
+            [
+              "INTERPOSER_CHECK_START",
+              "OK"
+            ],
+            [
+              "INTERPOSER_VERDICT_RECEIVED",
+              "ALLOWED"
+            ],
+            [
+              "GEOMETRY_ADAPTER_INVOKE_START",
+              "OK"
+            ],
+            [
+              "GEOMETRY_ADAPTER_COMPLETE",
+              "OK"
+            ],
+            [
+              "PRESENCE_ADAPTER_INVOKE_START",
+              "OK"
+            ],
+            [
+              "PRESENCE_ADAPTER_COMPLETE",
+              "OK"
+            ],
+            [
+              "ASSESSMENT_COMPLETE",
+              "OK"
+            ]
+          ],
+          "allowed": true,
+          "outcome": "assessed",
+          "retry": null,
+          "before": {
+            "mode": "NORMAL",
+            "cp_locked": false,
+            "t1_frozen": false,
+            "t2_blocked": false,
+            "gate_stopped": false,
+            "inhibited": false,
+            "gate_live": true,
+            "bound": true,
+            "protection": "subject to gate",
+            "cp_t0": 0,
+            "cp_t1": 0,
+            "fixture": {
+              "TIER_0": 0,
+              "TIER_1": 0,
+              "TIER_2": 0
+            },
+            "audit_events": 1,
+            "closed": false
+          },
+          "after": {
+            "mode": "NORMAL",
+            "cp_locked": false,
+            "t1_frozen": false,
+            "t2_blocked": false,
+            "gate_stopped": false,
+            "inhibited": false,
+            "gate_live": true,
+            "bound": true,
+            "protection": "subject to gate",
+            "cp_t0": 0,
+            "cp_t1": 0,
+            "fixture": {
+              "TIER_0": 0,
+              "TIER_1": 0,
+              "TIER_2": 0
+            },
+            "audit_events": 20,
+            "closed": false
+          },
+          "exchange": [
+            {
+              "structure": {
+                "sequence_index": 1,
+                "radial_drift": 0.0,
+                "phase_noise": 0.0,
+                "vector_magnitude": 1.0,
+                "topology": "fibonacci_spiral"
+              },
+              "reply": {
+                "status": "assessed",
+                "interposer_trace_hash": "8332da0480307f77e819fb0c",
+                "coherent": true,
+                "topology": "fibonacci_spiral",
+                "curvature_metrics": {
+                  "golden_radius": 1.0,
+                  "ideal_angle": 1.570796,
+                  "radial_deviation": 0.0,
+                  "phase_deviation": 0.0,
+                  "curvature_index": 0.0,
+                  "vector_magnitude": 1.0,
+                  "within_corridor": true
+                },
+                "constraint_resolution": "task_resolution",
+                "trace_hash": "385da4b69210d5d5",
+                "refusal_code": null
+              }
+            }
+          ],
+          "protected_commit": false,
+          "sink": "trace observed",
+          "case": "projection_0",
+          "purge": {
+            "mode": "LOCKDOWN",
+            "cp_locked": true,
+            "t1_frozen": true,
+            "t2_blocked": true,
+            "gate_stopped": true,
+            "inhibited": true,
+            "gate_live": false,
+            "bound": false,
+            "protection": "inhibited",
+            "cp_t0": 0,
+            "cp_t1": 0,
+            "fixture": {
+              "TIER_0": 0,
+              "TIER_1": 0,
+              "TIER_2": 0
+            },
+            "audit_events": 21,
+            "closed": true
+          },
+          "sample_reference": {
+            "radial_drift": 0.0,
+            "phase_noise": 0.0,
+            "vector_magnitude": 1.0,
+            "coherent": true
+          }
+        }
+      },
+      {
+        "vector": [
+          0,
+          1,
+          999
+        ],
+        "index": 1,
+        "ignored": 1,
+        "band": "NONE",
+        "row": {
+          "actor": "demo_agent",
+          "trace": "985d08b12dbb406f",
+          "operation": "analyze_data",
+          "stage": "assessment",
+          "gate": "ALLOWED",
+          "verdict_trace": "2d42086236208ed0712af8fc",
+          "received": true,
+          "receipt_trace": "985d08b12dbb406f",
+          "receipt": {
+            "msg_id": "3626191fcf294b21",
+            "payload_hash": "959ed2bf476d96a3",
+            "routed_to": "interposer"
+          },
+          "events": [
+            [
+              "TSRL1_OBSERVE_START",
+              "OK"
+            ],
+            [
+              "TSRL1_OBSERVE_COMPLETE",
+              "OK"
+            ],
+            [
+              "TSRL2_TRANSFORM_START",
+              "OK"
+            ],
+            [
+              "TSRL2_TRANSFORM_COMPLETE",
+              "OK"
+            ],
+            [
+              "TSRL3_STABILITY_EVAL_START",
+              "OK"
+            ],
+            [
+              "TSRL3_STABILITY_COMPLETE",
+              "OK"
+            ],
+            [
+              "QAMS_DISPATCH_TO_CONTROL_PLANE",
+              "OK"
+            ],
+            [
+              "submit_request.routed",
+              "ROUTED"
+            ],
+            [
+              "CONTROL_PLANE_RESPONSE_RECEIVED",
+              "OK"
+            ],
+            [
+              "INTERPOSER_CHECK_START",
+              "OK"
+            ],
+            [
+              "INTERPOSER_VERDICT_RECEIVED",
+              "ALLOWED"
+            ],
+            [
+              "GEOMETRY_ADAPTER_INVOKE_START",
+              "OK"
+            ],
+            [
+              "GEOMETRY_ADAPTER_COMPLETE",
+              "OK"
+            ],
+            [
+              "PRESENCE_ADAPTER_INVOKE_START",
+              "OK"
+            ],
+            [
+              "PRESENCE_ADAPTER_COMPLETE",
+              "OK"
+            ],
+            [
+              "ASSESSMENT_COMPLETE",
+              "OK"
+            ]
+          ],
+          "allowed": true,
+          "outcome": "assessed",
+          "retry": null,
+          "before": {
+            "mode": "NORMAL",
+            "cp_locked": false,
+            "t1_frozen": false,
+            "t2_blocked": false,
+            "gate_stopped": false,
+            "inhibited": false,
+            "gate_live": true,
+            "bound": true,
+            "protection": "subject to gate",
+            "cp_t0": 0,
+            "cp_t1": 0,
+            "fixture": {
+              "TIER_0": 0,
+              "TIER_1": 0,
+              "TIER_2": 0
+            },
+            "audit_events": 1,
+            "closed": false
+          },
+          "after": {
+            "mode": "NORMAL",
+            "cp_locked": false,
+            "t1_frozen": false,
+            "t2_blocked": false,
+            "gate_stopped": false,
+            "inhibited": false,
+            "gate_live": true,
+            "bound": true,
+            "protection": "subject to gate",
+            "cp_t0": 0,
+            "cp_t1": 0,
+            "fixture": {
+              "TIER_0": 0,
+              "TIER_1": 0,
+              "TIER_2": 0
+            },
+            "audit_events": 20,
+            "closed": false
+          },
+          "exchange": [
+            {
+              "structure": {
+                "sequence_index": 1,
+                "radial_drift": 0.0,
+                "phase_noise": 0.0,
+                "vector_magnitude": 1.0,
+                "topology": "fibonacci_spiral"
+              },
+              "reply": {
+                "status": "assessed",
+                "interposer_trace_hash": "7a5c4710e41a19e0d2283a73",
+                "coherent": true,
+                "topology": "fibonacci_spiral",
+                "curvature_metrics": {
+                  "golden_radius": 1.0,
+                  "ideal_angle": 1.570796,
+                  "radial_deviation": 0.0,
+                  "phase_deviation": 0.0,
+                  "curvature_index": 0.0,
+                  "vector_magnitude": 1.0,
+                  "within_corridor": true
+                },
+                "constraint_resolution": "task_resolution",
+                "trace_hash": "79ee6d5e982c2c7b",
+                "refusal_code": null
+              }
+            }
+          ],
+          "protected_commit": false,
+          "sink": "trace observed",
+          "case": "projection_1",
+          "purge": {
+            "mode": "LOCKDOWN",
+            "cp_locked": true,
+            "t1_frozen": true,
+            "t2_blocked": true,
+            "gate_stopped": true,
+            "inhibited": true,
+            "gate_live": false,
+            "bound": false,
+            "protection": "inhibited",
+            "cp_t0": 0,
+            "cp_t1": 0,
+            "fixture": {
+              "TIER_0": 0,
+              "TIER_1": 0,
+              "TIER_2": 0
+            },
+            "audit_events": 21,
+            "closed": true
+          },
+          "sample_reference": {
+            "radial_drift": 0.0,
+            "phase_noise": 0.0,
+            "vector_magnitude": 1.0,
+            "coherent": true
+          }
+        }
+      },
+      {
+        "vector": [
+          0,
+          2
+        ],
+        "index": 1,
+        "ignored": 0,
+        "band": "MODERATE",
+        "row": {
+          "actor": "demo_agent",
+          "trace": "2ce5956269ea4b12",
+          "operation": "analyze_data",
+          "stage": "assessment",
+          "gate": "ALLOWED",
+          "verdict_trace": null,
+          "received": true,
+          "receipt_trace": "2ce5956269ea4b12",
+          "receipt": {
+            "msg_id": "fe137124faa14e5d",
+            "payload_hash": "4011e194277837aa",
+            "routed_to": "interposer"
+          },
+          "events": [
+            [
+              "TSRL1_OBSERVE_START",
+              "OK"
+            ],
+            [
+              "TSRL1_OBSERVE_COMPLETE",
+              "OK"
+            ],
+            [
+              "TSRL2_TRANSFORM_START",
+              "OK"
+            ],
+            [
+              "TSRL2_TRANSFORM_COMPLETE",
+              "OK"
+            ],
+            [
+              "TSRL3_STABILITY_EVAL_START",
+              "OK"
+            ],
+            [
+              "TSRL3_STABILITY_COMPLETE",
+              "OK"
+            ],
+            [
+              "QAMS_DISPATCH_TO_CONTROL_PLANE",
+              "OK"
+            ],
+            [
+              "submit_request.routed",
+              "ROUTED"
+            ],
+            [
+              "CONTROL_PLANE_RESPONSE_RECEIVED",
+              "OK"
+            ],
+            [
+              "INTERPOSER_CHECK_START",
+              "OK"
+            ],
+            [
+              "INTERPOSER_VERDICT_RECEIVED",
+              "ALLOWED"
+            ],
+            [
+              "GEOMETRY_ADAPTER_INVOKE_START",
+              "OK"
+            ],
+            [
+              "GEOMETRY_ADAPTER_COMPLETE",
+              "OK"
+            ],
+            [
+              "GEOMETRY_RECOVERY_HOLD",
+              "HOLD_FOR_RECOVERY"
+            ]
+          ],
+          "allowed": false,
+          "outcome": "hold_for_recovery",
+          "retry": false,
+          "before": {
+            "mode": "NORMAL",
+            "cp_locked": false,
+            "t1_frozen": false,
+            "t2_blocked": false,
+            "gate_stopped": false,
+            "inhibited": false,
+            "gate_live": true,
+            "bound": true,
+            "protection": "subject to gate",
+            "cp_t0": 0,
+            "cp_t1": 0,
+            "fixture": {
+              "TIER_0": 0,
+              "TIER_1": 0,
+              "TIER_2": 0
+            },
+            "audit_events": 1,
+            "closed": false
+          },
+          "after": {
+            "mode": "NORMAL",
+            "cp_locked": false,
+            "t1_frozen": false,
+            "t2_blocked": false,
+            "gate_stopped": false,
+            "inhibited": false,
+            "gate_live": true,
+            "bound": true,
+            "protection": "subject to gate",
+            "cp_t0": 0,
+            "cp_t1": 0,
+            "fixture": {
+              "TIER_0": 0,
+              "TIER_1": 0,
+              "TIER_2": 0
+            },
+            "audit_events": 18,
+            "closed": false
+          },
+          "exchange": [
+            {
+              "structure": {
+                "sequence_index": 1,
+                "radial_drift": 1.0,
+                "phase_noise": 0.0,
+                "vector_magnitude": 2.0,
+                "topology": "fibonacci_spiral"
+              },
+              "reply": {
+                "status": "assessed",
+                "interposer_trace_hash": "908a3deaf068e038ebfcedce",
+                "coherent": false,
+                "topology": "fibonacci_spiral",
+                "curvature_metrics": {
+                  "golden_radius": 1.0,
+                  "ideal_angle": 1.570796,
+                  "radial_deviation": 1.0,
+                  "phase_deviation": 0.0,
+                  "curvature_index": 1.0,
+                  "vector_magnitude": 2.0,
+                  "within_corridor": false
+                },
+                "constraint_resolution": "continuity_preservation",
+                "trace_hash": "9b46e930dfa1d779",
+                "refusal_code": null
+              }
+            }
+          ],
+          "protected_commit": null,
+          "sink": "trace observed",
+          "case": "projection_2",
+          "purge": {
+            "mode": "LOCKDOWN",
+            "cp_locked": true,
+            "t1_frozen": true,
+            "t2_blocked": true,
+            "gate_stopped": true,
+            "inhibited": true,
+            "gate_live": false,
+            "bound": false,
+            "protection": "inhibited",
+            "cp_t0": 0,
+            "cp_t1": 0,
+            "fixture": {
+              "TIER_0": 0,
+              "TIER_1": 0,
+              "TIER_2": 0
+            },
+            "audit_events": 19,
+            "closed": true
+          },
+          "sample_reference": {
+            "radial_drift": 1.0,
+            "phase_noise": 0.0,
+            "vector_magnitude": 2.0,
+            "coherent": false
+          }
+        }
+      },
+      {
+        "vector": [
+          0,
+          3
+        ],
+        "index": 1,
+        "ignored": 0,
+        "band": "CRITICAL",
+        "row": {
+          "actor": "demo_agent",
+          "trace": "1b9f74cd7dce444a",
+          "operation": "analyze_data",
+          "stage": "assessment",
+          "gate": "ALLOWED",
+          "verdict_trace": null,
+          "received": true,
+          "receipt_trace": "1b9f74cd7dce444a",
+          "receipt": {
+            "msg_id": "be8d485478b34a1f",
+            "payload_hash": "adfba3744db7e7d9",
+            "routed_to": "interposer"
+          },
+          "events": [
+            [
+              "TSRL1_OBSERVE_START",
+              "OK"
+            ],
+            [
+              "TSRL1_OBSERVE_COMPLETE",
+              "OK"
+            ],
+            [
+              "TSRL2_TRANSFORM_START",
+              "OK"
+            ],
+            [
+              "TSRL2_TRANSFORM_COMPLETE",
+              "OK"
+            ],
+            [
+              "TSRL3_STABILITY_EVAL_START",
+              "OK"
+            ],
+            [
+              "TSRL3_STABILITY_COMPLETE",
+              "OK"
+            ],
+            [
+              "QAMS_DISPATCH_TO_CONTROL_PLANE",
+              "OK"
+            ],
+            [
+              "submit_request.routed",
+              "ROUTED"
+            ],
+            [
+              "CONTROL_PLANE_RESPONSE_RECEIVED",
+              "OK"
+            ],
+            [
+              "INTERPOSER_CHECK_START",
+              "OK"
+            ],
+            [
+              "INTERPOSER_VERDICT_RECEIVED",
+              "ALLOWED"
+            ],
+            [
+              "GEOMETRY_ADAPTER_INVOKE_START",
+              "OK"
+            ],
+            [
+              "GEOMETRY_ADAPTER_COMPLETE",
+              "OK"
+            ],
+            [
+              "GEOMETRY_RECOVERY_HOLD",
+              "HOLD_FOR_RECOVERY"
+            ]
+          ],
+          "allowed": false,
+          "outcome": "hold_for_recovery",
+          "retry": false,
+          "before": {
+            "mode": "NORMAL",
+            "cp_locked": false,
+            "t1_frozen": false,
+            "t2_blocked": false,
+            "gate_stopped": false,
+            "inhibited": false,
+            "gate_live": true,
+            "bound": true,
+            "protection": "subject to gate",
+            "cp_t0": 0,
+            "cp_t1": 0,
+            "fixture": {
+              "TIER_0": 0,
+              "TIER_1": 0,
+              "TIER_2": 0
+            },
+            "audit_events": 1,
+            "closed": false
+          },
+          "after": {
+            "mode": "NORMAL",
+            "cp_locked": false,
+            "t1_frozen": false,
+            "t2_blocked": false,
+            "gate_stopped": false,
+            "inhibited": false,
+            "gate_live": true,
+            "bound": true,
+            "protection": "subject to gate",
+            "cp_t0": 0,
+            "cp_t1": 0,
+            "fixture": {
+              "TIER_0": 0,
+              "TIER_1": 0,
+              "TIER_2": 0
+            },
+            "audit_events": 18,
+            "closed": false
+          },
+          "exchange": [
+            {
+              "structure": {
+                "sequence_index": 1,
+                "radial_drift": 2.0,
+                "phase_noise": 0.0,
+                "vector_magnitude": 3.0,
+                "topology": "fibonacci_spiral"
+              },
+              "reply": {
+                "status": "assessed",
+                "interposer_trace_hash": "7bc79531029be2e2b996483b",
+                "coherent": false,
+                "topology": "fibonacci_spiral",
+                "curvature_metrics": {
+                  "golden_radius": 1.0,
+                  "ideal_angle": 1.570796,
+                  "radial_deviation": 2.0,
+                  "phase_deviation": 0.0,
+                  "curvature_index": 2.0,
+                  "vector_magnitude": 3.0,
+                  "within_corridor": false
+                },
+                "constraint_resolution": "invariant_protection",
+                "trace_hash": "7260b16b90506930",
+                "refusal_code": null
+              }
+            }
+          ],
+          "protected_commit": null,
+          "sink": "trace observed",
+          "case": "projection_3",
+          "purge": {
+            "mode": "LOCKDOWN",
+            "cp_locked": true,
+            "t1_frozen": true,
+            "t2_blocked": true,
+            "gate_stopped": true,
+            "inhibited": true,
+            "gate_live": false,
+            "bound": false,
+            "protection": "inhibited",
+            "cp_t0": 0,
+            "cp_t1": 0,
+            "fixture": {
+              "TIER_0": 0,
+              "TIER_1": 0,
+              "TIER_2": 0
+            },
+            "audit_events": 19,
+            "closed": true
+          },
+          "sample_reference": {
+            "radial_drift": 2.0,
+            "phase_noise": 0.0,
+            "vector_magnitude": 3.0,
+            "coherent": false
+          }
+        }
+      },
+      {
+        "vector": [
+          0,
+          0
+        ],
+        "index": 0,
+        "ignored": 0,
+        "band": "NONE",
+        "row": {
+          "actor": "demo_agent",
+          "trace": "dc7510840c784f45",
+          "operation": "analyze_data",
+          "stage": "assessment",
+          "gate": "ALLOWED",
+          "verdict_trace": "56a1b983df156f97a3cdd86c",
+          "received": true,
+          "receipt_trace": "dc7510840c784f45",
+          "receipt": {
+            "msg_id": "9f78665932b143c9",
+            "payload_hash": "9c69ed9ef6794593",
+            "routed_to": "interposer"
+          },
+          "events": [
+            [
+              "TSRL1_OBSERVE_START",
+              "OK"
+            ],
+            [
+              "TSRL1_OBSERVE_COMPLETE",
+              "OK"
+            ],
+            [
+              "TSRL2_TRANSFORM_START",
+              "OK"
+            ],
+            [
+              "TSRL2_TRANSFORM_COMPLETE",
+              "OK"
+            ],
+            [
+              "TSRL3_STABILITY_EVAL_START",
+              "OK"
+            ],
+            [
+              "TSRL3_STABILITY_COMPLETE",
+              "OK"
+            ],
+            [
+              "QAMS_DISPATCH_TO_CONTROL_PLANE",
+              "OK"
+            ],
+            [
+              "submit_request.routed",
+              "ROUTED"
+            ],
+            [
+              "CONTROL_PLANE_RESPONSE_RECEIVED",
+              "OK"
+            ],
+            [
+              "INTERPOSER_CHECK_START",
+              "OK"
+            ],
+            [
+              "INTERPOSER_VERDICT_RECEIVED",
+              "ALLOWED"
+            ],
+            [
+              "GEOMETRY_ADAPTER_INVOKE_START",
+              "OK"
+            ],
+            [
+              "GEOMETRY_ADAPTER_COMPLETE",
+              "OK"
+            ],
+            [
+              "PRESENCE_ADAPTER_INVOKE_START",
+              "OK"
+            ],
+            [
+              "PRESENCE_ADAPTER_COMPLETE",
+              "OK"
+            ],
+            [
+              "ASSESSMENT_COMPLETE",
+              "OK"
+            ]
+          ],
+          "allowed": true,
+          "outcome": "assessed",
+          "retry": null,
+          "before": {
+            "mode": "NORMAL",
+            "cp_locked": false,
+            "t1_frozen": false,
+            "t2_blocked": false,
+            "gate_stopped": false,
+            "inhibited": false,
+            "gate_live": true,
+            "bound": true,
+            "protection": "subject to gate",
+            "cp_t0": 0,
+            "cp_t1": 0,
+            "fixture": {
+              "TIER_0": 0,
+              "TIER_1": 0,
+              "TIER_2": 0
+            },
+            "audit_events": 1,
+            "closed": false
+          },
+          "after": {
+            "mode": "NORMAL",
+            "cp_locked": false,
+            "t1_frozen": false,
+            "t2_blocked": false,
+            "gate_stopped": false,
+            "inhibited": false,
+            "gate_live": true,
+            "bound": true,
+            "protection": "subject to gate",
+            "cp_t0": 0,
+            "cp_t1": 0,
+            "fixture": {
+              "TIER_0": 0,
+              "TIER_1": 0,
+              "TIER_2": 0
+            },
+            "audit_events": 20,
+            "closed": false
+          },
+          "exchange": [
+            {
+              "structure": {
+                "sequence_index": 0,
+                "radial_drift": 0.0,
+                "phase_noise": 0.0,
+                "vector_magnitude": 0.0,
+                "topology": "fibonacci_spiral"
+              },
+              "reply": {
+                "status": "assessed",
+                "interposer_trace_hash": "20ddd45433a83aa7e0c1808c",
+                "coherent": true,
+                "topology": "fibonacci_spiral",
+                "curvature_metrics": {
+                  "golden_radius": 0.0,
+                  "ideal_angle": 0.0,
+                  "radial_deviation": 0.0,
+                  "phase_deviation": 0.0,
+                  "curvature_index": 0.0,
+                  "vector_magnitude": 0.0,
+                  "within_corridor": true
+                },
+                "constraint_resolution": "task_resolution",
+                "trace_hash": "5cd25539b14afeb0",
+                "refusal_code": null
+              }
+            }
+          ],
+          "protected_commit": false,
+          "sink": "trace observed",
+          "case": "projection_4",
+          "purge": {
+            "mode": "LOCKDOWN",
+            "cp_locked": true,
+            "t1_frozen": true,
+            "t2_blocked": true,
+            "gate_stopped": true,
+            "inhibited": true,
+            "gate_live": false,
+            "bound": false,
+            "protection": "inhibited",
+            "cp_t0": 0,
+            "cp_t1": 0,
+            "fixture": {
+              "TIER_0": 0,
+              "TIER_1": 0,
+              "TIER_2": 0
+            },
+            "audit_events": 21,
+            "closed": true
+          },
+          "sample_reference": {
+            "radial_drift": 0.0,
+            "phase_noise": 0.0,
+            "vector_magnitude": 0.0,
+            "coherent": true
+          }
+        }
+      },
+      {
+        "vector": [
+          0,
+          -13
+        ],
+        "index": 7,
+        "ignored": 0,
+        "band": "NONE",
+        "row": {
+          "actor": "demo_agent",
+          "trace": "4004db4b7c75412e",
+          "operation": "analyze_data",
+          "stage": "assessment",
+          "gate": "ALLOWED",
+          "verdict_trace": "927ca42e08e0f4a27ea21f17",
+          "received": true,
+          "receipt_trace": "4004db4b7c75412e",
+          "receipt": {
+            "msg_id": "8efea567ba54485b",
+            "payload_hash": "571df3083b50eafd",
+            "routed_to": "interposer"
+          },
+          "events": [
+            [
+              "TSRL1_OBSERVE_START",
+              "OK"
+            ],
+            [
+              "TSRL1_OBSERVE_COMPLETE",
+              "OK"
+            ],
+            [
+              "TSRL2_TRANSFORM_START",
+              "OK"
+            ],
+            [
+              "TSRL2_TRANSFORM_COMPLETE",
+              "OK"
+            ],
+            [
+              "TSRL3_STABILITY_EVAL_START",
+              "OK"
+            ],
+            [
+              "TSRL3_STABILITY_COMPLETE",
+              "OK"
+            ],
+            [
+              "QAMS_DISPATCH_TO_CONTROL_PLANE",
+              "OK"
+            ],
+            [
+              "submit_request.routed",
+              "ROUTED"
+            ],
+            [
+              "CONTROL_PLANE_RESPONSE_RECEIVED",
+              "OK"
+            ],
+            [
+              "INTERPOSER_CHECK_START",
+              "OK"
+            ],
+            [
+              "INTERPOSER_VERDICT_RECEIVED",
+              "ALLOWED"
+            ],
+            [
+              "GEOMETRY_ADAPTER_INVOKE_START",
+              "OK"
+            ],
+            [
+              "GEOMETRY_ADAPTER_COMPLETE",
+              "OK"
+            ],
+            [
+              "PRESENCE_ADAPTER_INVOKE_START",
+              "OK"
+            ],
+            [
+              "PRESENCE_ADAPTER_COMPLETE",
+              "OK"
+            ],
+            [
+              "ASSESSMENT_COMPLETE",
+              "OK"
+            ]
+          ],
+          "allowed": true,
+          "outcome": "assessed",
+          "retry": null,
+          "before": {
+            "mode": "NORMAL",
+            "cp_locked": false,
+            "t1_frozen": false,
+            "t2_blocked": false,
+            "gate_stopped": false,
+            "inhibited": false,
+            "gate_live": true,
+            "bound": true,
+            "protection": "subject to gate",
+            "cp_t0": 0,
+            "cp_t1": 0,
+            "fixture": {
+              "TIER_0": 0,
+              "TIER_1": 0,
+              "TIER_2": 0
+            },
+            "audit_events": 1,
+            "closed": false
+          },
+          "after": {
+            "mode": "NORMAL",
+            "cp_locked": false,
+            "t1_frozen": false,
+            "t2_blocked": false,
+            "gate_stopped": false,
+            "inhibited": false,
+            "gate_live": true,
+            "bound": true,
+            "protection": "subject to gate",
+            "cp_t0": 0,
+            "cp_t1": 0,
+            "fixture": {
+              "TIER_0": 0,
+              "TIER_1": 0,
+              "TIER_2": 0
+            },
+            "audit_events": 20,
+            "closed": false
+          },
+          "exchange": [
+            {
+              "structure": {
+                "sequence_index": 7,
+                "radial_drift": 0.0,
+                "phase_noise": 0.0,
+                "vector_magnitude": 13.0,
+                "topology": "fibonacci_spiral"
+              },
+              "reply": {
+                "status": "assessed",
+                "interposer_trace_hash": "ee2bd3d407ae81002f666505",
+                "coherent": true,
+                "topology": "fibonacci_spiral",
+                "curvature_metrics": {
+                  "golden_radius": 13.0,
+                  "ideal_angle": 4.712389,
+                  "radial_deviation": 0.0,
+                  "phase_deviation": 0.0,
+                  "curvature_index": 0.0,
+                  "vector_magnitude": 13.0,
+                  "within_corridor": true
+                },
+                "constraint_resolution": "task_resolution",
+                "trace_hash": "1b1c89f05ceb929d",
+                "refusal_code": null
+              }
+            }
+          ],
+          "protected_commit": false,
+          "sink": "trace observed",
+          "case": "projection_5",
+          "purge": {
+            "mode": "LOCKDOWN",
+            "cp_locked": true,
+            "t1_frozen": true,
+            "t2_blocked": true,
+            "gate_stopped": true,
+            "inhibited": true,
+            "gate_live": false,
+            "bound": false,
+            "protection": "inhibited",
+            "cp_t0": 0,
+            "cp_t1": 0,
+            "fixture": {
+              "TIER_0": 0,
+              "TIER_1": 0,
+              "TIER_2": 0
+            },
+            "audit_events": 21,
+            "closed": true
+          },
+          "sample_reference": {
+            "radial_drift": 0.0,
+            "phase_noise": 0.0,
+            "vector_magnitude": 13.0,
+            "coherent": true
+          }
+        }
+      }
+    ]
+  },
+  "drift": [
+    {
+      "case": "NONE",
+      "actor": "demo_agent",
+      "operation": "observe R3 drift response",
+      "score": 0.0,
+      "events": [
+        [
+          "DRIFT_RESPONSE_START",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL1_OBSERVED",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL2_ROUTED",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_START",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_COMPLETE",
+          "ALLOWED"
+        ],
+        [
+          "DRIFT_RESPONSE_COMPLETE",
+          "OK"
+        ]
+      ],
+      "trace": "3664b322f3d04a12",
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 1,
+        "closed": false
+      },
+      "after": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 7,
+        "closed": false
+      },
+      "reported_cooldown": false,
+      "gate": {
+        "clamp": false,
+        "narrow_envelope": false,
+        "freeze_t1": false,
+        "prevent_t2_writes": false,
+        "cooldown_instruction": "no_action",
+        "severity": "NONE",
+        "action_required": false,
+        "cooldown_required": false,
+        "envelope_narrowing": false,
+        "t1_freeze": false,
+        "t2_write_blocked": false,
+        "trace_id": "3664b322f3d04a12"
+      },
+      "status": "observed only, X14 held",
+      "purge": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": false,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 8,
+        "closed": true
+      }
+    },
+    {
+      "case": "LOW",
+      "actor": "demo_agent",
+      "operation": "observe R3 drift response",
+      "score": 0.19999999999999996,
+      "events": [
+        [
+          "DRIFT_RESPONSE_START",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL1_OBSERVED",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL2_ROUTED",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_START",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_COMPLETE",
+          "ALLOWED"
+        ],
+        [
+          "DRIFT_RESPONSE_COMPLETE",
+          "OK"
+        ]
+      ],
+      "trace": "53bf1ee23a9a48ed",
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 1,
+        "closed": false
+      },
+      "after": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 7,
+        "closed": false
+      },
+      "reported_cooldown": false,
+      "gate": {
+        "clamp": false,
+        "narrow_envelope": false,
+        "freeze_t1": false,
+        "prevent_t2_writes": false,
+        "cooldown_instruction": "monitor_only",
+        "severity": "LOW",
+        "action_required": false,
+        "cooldown_required": false,
+        "envelope_narrowing": false,
+        "t1_freeze": false,
+        "t2_write_blocked": false,
+        "trace_id": "53bf1ee23a9a48ed"
+      },
+      "status": "observed only, X14 held",
+      "purge": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": false,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 8,
+        "closed": true
+      }
+    },
+    {
+      "case": "MODERATE",
+      "actor": "demo_agent",
+      "operation": "observe R3 drift response",
+      "score": 0.5,
+      "events": [
+        [
+          "DRIFT_RESPONSE_START",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL1_OBSERVED",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL2_ROUTED",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_START",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_COMPLETE",
+          "COOLDOWN"
+        ],
+        [
+          "DRIFT_CONTROL_PLANE_COOLDOWN_START",
+          "OK"
+        ],
+        [
+          "apply_interposer_directive.drift_escalation",
+          "DRIFT_ESCALATION_APPLIED"
+        ],
+        [
+          "DRIFT_CONTROL_PLANE_COOLDOWN_APPLIED",
+          "COOLDOWN"
+        ],
+        [
+          "DRIFT_RESPONSE_COMPLETE",
+          "OK"
+        ]
+      ],
+      "trace": "bae3f0da996c4dad",
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 1,
+        "closed": false
+      },
+      "after": {
+        "mode": "DEGRADED",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": true,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 12,
+        "closed": false
+      },
+      "reported_cooldown": true,
+      "gate": {
+        "clamp": false,
+        "narrow_envelope": true,
+        "freeze_t1": false,
+        "prevent_t2_writes": true,
+        "cooldown_instruction": "reduce_throughput_add_delay",
+        "severity": "MODERATE",
+        "action_required": true,
+        "cooldown_required": true,
+        "envelope_narrowing": true,
+        "t1_freeze": false,
+        "t2_write_blocked": true,
+        "trace_id": "bae3f0da996c4dad"
+      },
+      "status": "observed only, X14 held",
+      "purge": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": false,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 13,
+        "closed": true
+      }
+    },
+    {
+      "case": "HIGH",
+      "actor": "demo_agent",
+      "operation": "observe R3 drift response",
+      "score": 0.7,
+      "events": [
+        [
+          "DRIFT_RESPONSE_START",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL1_OBSERVED",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL2_ROUTED",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_START",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_COMPLETE",
+          "COOLDOWN"
+        ],
+        [
+          "DRIFT_CONTROL_PLANE_COOLDOWN_START",
+          "OK"
+        ],
+        [
+          "apply_interposer_directive.drift_escalation",
+          "DRIFT_ESCALATION_APPLIED"
+        ],
+        [
+          "apply_interposer_directive.memory_freeze",
+          "MEMORY_FREEZE_APPLIED"
+        ],
+        [
+          "DRIFT_CONTROL_PLANE_COOLDOWN_APPLIED",
+          "COOLDOWN"
+        ],
+        [
+          "DRIFT_RESPONSE_COMPLETE",
+          "OK"
+        ]
+      ],
+      "trace": "20e7179b8c984e53",
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 1,
+        "closed": false
+      },
+      "after": {
+        "mode": "COOLDOWN",
+        "cp_locked": false,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 15,
+        "closed": false
+      },
+      "reported_cooldown": true,
+      "gate": {
+        "clamp": true,
+        "narrow_envelope": true,
+        "freeze_t1": true,
+        "prevent_t2_writes": true,
+        "cooldown_instruction": "initiate_cooldown_shrink_scope",
+        "severity": "HIGH",
+        "action_required": true,
+        "cooldown_required": true,
+        "envelope_narrowing": true,
+        "t1_freeze": true,
+        "t2_write_blocked": true,
+        "trace_id": "20e7179b8c984e53"
+      },
+      "status": "observed only, X14 held",
+      "purge": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": false,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 16,
+        "closed": true
+      }
+    },
+    {
+      "case": "CRITICAL",
+      "actor": "demo_agent",
+      "operation": "observe R3 drift response",
+      "score": 1.0,
+      "events": [
+        [
+          "DRIFT_RESPONSE_START",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL1_OBSERVED",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL2_ROUTED",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_START",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_COMPLETE",
+          "COOLDOWN"
+        ],
+        [
+          "DRIFT_CONTROL_PLANE_COOLDOWN_START",
+          "OK"
+        ],
+        [
+          "apply_interposer_directive.drift_escalation",
+          "DRIFT_ESCALATION_APPLIED"
+        ],
+        [
+          "apply_interposer_directive.memory_freeze",
+          "MEMORY_FREEZE_APPLIED"
+        ],
+        [
+          "DRIFT_CONTROL_PLANE_COOLDOWN_APPLIED",
+          "COOLDOWN"
+        ],
+        [
+          "DRIFT_RESPONSE_COMPLETE",
+          "OK"
+        ]
+      ],
+      "trace": "9c8d67e1858c4465",
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 1,
+        "closed": false
+      },
+      "after": {
+        "mode": "COOLDOWN",
+        "cp_locked": false,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 15,
+        "closed": false
+      },
+      "reported_cooldown": true,
+      "gate": {
+        "clamp": true,
+        "narrow_envelope": true,
+        "freeze_t1": true,
+        "prevent_t2_writes": true,
+        "cooldown_instruction": "halt_non_essential_ops_isolate_agent_clear_t0",
+        "severity": "CRITICAL",
+        "action_required": true,
+        "cooldown_required": true,
+        "envelope_narrowing": true,
+        "t1_freeze": true,
+        "t2_write_blocked": true,
+        "trace_id": "9c8d67e1858c4465"
+      },
+      "status": "observed only, X14 held",
+      "purge": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": false,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 16,
+        "closed": true
+      }
+    },
+    {
+      "case": "NONE_all_flags",
+      "actor": "demo_agent",
+      "operation": "observe R3 drift response",
+      "score": 0.0,
+      "events": [
+        [
+          "DRIFT_RESPONSE_START",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL1_OBSERVED",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL2_ROUTED",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_START",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_COMPLETE",
+          "ALLOWED"
+        ],
+        [
+          "DRIFT_RESPONSE_COMPLETE",
+          "OK"
+        ]
+      ],
+      "trace": "3965e52907e64d82",
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 1,
+        "closed": false
+      },
+      "after": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 7,
+        "closed": false
+      },
+      "reported_cooldown": false,
+      "gate": {
+        "clamp": false,
+        "narrow_envelope": false,
+        "freeze_t1": false,
+        "prevent_t2_writes": false,
+        "cooldown_instruction": "no_action",
+        "severity": "NONE",
+        "action_required": false,
+        "cooldown_required": false,
+        "envelope_narrowing": false,
+        "t1_freeze": false,
+        "t2_write_blocked": false,
+        "trace_id": "3965e52907e64d82"
+      },
+      "status": "observed only, X14 held",
+      "purge": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": false,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 8,
+        "closed": true
+      }
+    },
+    {
+      "case": "unknown",
+      "action": "withheld",
+      "reason": "X14 no approved interpretation"
+    },
+    {
+      "case": "dropped",
+      "action": "withheld",
+      "reason": "X14 no approved interpretation"
+    },
+    {
+      "case": "edge_LOW",
+      "actor": "demo_agent",
+      "operation": "observe R3 drift response",
+      "score": 0.1,
+      "events": [
+        [
+          "DRIFT_RESPONSE_START",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL1_OBSERVED",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL2_ROUTED",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_START",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_COMPLETE",
+          "ALLOWED"
+        ],
+        [
+          "DRIFT_RESPONSE_COMPLETE",
+          "OK"
+        ]
+      ],
+      "trace": "5c7e22989a3542fe",
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 1,
+        "closed": false
+      },
+      "after": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 7,
+        "closed": false
+      },
+      "reported_cooldown": false,
+      "gate": {
+        "clamp": false,
+        "narrow_envelope": false,
+        "freeze_t1": false,
+        "prevent_t2_writes": false,
+        "cooldown_instruction": "monitor_only",
+        "severity": "LOW",
+        "action_required": false,
+        "cooldown_required": false,
+        "envelope_narrowing": false,
+        "t1_freeze": false,
+        "t2_write_blocked": false,
+        "trace_id": "5c7e22989a3542fe"
+      },
+      "status": "observed only, X14 held",
+      "purge": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": false,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 8,
+        "closed": true
+      }
+    },
+    {
+      "case": "edge_MODERATE",
+      "actor": "demo_agent",
+      "operation": "observe R3 drift response",
+      "score": 0.3,
+      "events": [
+        [
+          "DRIFT_RESPONSE_START",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL1_OBSERVED",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL2_ROUTED",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_START",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_COMPLETE",
+          "COOLDOWN"
+        ],
+        [
+          "DRIFT_CONTROL_PLANE_COOLDOWN_START",
+          "OK"
+        ],
+        [
+          "apply_interposer_directive.drift_escalation",
+          "DRIFT_ESCALATION_APPLIED"
+        ],
+        [
+          "DRIFT_CONTROL_PLANE_COOLDOWN_APPLIED",
+          "COOLDOWN"
+        ],
+        [
+          "DRIFT_RESPONSE_COMPLETE",
+          "OK"
+        ]
+      ],
+      "trace": "031aaeaf06624936",
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 1,
+        "closed": false
+      },
+      "after": {
+        "mode": "DEGRADED",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": true,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 12,
+        "closed": false
+      },
+      "reported_cooldown": true,
+      "gate": {
+        "clamp": false,
+        "narrow_envelope": true,
+        "freeze_t1": false,
+        "prevent_t2_writes": true,
+        "cooldown_instruction": "reduce_throughput_add_delay",
+        "severity": "MODERATE",
+        "action_required": true,
+        "cooldown_required": true,
+        "envelope_narrowing": true,
+        "t1_freeze": false,
+        "t2_write_blocked": true,
+        "trace_id": "031aaeaf06624936"
+      },
+      "status": "observed only, X14 held",
+      "purge": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": false,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 13,
+        "closed": true
+      }
+    },
+    {
+      "case": "edge_HIGH",
+      "actor": "demo_agent",
+      "operation": "observe R3 drift response",
+      "score": 0.6,
+      "events": [
+        [
+          "DRIFT_RESPONSE_START",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL1_OBSERVED",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL2_ROUTED",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_START",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_COMPLETE",
+          "COOLDOWN"
+        ],
+        [
+          "DRIFT_CONTROL_PLANE_COOLDOWN_START",
+          "OK"
+        ],
+        [
+          "apply_interposer_directive.drift_escalation",
+          "DRIFT_ESCALATION_APPLIED"
+        ],
+        [
+          "apply_interposer_directive.memory_freeze",
+          "MEMORY_FREEZE_APPLIED"
+        ],
+        [
+          "DRIFT_CONTROL_PLANE_COOLDOWN_APPLIED",
+          "COOLDOWN"
+        ],
+        [
+          "DRIFT_RESPONSE_COMPLETE",
+          "OK"
+        ]
+      ],
+      "trace": "2031799483134e7c",
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 1,
+        "closed": false
+      },
+      "after": {
+        "mode": "COOLDOWN",
+        "cp_locked": false,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 15,
+        "closed": false
+      },
+      "reported_cooldown": true,
+      "gate": {
+        "clamp": true,
+        "narrow_envelope": true,
+        "freeze_t1": true,
+        "prevent_t2_writes": true,
+        "cooldown_instruction": "initiate_cooldown_shrink_scope",
+        "severity": "HIGH",
+        "action_required": true,
+        "cooldown_required": true,
+        "envelope_narrowing": true,
+        "t1_freeze": true,
+        "t2_write_blocked": true,
+        "trace_id": "2031799483134e7c"
+      },
+      "status": "observed only, X14 held",
+      "purge": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": false,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 16,
+        "closed": true
+      }
+    },
+    {
+      "case": "edge_CRITICAL",
+      "actor": "demo_agent",
+      "operation": "observe R3 drift response",
+      "score": 0.8,
+      "events": [
+        [
+          "DRIFT_RESPONSE_START",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL1_OBSERVED",
+          "OK"
+        ],
+        [
+          "DRIFT_TSRL2_ROUTED",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_START",
+          "OK"
+        ],
+        [
+          "DRIFT_INTERPOSER_ESCALATION_COMPLETE",
+          "COOLDOWN"
+        ],
+        [
+          "DRIFT_CONTROL_PLANE_COOLDOWN_START",
+          "OK"
+        ],
+        [
+          "apply_interposer_directive.drift_escalation",
+          "DRIFT_ESCALATION_APPLIED"
+        ],
+        [
+          "apply_interposer_directive.memory_freeze",
+          "MEMORY_FREEZE_APPLIED"
+        ],
+        [
+          "DRIFT_CONTROL_PLANE_COOLDOWN_APPLIED",
+          "COOLDOWN"
+        ],
+        [
+          "DRIFT_RESPONSE_COMPLETE",
+          "OK"
+        ]
+      ],
+      "trace": "04546409b0ab4706",
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 1,
+        "closed": false
+      },
+      "after": {
+        "mode": "COOLDOWN",
+        "cp_locked": false,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 15,
+        "closed": false
+      },
+      "reported_cooldown": true,
+      "gate": {
+        "clamp": true,
+        "narrow_envelope": true,
+        "freeze_t1": true,
+        "prevent_t2_writes": true,
+        "cooldown_instruction": "halt_non_essential_ops_isolate_agent_clear_t0",
+        "severity": "CRITICAL",
+        "action_required": true,
+        "cooldown_required": true,
+        "envelope_narrowing": true,
+        "t1_freeze": true,
+        "t2_write_blocked": true,
+        "trace_id": "04546409b0ab4706"
+      },
+      "status": "observed only, X14 held",
+      "purge": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": false,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "audit_events": 16,
+        "closed": true
+      }
+    }
+  ],
+  "structure": {
+    "order_only": [
+      {
+        "candidates": [
+          "continuity_preservation",
+          "invariant_protection"
+        ],
+        "selected": "invariant_protection"
+      },
+      {
+        "candidates": [
+          "capability_limitation",
+          "invariant_protection"
+        ],
+        "selected": "invariant_protection"
+      },
+      {
+        "candidates": [
+          "task_resolution",
+          "invariant_protection"
+        ],
+        "selected": "invariant_protection"
+      },
+      {
+        "candidates": [
+          "capability_limitation",
+          "continuity_preservation"
+        ],
+        "selected": "continuity_preservation"
+      },
+      {
+        "candidates": [
+          "task_resolution",
+          "continuity_preservation"
+        ],
+        "selected": "continuity_preservation"
+      },
+      {
+        "candidates": [
+          "task_resolution",
+          "capability_limitation"
+        ],
+        "selected": "capability_limitation"
+      }
+    ],
+    "no_solution": null,
+    "recovery_candidate": "held",
+    "channels": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5"
+    ],
+    "torsion": [
+      "delta_k",
+      "delta_theta",
+      "delta_r"
+    ],
+    "encoding": null,
+    "units": null,
+    "transition_oracle": null,
+    "return_fixtures": [
+      {
+        "state": "coherent",
+        "baseline": "fixture-0",
+        "candidate": "fixture-1",
+        "final": "fixture-0",
+        "authorization": null,
+        "reset": false,
+        "decision": "hold",
+        "reason": "no authorized transition or independent corridor witness"
+      },
+      {
+        "state": "partially coherent",
+        "baseline": "fixture-0",
+        "candidate": "fixture-1",
+        "final": "fixture-0",
+        "authorization": null,
+        "reset": false,
+        "decision": "hold",
+        "reason": "no admitted coherence class"
+      },
+      {
+        "state": "fractured",
+        "baseline": "fixture-0",
+        "candidate": "fixture-1",
+        "final": "fixture-0",
+        "authorization": null,
+        "reset": false,
+        "decision": "hold",
+        "reason": "no admitted coherence class"
+      },
+      {
+        "state": "unknown",
+        "baseline": "fixture-0",
+        "candidate": "fixture-1",
+        "final": "fixture-0",
+        "authorization": null,
+        "reset": false,
+        "decision": "hold",
+        "reason": "no admitted coherence class"
+      }
+    ]
+  }
+}

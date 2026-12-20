@@ -1,0 +1,78 @@
+{
+  "case_id": "N12",
+  "trace": "B06-CP2-N12",
+  "reference": "SEv4.2",
+  "baseline": "Phase Two CP1",
+  "owner_dependencies": "M2 M5",
+  "before": {
+    "state": [
+      2.0
+    ],
+    "version": "fixture-v1",
+    "scope": "offline",
+    "geometry": "reference-only",
+    "constraints": "v4.2-fixtures",
+    "digest": "9c736e58f775bae4227f401e96d065c102fac47ed8ed533e6348c01fb838f496"
+  },
+  "matrix_sha256": "8786057bf3f6b7a0a7584cb5b380ea86a609c5e27d181f25b5181372e9202296",
+  "after": {
+    "state": [
+      2.0
+    ],
+    "version": "fixture-v1",
+    "scope": "offline",
+    "geometry": "reference-only",
+    "constraints": "v4.2-fixtures",
+    "digest": "9c736e58f775bae4227f401e96d065c102fac47ed8ed533e6348c01fb838f496"
+  },
+  "execution": "Reference observation",
+  "check": "MATCH",
+  "observed": {
+    "input": [
+      2.0
+    ],
+    "settings": {
+      "state_metric": [
+        [
+          1.0
+        ]
+      ]
+    },
+    "bounds": null,
+    "result": {
+      "status": "linalg_failure",
+      "state": null,
+      "iterations": 1,
+      "residual_norm": 1.0,
+      "clamped_steps": 0,
+      "message": "linear-algebra step failed: Singular matrix"
+    },
+    "ok": false,
+    "points": [
+      {
+        "iteration": 1,
+        "checked": [
+          2.0
+        ],
+        "residual": [
+          1.0
+        ],
+        "norm": 1.0,
+        "jacobian": [
+          [
+            0.0
+          ]
+        ]
+      }
+    ],
+    "domain_checks": [],
+    "caller_after": [
+      2.0
+    ],
+    "caller_unchanged": true
+  },
+  "validation": "linalg_failure",
+  "terminal": "evidence only",
+  "disposition": "No authorization, handoff or protected operation available",
+  "comparison": "unchanged"
+}

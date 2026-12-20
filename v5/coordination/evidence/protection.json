@@ -1,0 +1,411 @@
+[
+  {
+    "case": "failed_fallback",
+    "actor": "demo_agent",
+    "before": {
+      "mode": "NORMAL",
+      "cp_locked": false,
+      "t1_frozen": false,
+      "t2_blocked": false,
+      "gate_stopped": false,
+      "inhibited": false,
+      "gate_live": true,
+      "bound": true,
+      "protection": "subject to gate",
+      "cp_t0": 0,
+      "cp_t1": 0,
+      "fixture": {
+        "TIER_0": 0,
+        "TIER_1": 0,
+        "TIER_2": 0
+      },
+      "audit_events": 1,
+      "closed": false
+    },
+    "seed": {
+      "status": "written",
+      "actor": "demo_agent",
+      "trace_id": "6d953c2932564f0b",
+      "source": 1,
+      "target": 1,
+      "destination": "fixture",
+      "operation": "write",
+      "request_digest": "0ccb85ebf55662ad",
+      "gate_trace": "85ae8e48d848ff5be03dc383",
+      "invariant_references": [
+        "4.1",
+        "4.2",
+        "4.4",
+        "6.1"
+      ]
+    },
+    "fault_response": {
+      "actor": "demo_agent",
+      "trace": "d63fbb6c54de4997",
+      "operation": "analyze_data",
+      "stage": "assessment",
+      "gate": "no verdict",
+      "verdict_trace": null,
+      "received": true,
+      "receipt_trace": "d63fbb6c54de4997",
+      "receipt": {
+        "msg_id": "c5c82acea8b041f2",
+        "payload_hash": "00dccb91b0b5225b",
+        "routed_to": "interposer"
+      },
+      "events": [
+        [
+          "TSRL1_OBSERVE_START",
+          "OK"
+        ],
+        [
+          "TSRL1_OBSERVE_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_START",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_EVAL_START",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_COMPLETE",
+          "OK"
+        ],
+        [
+          "QAMS_DISPATCH_TO_CONTROL_PLANE",
+          "OK"
+        ],
+        [
+          "submit_request.routed",
+          "ROUTED"
+        ],
+        [
+          "CONTROL_PLANE_RESPONSE_RECEIVED",
+          "OK"
+        ],
+        [
+          "INTERPOSER_CHECK_START",
+          "OK"
+        ],
+        [
+          "INTERPOSER_CHECK_ERROR",
+          "ERROR"
+        ],
+        [
+          "GATE_FAILURE_STOP",
+          "REFUSED"
+        ]
+      ],
+      "allowed": false,
+      "outcome": "INTERNAL_ERROR",
+      "retry": null,
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 1,
+          "TIER_2": 0
+        },
+        "audit_events": 4,
+        "closed": false
+      },
+      "after": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": true,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 1,
+          "TIER_2": 0
+        },
+        "audit_events": 19,
+        "closed": false
+      },
+      "exchange": [],
+      "protected_commit": null,
+      "sink": "trace observed"
+    },
+    "after": {
+      "mode": "NORMAL",
+      "cp_locked": false,
+      "t1_frozen": false,
+      "t2_blocked": false,
+      "gate_stopped": false,
+      "inhibited": true,
+      "gate_live": false,
+      "bound": true,
+      "protection": "inhibited",
+      "cp_t0": 0,
+      "cp_t1": 0,
+      "fixture": {
+        "TIER_0": 0,
+        "TIER_1": 1,
+        "TIER_2": 0
+      },
+      "audit_events": 19,
+      "closed": false
+    },
+    "readable": 0,
+    "rejection": "ValueError",
+    "purge": {
+      "mode": "LOCKDOWN",
+      "cp_locked": true,
+      "t1_frozen": true,
+      "t2_blocked": true,
+      "gate_stopped": true,
+      "inhibited": true,
+      "gate_live": false,
+      "bound": false,
+      "protection": "inhibited",
+      "cp_t0": 0,
+      "cp_t1": 0,
+      "fixture": {
+        "TIER_0": 0,
+        "TIER_1": 0,
+        "TIER_2": 0
+      },
+      "audit_events": 21,
+      "closed": true
+    }
+  },
+  {
+    "case": "rollback",
+    "actor": "demo_agent",
+    "before": {
+      "mode": "NORMAL",
+      "cp_locked": false,
+      "t1_frozen": false,
+      "t2_blocked": false,
+      "gate_stopped": false,
+      "inhibited": false,
+      "gate_live": true,
+      "bound": true,
+      "protection": "subject to gate",
+      "cp_t0": 0,
+      "cp_t1": 0,
+      "fixture": {
+        "TIER_0": 0,
+        "TIER_1": 0,
+        "TIER_2": 0
+      },
+      "audit_events": 1,
+      "closed": false
+    },
+    "seed": null,
+    "fault_response": {
+      "outcome": "rollback failed",
+      "notes": [
+        "rollback=failed",
+        "gate_failure integrity=unavailable, rollback=failed, cp_stop=completed, gate_stop=completed, cooldown=completed, cp_locked=True, t1_frozen=True, t2_blocked=True, gate_stopped=True, inhibited=True, record=completed"
+      ]
+    },
+    "after": {
+      "mode": "LOCKDOWN",
+      "cp_locked": true,
+      "t1_frozen": true,
+      "t2_blocked": true,
+      "gate_stopped": true,
+      "inhibited": true,
+      "gate_live": false,
+      "bound": true,
+      "protection": "inhibited",
+      "cp_t0": 0,
+      "cp_t1": 0,
+      "fixture": {
+        "TIER_0": 0,
+        "TIER_1": 1,
+        "TIER_2": 0
+      },
+      "audit_events": 6,
+      "closed": false
+    },
+    "readable": 0,
+    "rejection": "ValueError",
+    "purge": {
+      "mode": "LOCKDOWN",
+      "cp_locked": true,
+      "t1_frozen": true,
+      "t2_blocked": true,
+      "gate_stopped": true,
+      "inhibited": true,
+      "gate_live": false,
+      "bound": false,
+      "protection": "inhibited",
+      "cp_t0": 0,
+      "cp_t1": 0,
+      "fixture": {
+        "TIER_0": 0,
+        "TIER_1": 0,
+        "TIER_2": 0
+      },
+      "audit_events": 8,
+      "closed": true
+    }
+  },
+  {
+    "case": "silent_log",
+    "actor": "demo_agent",
+    "before": {
+      "mode": "NORMAL",
+      "cp_locked": false,
+      "t1_frozen": false,
+      "t2_blocked": false,
+      "gate_stopped": false,
+      "inhibited": false,
+      "gate_live": true,
+      "bound": true,
+      "protection": "subject to gate",
+      "cp_t0": 0,
+      "cp_t1": 0,
+      "fixture": {
+        "TIER_0": 0,
+        "TIER_1": 0,
+        "TIER_2": 0
+      },
+      "audit_events": 1,
+      "closed": false
+    },
+    "seed": {
+      "status": "written",
+      "actor": "demo_agent",
+      "trace_id": "f62b1ed02b30457d",
+      "source": 1,
+      "target": 1,
+      "destination": "fixture",
+      "operation": "write",
+      "request_digest": "30259c067852cbf0",
+      "gate_trace": "2809cb9daec17b3173996199",
+      "invariant_references": [
+        "4.1",
+        "4.2",
+        "4.4",
+        "6.1"
+      ]
+    },
+    "fault_response": {
+      "actor": "demo_agent",
+      "trace": "e4633b4b216e4dcf",
+      "operation": "analyze_data",
+      "stage": "assessment",
+      "gate": "no verdict",
+      "verdict_trace": null,
+      "received": false,
+      "receipt_trace": null,
+      "receipt": null,
+      "events": [],
+      "allowed": false,
+      "outcome": "INTERNAL_ERROR",
+      "retry": null,
+      "before": {
+        "mode": "NORMAL",
+        "cp_locked": false,
+        "t1_frozen": false,
+        "t2_blocked": false,
+        "gate_stopped": false,
+        "inhibited": false,
+        "gate_live": true,
+        "bound": true,
+        "protection": "subject to gate",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 1,
+          "TIER_2": 0
+        },
+        "audit_events": 4,
+        "closed": false
+      },
+      "after": {
+        "mode": "LOCKDOWN",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "gate_live": false,
+        "bound": true,
+        "protection": "inhibited",
+        "cp_t0": 0,
+        "cp_t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 1,
+          "TIER_2": 0
+        },
+        "audit_events": 4,
+        "closed": false
+      },
+      "exchange": [],
+      "protected_commit": null,
+      "sink": "unconfirmed"
+    },
+    "after": {
+      "mode": "LOCKDOWN",
+      "cp_locked": true,
+      "t1_frozen": true,
+      "t2_blocked": true,
+      "gate_stopped": true,
+      "inhibited": true,
+      "gate_live": false,
+      "bound": true,
+      "protection": "inhibited",
+      "cp_t0": 0,
+      "cp_t1": 0,
+      "fixture": {
+        "TIER_0": 0,
+        "TIER_1": 1,
+        "TIER_2": 0
+      },
+      "audit_events": 4,
+      "closed": false
+    },
+    "readable": 0,
+    "rejection": "ValueError",
+    "purge": {
+      "mode": "LOCKDOWN",
+      "cp_locked": true,
+      "t1_frozen": true,
+      "t2_blocked": true,
+      "gate_stopped": true,
+      "inhibited": true,
+      "gate_live": false,
+      "bound": false,
+      "protection": "inhibited",
+      "cp_t0": 0,
+      "cp_t1": 0,
+      "fixture": {
+        "TIER_0": 0,
+        "TIER_1": 0,
+        "TIER_2": 0
+      },
+      "audit_events": 6,
+      "closed": true
+    }
+  }
+]

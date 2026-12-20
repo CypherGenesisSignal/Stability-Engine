@@ -1,0 +1,17 @@
+B00 archive and file map verified 37
+Package file checksums verified 117
+B03 runtime files verified 38
+Release records verified 203
+Ran 137 tests in 0.842s OK
+Demo 6/6 OK
+Python 3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]
+
+7 observations matched, inherited controls replayed.
+Three protection branches checked. Stable actor digest reproduced on R3.
+B04 controls 4, context variations 3, malformed reply 1, projection samples 6, edges 12.
+Priority comparisons 6. Four return cases held. X14 and X26 unresolved.
+B05 challenges 4, Integrity controls 7, coordination 5, fault stops 9, post-controls 4.
+Host effects witnessed 3 of 4. Dedicated safe mode unavailable. No positive reset.
+Protocol evidence only. No unit activation, independent sign-off or architectural acceptance.
+
+['Ran 23 tests in 0.130s', '', 'OK']

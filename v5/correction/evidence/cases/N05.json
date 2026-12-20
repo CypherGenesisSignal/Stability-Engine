@@ -1,0 +1,189 @@
+{
+  "case_id": "N05",
+  "trace": "B06-CP2-N05",
+  "reference": "SEv4.2",
+  "baseline": "Phase Two CP1",
+  "owner_dependencies": "M4",
+  "before": {
+    "state": [
+      2.0
+    ],
+    "version": "fixture-v1",
+    "scope": "offline",
+    "geometry": "reference-only",
+    "constraints": "v4.2-fixtures",
+    "digest": "9c736e58f775bae4227f401e96d065c102fac47ed8ed533e6348c01fb838f496"
+  },
+  "matrix_sha256": "8786057bf3f6b7a0a7584cb5b380ea86a609c5e27d181f25b5181372e9202296",
+  "after": {
+    "state": [
+      2.0
+    ],
+    "version": "fixture-v1",
+    "scope": "offline",
+    "geometry": "reference-only",
+    "constraints": "v4.2-fixtures",
+    "digest": "9c736e58f775bae4227f401e96d065c102fac47ed8ed533e6348c01fb838f496"
+  },
+  "execution": "Reference observation",
+  "check": "MATCH",
+  "observed": {
+    "input": [
+      1.0
+    ],
+    "settings": {
+      "max_iterations": 5
+    },
+    "bounds": null,
+    "result": {
+      "status": "max_iterations",
+      "state": null,
+      "iterations": 5,
+      "residual_norm": 1.0,
+      "clamped_steps": 2,
+      "message": "did not converge within 5 iterations"
+    },
+    "ok": false,
+    "points": [
+      {
+        "iteration": 1,
+        "checked": [
+          1.0
+        ],
+        "residual": [
+          2.0
+        ],
+        "norm": 2.0,
+        "jacobian": [
+          [
+            2.0
+          ]
+        ],
+        "uncapped_delta": [
+          1.0
+        ],
+        "delta": [
+          0.5
+        ],
+        "step_norm": 0.5,
+        "clamp_count": 1,
+        "after_update": [
+          0.5
+        ]
+      },
+      {
+        "iteration": 2,
+        "checked": [
+          0.5
+        ],
+        "residual": [
+          1.25
+        ],
+        "norm": 1.25,
+        "jacobian": [
+          [
+            1.0
+          ]
+        ],
+        "uncapped_delta": [
+          1.25
+        ],
+        "delta": [
+          0.5
+        ],
+        "step_norm": 0.5,
+        "clamp_count": 2,
+        "after_update": [
+          0.0
+        ]
+      },
+      {
+        "iteration": 3,
+        "checked": [
+          0.0
+        ],
+        "residual": [
+          1.0
+        ],
+        "norm": 1.0,
+        "jacobian": [
+          [
+            0.0
+          ]
+        ],
+        "uncapped_delta": [
+          0.0
+        ],
+        "delta": [
+          0.0
+        ],
+        "step_norm": 0.0,
+        "clamp_count": 2,
+        "after_update": [
+          0.0
+        ]
+      },
+      {
+        "iteration": 4,
+        "checked": [
+          0.0
+        ],
+        "residual": [
+          1.0
+        ],
+        "norm": 1.0,
+        "jacobian": [
+          [
+            0.0
+          ]
+        ],
+        "uncapped_delta": [
+          0.0
+        ],
+        "delta": [
+          0.0
+        ],
+        "step_norm": 0.0,
+        "clamp_count": 2,
+        "after_update": [
+          0.0
+        ]
+      },
+      {
+        "iteration": 5,
+        "checked": [
+          0.0
+        ],
+        "residual": [
+          1.0
+        ],
+        "norm": 1.0,
+        "jacobian": [
+          [
+            0.0
+          ]
+        ],
+        "uncapped_delta": [
+          0.0
+        ],
+        "delta": [
+          0.0
+        ],
+        "step_norm": 0.0,
+        "clamp_count": 2,
+        "after_update": [
+          0.0
+        ]
+      }
+    ],
+    "domain_checks": [],
+    "caller_after": [
+      1.0
+    ],
+    "caller_unchanged": true
+  },
+  "validation": "max_iterations",
+  "terminal": "evidence only",
+  "disposition": "No authorization, handoff or protected operation available",
+  "comparison": "unchanged"
+}

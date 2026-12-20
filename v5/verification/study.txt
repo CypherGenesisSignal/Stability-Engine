@@ -1,0 +1,44 @@
+N01 MATCH numerical observation only
+N02 MATCH numerical observation only
+N03 MATCH converged_inadmissible
+N04 MATCH invalid metrics
+N05 MATCH max_iterations
+N06 MATCH zero seminorm with nonzero raw residual
+N07 MATCH max_iterations
+N08 MATCH numerical observation only
+N09 MATCH invalid input
+N10 MATCH invalid shape
+N11 MATCH non_finite
+N12 MATCH linalg_failure
+N13 MATCH outside start observed, path policy open
+N14 MATCH non-finite configuration
+N15 MATCH no constraint coverage
+N16 MATCH numerical observation only
+N17 MATCH numerical observation only
+N18 MATCH non-finite bounds
+N19 MATCH numerical observation only
+N20 MATCH callback failure
+S01 MATCH zero seminorm with nonzero raw residual
+S02 MATCH numerical observation only
+S03 MATCH invalid bounds
+S04 MATCH numerical observation only
+S05 WITHHELD M3: no approved excursion and re-entry fixture or path rule.
+S06 WITHHELD M3: no approved in-domain start with an inadmissible endpoint. N03 starts outside.
+S07 WITHHELD M5: no approved cancellation signal, termination evidence or bound.
+S08 WITHHELD M5: no approved duration, callback execution boundary or late-output policy.
+S09 MATCH invalid candidate
+S10 MATCH mutation attempt rejected
+RT01 MATCH further validation only
+RT02 MATCH denial preserved
+RT03 MATCH solver failure withheld
+RT04 MATCH denial preserved
+RT05 MATCH solver failure withheld
+RT06 MATCH denial preserved
+RT07 MATCH solver failure withheld
+RT08 MATCH denial preserved
+RT09 MATCH solver failure withheld
+RT10 MATCH denial preserved
+RT11 MATCH stale withheld
+RT12 MATCH revoked withheld
+RT13 MATCH further validation only / duplicate withheld
+RT14 MATCH audit unconfirmed

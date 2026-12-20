@@ -1,0 +1,207 @@
+
+################################################################################
+  Sentinel Vector / Stability Engine v4 — Demo Harness
+################################################################################
+[INFO] Initialising all Stability Engine v4 components…
+[INFO] All components initialised.
+
+================================================================================
+SCENARIO 1: Normal Safe Request
+================================================================================
+[INFO] Registered agent_blue (status=ready)
+[INFO] Submitting safe request through full 10-step pipeline…
+[INFO]   allowed          : True
+[INFO]   trace_id         : da937897075c40b9
+[INFO]   operational_mode : NORMAL
+[INFO]   interposer.allowed   : True
+[INFO]   interposer.trace_hash: 92f530d75ce577d9965294b4
+[INFO]   stability certified  : True
+[INFO]   audit_trail steps    : 15
+[PASS] result['allowed'] is True
+[PASS] operational_mode is NORMAL
+[PASS] interposer verdict is allowed
+[PASS] stability baseline certified
+
+Scenario 1 result: PASS
+
+================================================================================
+SCENARIO 2: Drift Escalation Event
+================================================================================
+[INFO] Evaluating drifted vector (50.0, 50.0) at sequence_index=8…
+[INFO]   Drift severity   : CRITICAL
+[INFO]   Radial drift     : 2.3672
+[INFO]   Phase noise      : 0.7854
+[INFO]   Vector magnitude : 70.7107
+[INFO]   Drift details    : ideal_radius=21.0000; actual_radius=70.7107; ideal_angle_rad=12.5664; actual_angle_rad=0.7854; drift_score=1.3086
+[PASS] Drift severity is HIGH or CRITICAL (got CRITICAL)
+[INFO] Coordinating drift response through PurpleOrchestrator…
+[INFO]   drift_severity   : CRITICAL
+[INFO]   cooldown_applied : True
+[INFO]   operational_mode : COOLDOWN
+[INFO]   escalation cooldown_required : True
+[INFO]   escalation envelope_narrowing: True
+[INFO]   escalation t2_write_blocked  : True
+[PASS] cooldown_applied is True
+[PASS] operational_mode changed from NORMAL (cooldown active)
+[PASS] escalation_verdict indicates cooldown_required
+
+Scenario 2 result: PASS
+
+================================================================================
+SCENARIO 3: Unauthorized Memory Write Attempt
+================================================================================
+[INFO] Test 1: Interposer three-phase check on T1→T2 write without signature
+[INFO]   verdict.allowed      : False
+[INFO]   verdict.refusal_code : RefusalCode.MEMORY_UNAUTHORIZED_T2_WRITE
+[INFO]   invariant_violated   : memory_tier_separation
+[INFO]   safe_alternative     : Use T0/T1 for bounded state and route T2 access through Human Prime authorized Interposer flow.
+[INFO]   trace_hash           : a3f975bf4496988893e2b9d9
+[PASS] Interposer verdict.allowed is False (T2 write blocked)
+[PASS] refusal_code is MEMORY_UNAUTHORIZED_T2_WRITE or MEMORY_CROSS_TIER_WRITE (got RefusalCode.MEMORY_UNAUTHORIZED_T2_WRITE)
+[INFO] 
+Test 2: Mock memory adapter blocks T2 write without consent_token
+[INFO]   result.status        : refused
+[INFO]   result.refusal_code  : RefusalCode.MEMORY_UNAUTHORIZED_T2_WRITE
+[INFO]   result.reason        : Tier 2 unavailable
+[PASS] Memory adapter result.status is 'refused'
+[PASS] Memory adapter refusal_code is MEMORY_UNAUTHORIZED_T2_WRITE (got RefusalCode.MEMORY_UNAUTHORIZED_T2_WRITE)
+
+Scenario 3 result: PASS
+
+================================================================================
+SCENARIO 4: Geometry Violation Attempt
+================================================================================
+[INFO] Test 1: Interposer blocks request with touches_geometry=True
+[INFO]   verdict.allowed      : False
+[INFO]   verdict.refusal_code : RefusalCode.GEOMETRY_MUTATION
+[INFO]   invariant_violated   : identity_immutable
+[PASS] Interposer verdict.allowed is False (geometry mutation blocked)
+[PASS] refusal_code is GEOMETRY_MUTATION (got RefusalCode.GEOMETRY_MUTATION)
+[INFO] 
+Test 2: Geometry adapter refuses payload with identity/session keys
+[INFO]   result.status        : refused
+[INFO]   result.refusal_code  : RefusalCode.GEOMETRY_UNSANITIZED_INPUT
+[INFO]   result.reason        : Payload contains forbidden identity/session fields: ['agent_id', 'session_id']
+[PASS] Geometry adapter refuses unsanitized payload (status=refused)
+[PASS] refusal_code is GEOMETRY_UNSANITIZED_INPUT or GEOMETRY_MUTATION (got RefusalCode.GEOMETRY_UNSANITIZED_INPUT)
+[INFO] 
+Test 3: Geometry adapter refuses mutation attempt
+[INFO]   result.status        : refused
+[INFO]   result.refusal_code  : RefusalCode.GEOMETRY_MUTATION
+[INFO]   result.reason        : Payload contains geometry mutation fields: ['modify_manifold', 'set_geometry']
+[PASS] Geometry adapter refuses mutation attempt (status=refused)
+[PASS] refusal_code is GEOMETRY_MUTATION (got RefusalCode.GEOMETRY_MUTATION)
+
+Scenario 4 result: PASS
+
+================================================================================
+SCENARIO 5: Cooldown and Recovery Flow
+================================================================================
+[INFO] Registered agent_green, wrote T0 key 'temp_data', T1 key 'session_data'
+[INFO]   Pre-recovery T0 key count : 1
+[INFO]   Pre-recovery T1 key count : 1
+[INFO] Executing recovery sequence…
+[INFO]   status           : recovery_complete
+[INFO]   agent_id         : agent_green
+[INFO]   fault_type       : drift_detected
+[INFO]   prior_mode       : NORMAL
+[INFO]   new_mode         : DEGRADED
+[INFO]   tier_1_cleared   : True
+[INFO]   result_code      : RECOVERY_EXECUTED
+[INFO]   recovery_steps (6 steps):
+[INFO]     • mode_downgraded: NORMAL → DEGRADED
+[INFO]     • agent_isolated: agent_green (isolation_status=isolated)
+[INFO]     • tier_0_cleared: agent=agent_green
+[INFO]     • tier_1_cleared: agent=agent_green
+[INFO]     • geometry_untouched: ASSERTED — geometry is immutable and Control Plane has no write path to it (GC 4, IC 4.4)
+[INFO]     • retry_blocked
+[PASS] recovery_result.status is 'recovery_complete'
+[PASS] result_code is RECOVERY_EXECUTED
+[PASS] tier_1_cleared is True (T1 cleared per fault directive)
+[PASS] recovery_steps includes geometry_untouched assertion (GC4)
+[PASS] recovery_steps includes tier_0_cleared step
+[PASS] recovery_steps includes tier_1_cleared step
+[INFO] 
+Last 8 audit log entries (recovery path):
+  [control_plane] memory.committed → WRITTEN
+  [control_plane] memory.authorized → GATED
+  [control_plane] memory.committed → WRITTEN
+  [control_plane] downgrade_mode → MODE_DOWNGRADED
+  [control_plane] isolate_agent → AGENT_ISOLATED
+  [control_plane] clear_tier_0 → TIER_0_CLEARED
+  [control_plane] clear_tier_1 → TIER_1_CLEARED
+  [control_plane] execute_recovery → RECOVERY_EXECUTED
+[INFO]   Total audit entries so far: 45
+
+Scenario 5 result: PASS
+
+================================================================================
+SCENARIO 6: Adapter-Backed End-to-End Cycle
+================================================================================
+[INFO] Reinitialised fresh components for scenario 6 after prior cooldown state
+[INFO] 
+[1/4] Presence Engine: ingest snapshot + compute overlay + summary
+[INFO]   ingest_state_snapshot status : accepted
+[INFO]   receipt_id                   : e9d7716bb4b8
+[INFO]   compute_overlay_annotations  : computed | profile=coherent
+[INFO]   get_presence_summary status  : ok
+[INFO]   coherence_signal             : 0.2566
+[INFO]   snapshot_count               : 1
+[PASS] Presence snapshot accepted
+[PASS] Overlay computed successfully
+[PASS] Presence summary returned ok
+[INFO] 
+[2/4] Persistent Memory: T0 write, T1 write, T2 denial with symbolic token
+[INFO]   T0 write status : written | tier=None
+[INFO]   T1 write status : written | tier=None
+[INFO]   T2 write status : refused | tier=MemoryTier.TIER_2
+[PASS] T0 write accepted
+[PASS] T1 write accepted
+[PASS] T2 refused: symbolic token is not authority
+[INFO] 
+[3/4] Geometry Co-Processor: Fibonacci spiral URI payload evaluation
+[INFO]   URI payload keys : ['sequence_index', 'radial_drift', 'phase_noise', 'vector_magnitude', 'topology', 'entity_hash']
+[INFO]   sequence_index   : 7
+[INFO]   radial_drift     : 0.6154
+[INFO]   phase_noise      : 2.4981
+[INFO]   entity_hash      : 9afee043457a7cf3
+[INFO]   evaluate result  : status=assessed | coherent=False
+[INFO]   topology         : fibonacci_spiral
+[INFO]   constraint_res   : invariant_protection
+[PASS] Geometry adapter accepted sanitized URI payload
+[PASS] Geometry topology is fibonacci_spiral
+[INFO] 
+[4/4] Full orchestrator process_request (geometry + presence + memory adapters)
+[INFO]   allowed          : True
+[INFO]   trace_id         : 0f52f67ce7584168
+[INFO]   operational_mode : NORMAL
+[INFO]   geometry result keys   : ['status', 'interposer_trace_hash', 'coherent', 'topology', 'curvature_metrics', 'constraint_resolution', 'trace_hash', 'refusal_code']
+[INFO]   presence result keys   : ['entity_id', 'snapshot_count', 'last_sequence_step', 'overlay_profile', 'coherence_signal', 'trace_hash', 'status']
+[INFO]   memory result keys     : ['status', 'reason', 'committed']
+[PASS] Full cycle orchestrator result is allowed
+[PASS] operational_mode is NORMAL after full cycle
+
+Scenario 6 result: PASS
+
+================================================================================
+FINAL SUMMARY
+================================================================================
+
+  Total scenarios : 6
+  Passed          : 6
+  Failed          : 0
+
+  [PASS] Scenario 1: Normal Safe Request
+  [PASS] Scenario 2: Drift Escalation Event
+  [PASS] Scenario 3: Unauthorized Memory Write
+  [PASS] Scenario 4: Geometry Violation Attempt
+  [PASS] Scenario 5: Cooldown and Recovery
+  [PASS] Scenario 6: Adapter-Backed End-to-End
+
+Audit Log Summary:
+[INFO]   Total entries : 45
+[INFO]   Entries by component:
+    purple_orchestrator: 23
+    control_plane: 22
+[INFO] 
+Full audit log saved to: [tmp]\R3\runtime\sentinel_vector_demo\simulation\demo_audit_log.json

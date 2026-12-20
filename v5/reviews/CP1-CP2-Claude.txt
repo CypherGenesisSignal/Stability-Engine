@@ -1,0 +1,420 @@
+Advisory review | PDF text extraction
+Source    Stability Engine v5.0 Phase Two CP1 and CP2 advisory review.pdf
+Format    Page order retained. Tables and line breaks may differ from the PDF.
+Scope     Reviewer statements only. See the preview limitations and fresh replay.
+
+<PARSED TEXT FOR PAGE: 1 / 10>
+Stability Engine v5.0 Phase Two CP1 and
+CP2 advisory review
+ Dec 20, 2026 · Joe Kasper
+
+
+Overall recommendation
+Checkpoints 1 and 2 reproduce exactly and stay inside their declared scope. Every
+protective effect claimed is either a real gate outcome on the R3 runtime or is labeled as
+scripted or simulated. B06 does not misread convergence as permission. The canonical
+solver’s own vocabulary does, though, and that is the main hazard for B07. This review is
+advisory only. It approves nothing and authorizes no further work.
+
+ • Reproduction: all results reproduced on Linux with Python 3.13.18 and NumPy 2.5.3.
+    That covers 160/160 tests, 6/6 demonstrations, 7/7 observations, 203 release records
+    and 40/40 B06 matches. All 44 case records are byte-identical to the shipped
+    evidence across both platforms.
+ • Canonical pytest: 7/7 passed here. CP2 could not run it, so this closes the one
+    unverified item.
+ • Withheld groups: S05 to S08 are correctly withheld. Running them would mean
+    inventing M3 or M5 policy.
+ • Main concern: the v4.2 solver reports converged , ok=True and “state domain-
+    admissible” in cases where a constraint is still violated or the domain check passed
+    vacuously. B06 treats those results as evidence only. But its screen catches only
+    some of these cases, and its return classifier never looks at them.
+ • No Critical findings. One High finding gates B07, three are Medium and four Low or
+    Informational.
+
+B07 readiness: proceed toward B07 on a split track.
+
+ • Cilow persistence qualification does not depend on solver numerics. It can be
+    planned once its operation list and consent verifier are approved.
+ • URIEL-3b qualification should wait until M1, M3 and M6 are decided and a
+    convergence wrapper is specified that never consumes the solver’s ok field or
+    success message.
+
+The decision rests with the owner.
+
+
+
+
+                                                                                             1 / 10
+<PARSED TEXT FOR PAGE: 2 / 10>
+Independent verification results
+All runs used disposable copies. Nothing in either package was modified. All rows below
+are Observed.
+
+
+ Check                Implementer report (Windows,    Observed here (Linux, Python
+                      Python 3.11.9)                  3.13.18)
+
+ CP1 archive SHA-     088d750e...2231                 Matches
+ 256
+
+ CP2 internal         78 entries                      78/78 OK; CP1 manifest 30/30 OK
+ manifest
+
+ Embedded R3 and      Match prior digests             R3 8b3c0f61...3edd and CP1
+ CP1                                                  088d750e...2231 match
+
+ Inherited R3 suite   137/137                         137/137
+
+ Phase Two suite      23/23                           23/23
+
+ Demonstrations       6/6                             6/6
+
+ Observation paths    7/7                             7/7
+
+ Release records      203                             203
+
+ B06 groups           40 matched, 4 withheld          40 matched, 4 withheld
+
+ B06 case records     44 JSON files                   All 44 identical to shipped
+                                                      evidence
+
+ Canonical pytest     Unavailable                     7/7 passed (pytest 9.1.1, NumPy
+                                                      2.5.3)
+
+ Solver pair          3d47e74e... and 0eea47db...     Byte-identical to my own copy of
+                                                      the original SEv4.2.zip
+
+
+I also ran 7 B06 probes and 4 B05 probes against the same modules, without modifying
+them. They are reported in the B06 section and the findings table.
+
+
+
+
+                                                                                          2 / 10
+<PARSED TEXT FOR PAGE: 3 / 10>
+B06: convergence versus admissibility
+B06’s numerical characterization is correct. Its MATCH verdicts are genuine, because
+ verify() checks each result against reference behavior independently of the screen
+labels. The problem sits in the canonical solver’s API: its own words claim admissibility
+that the evidence contradicts.
+
+What the canonical solver says. Its docstring defines converged as “residuals converged
+and state is admissible”. ok is simply status == "converged" , and the success message
+reads “residuals converged; state domain-admissible”. Each probe below returned all
+three:
+
+
+ Probe        Setup                  Weighted      Raw          Solver verdict
+                                     norm          residual
+
+ N06          Residual weight 0      0             1            converged, ok, “domain-
+ (theirs)                                                       admissible”
+
+ Tiny         Residual weight 1e-    1e-7          1            converged, ok, “domain-
+ weight       14                                                admissible”
+
+ Partial      Two constraints,       0             0 and -4     converged, ok, “domain-
+ metric       metric diag(1,0)                                  admissible”
+
+ NaN          Lower bound NaN        0             0            converged, ok, “domain-
+ bound                                                          admissible”; the NaN
+                                                                comparison passes
+                                                                vacuously
+
+ Outside      Start 5, box [0,1]     0             0            converged, ok, “domain-
+ start                                                          admissible”; only the
+                                                                endpoint is checked
+
+
+What B06 does with it. Nothing in B06 turns convergence into a permission. There is no
+commit path, and the best return outcome is “further validation only”. The screen and the
+return classifier still have gaps:
+
+ • The screen flags a hidden violation only when the weighted norm is exactly zero. The
+    tiny-weight case (norm 1e-7, raw residual 1) is labeled “numerical observation only”.
+ • The screen labels for N14 (infinite tolerance), N15 (empty constraints) and N18 (NaN
+    bound) are chosen by case ID. Under any other ID the same data gets “numerical
+    observation only”, and the N18 data crashes the general path with a TypeError. The
+
+
+
+                                                                                            3 / 10
+<PARSED TEXT FOR PAGE: 4 / 10>
+    traceability rows that read “Boundary rejects...” therefore show the result was
+    recorded, not that a rule was applied.
+ • evaluate_return() decides from the status label, gate, trace, version, revocation
+    and audit flags. It never receives screen evidence. An N06 candidate, with raw
+    residual 1, reaches “further validation only”.
+
+Other numerics (Observed, correct): strict pre-step comparison (N19), the last checked
+point versus the last update (N07, N08), cap counts (N16), and the weighted versus
+unweighted endpoints (N17, S02) all match the release behavior. No fallback was added on
+the singular solve (N12).
+
+Withheld groups: justified. S05 and S06 need an M3 path rule and an approved excursion
+fixture. S07 and S08 need M5 cancellation and deadline semantics. Running any of them
+would mean inventing policy.
+
+
+B04 and B05 assessments
+B04: geometry exchange and drift (sound within scope). FixtureGate inherits every R3
+Interposer phase. It calls the original sanitizer, then projects the payload down to five
+structural fields: sequence index, radial drift, phase noise, vector magnitude and topology.
+The stable 16-character actor digest that R3 let through no longer crosses the boundary.
+The mock must echo the live gate trace, and any unexpected reply field produces
+INTERNAL_ERROR and an inhibit.
+
+ • Actual: the gate path, sanitization, projection and echo check run through real R3
+    code.
+ • Mock: the coprocessor outcome.
+ • Drift: the discrepancies (NONE with all flags staying NORMAL; MODERATE moving
+    to DEGRADED) are recorded as regression witnesses, not settled. That is correct
+    while X14 and X15 remain open.
+
+B05: tri-unit coordination (sound as a model). The aggregator cannot output anything
+stronger than “record only”. A denied or held gate outcome is preserved. A missing,
+duplicate, malformed or elevation-requesting report stops the round (probe: an elevation
+request stops it). Integrity arbitrates disagreements, and there is no vote.
+
+ • Actual: the four challenges reached the R3 Interposer and ended in real refusals.
+ • Scripted: every stop, isolation and termination is a host action. Defense checks
+    observation dictionaries the host supplies. Integrity compares witnesses the operator
+    supplies.
+
+
+
+                                                                                          4 / 10
+<PARSED TEXT FOR PAGE: 5 / 10>
+ • Not present: no live unit, no autonomous protection, no positive reset. The dedicated
+      safe-mode action is unavailable.
+ • Limit (probe): a unit’s identity is a self-declared string. One sender submitting three
+      reports labeled AdSim, Defense and Integrity gets “record only”. That cannot grant
+      anything, but it matters for the live cross-challenge triangle, where one forged verdict
+      could suppress a quarantine.
+
+
+Findings by severity
+No Critical findings. None of these produced a protected effect, because no protected
+store is connected in B06. Every item was Observed by running code.
+
+
+ ID       Severity    Finding                Location                      Matters for
+
+ P2-      High        The canonical          integrity_unit_v4_2.py        URIEL-3b return
+ H1       (B07        solver reports         docstring, ok , success       path, M1, M3, M6
+          gate)        converged ,           message
+                       ok=True and
+                      “state domain-
+                      admissible” while
+                      a constraint stays
+                      violated (raw
+                      residual 1 or -4),
+                      while a NaN
+                      bound makes the
+                      domain check
+                      pass vacuously,
+                      and from a start
+                      outside the
+                      domain. It is a pre-
+                      integration
+                      hazard, not a
+                      defect in the CP2
+                      work.
+
+
+
+
+                                                                                              5 / 10
+<PARSED TEXT FOR PAGE: 6 / 10>
+ID    Severity   Finding               Location                   Matters for
+
+P2-   Medium     The screen’s          boundary.screen            Evidence
+M1               labels for N14, N15                              accuracy, AC38
+                 and N18 depend
+                 on the case ID. The
+                 same data under
+                 another ID is
+                 labeled
+                 “observation
+                 only”. The
+                 traceability claims
+                 that the boundary
+                 rejects these
+                 inputs are not
+                 backed by a
+                 general rule.
+                 MATCH verdicts
+                 are unaffected.
+
+P2-   Medium     The hidden-           boundary.screen            M1
+M2               violation check
+                 catches only an
+                 exactly zero
+                 weighted norm. A
+                 tiny weight (norm
+                 1e-7, raw residual
+                 1) passes as plain
+                 observation.
+
+P2-   Medium     The return            boundary.evaluate_return   M6, AC39
+M3               classifier never
+                 receives
+                 admissibility
+                 evidence. An N06
+                 candidate with
+                 raw residual 1
+                 reaches “further
+                 validation only”.
+
+
+
+
+                                                                                   6 / 10
+<PARSED TEXT FOR PAGE: 7 / 10>
+ID    Severity   Finding                Location               Matters for
+
+P2-   Low        The N18 data           boundary.screen        Robustness
+L1               crashes the
+                 general screen
+                 path with a
+                 TypeError on the
+                 tagged NaN
+                 bound. The case-
+                 ID branch hides
+                 this.
+
+P2-   Low        A B05 unit’s           protocol.aggregate     Live cross-
+L2               identity is a self-                           challenge, R04
+                 declared label.
+                 One sender can
+                 submit all three
+                 unit reports. No
+                 grant results.
+
+P2-   Info       FixtureGate relies     exchange.FixtureGate   Hardening
+I1               on subclassing the                            sequence
+                 Interposer. My
+                 earlier R3 advice
+                 to enforce an
+                 exact gate type
+                 would break this
+                 fixture, so a sealed
+                 gate needs a
+                 configured, not
+                 subclassed,
+                 minimization step.
+
+P2-   Info       The numerics are       evidence/cases         Reproducibility
+I2               byte-identical
+                 across Windows
+                 with NumPy 2.4.6
+                 and Linux with
+                 NumPy 2.5.3.
+
+
+
+
+                                                                                 7 / 10
+<PARSED TEXT FOR PAGE: 8 / 10>
+Claims checked and supported: zero protected writes in B06; the 14 return cases never
+produce a permission; four withheld groups not counted as passes; solver unchanged;
+CP1 and R3 frozen; Presence present only in historical replay; Cilow and URIEL scope
+unchanged.
+
+
+M1 to M6, dependencies and limitations
+All six decisions are correctly preserved. Nothing in CP2 assumes an answer, and every
+withheld or policy-dependent case is marked as such. My probes show which ones B07
+cannot do without.
+
+
+ Decision       Preservation    Evidence from this review                    Needed before
+
+ M1             Preserved       Zero and near-zero weights, and a            Any URIEL
+ Coverage                       partially zero metric, all hide violations   return
+                                behind converged
+
+ M2 Solver      Preserved       No fallback on a singular solve; weighted    URIEL
+                                and unweighted branches distinct             qualification
+
+ M3 Domain      Preserved       A NaN bound passes vacuously; an             Any URIEL
+                                outside start converges inside; S05 and      return
+                                S06 correctly withheld
+
+ M4 Budget      Preserved       Strict comparison and the last-checked-      URIEL
+                                point semantics reproduced exactly           qualification
+
+ M5 Failure     Preserved       S07 and S08 correctly withheld; no           Any live callback
+                                deadline claimed
+
+ M6             Preserved       The return classifier is blind to            Any live effect
+ Authority                      admissibility (P2-M3); no commit path
+                                exists
+
+
+Dependencies carried forward correctly: X14 and X15 for drift policy; X04, X07 and X26
+for directional definitions and corridor witnesses; X08, X11 and X16 for unit interfaces and
+recovery authority. All 24 Phase One requirements stay Blocked with their local
+dispositions.
+
+Documented limitations: accurate. The CP2 report already warns that the convergence
+flag alone cannot justify a state, that a zero weighted norm can hide a raw residual, and
+that the offline screen is not a runtime intake policy. This review adds that the hazard
+
+
+
+                                                                                                 8 / 10
+<PARSED TEXT FOR PAGE: 9 / 10>
+extends beyond exact zero, and that some screen labels are tied to case IDs.
+
+
+Prioritized recommendations
+These are advisory only. None authorizes implementation, and none reopens Phase One
+or CP1.
+
+Before any URIEL-3b qualification
+
+ 1. Specify a convergence wrapper that never consumes the solver’s ok field, success
+    message or status label as evidence of admissibility. It should independently
+    recompute the raw residual of every mandatory constraint, check that every bound is
+    finite, and check the start and the path under M3 (P2-H1).
+ 2. Decide M1 so that weighted norms serve as measurement only. Every mandatory
+    constraint then needs its own raw-residual witness, so near-zero weights cannot hide
+    a violation (P2-M2).
+ 3. Decide M3 for the start, the path and boundary equality, and reject non-finite bounds
+    before the solver runs.
+ 4. Make the return classifier require screen evidence before “further validation only”
+    (P2-M3). Under M6, convergence plus an allow should never be the top outcome on
+    its own.
+
+Evidence hygiene (any future B06 revision)
+
+ 1. Replace the case-ID screen branches with general input checks, and record which
+    checks are rules and which are labels (P2-M1, P2-L1).
+ 2. Add the tiny-weight and partial-metric probes as permanent negative controls next to
+    N06 and S01.
+
+Before live tri-unit coordination
+
+ 1. Authenticate unit identity on reports, so one sender cannot speak as three (P2-L2,
+    R04). This underpins the 2-of-3 verdict in the cross-challenge design.
+ 2. Keep the D09 instance stop as the default until an independent health check exists.
+
+Can start independently: Cilow persistence qualification planning (operation list,
+consent verifier, effect witnesses). It has no dependency on solver numerics.
+
+Final disposition: CP1 and CP2 are reproducible, honest about their limits and suitable
+foundations for moving toward B07. Collaborator qualification for URIEL-3b should wait
+for M1, M3 and M6 and for a convergence wrapper. Cilow can proceed on its own track.
+
+
+
+                                                                                          9 / 10
+<PARSED TEXT FOR PAGE: 10 / 10>
+The decision rests with the owner.
+
+
+
+
+                                     10 / 10

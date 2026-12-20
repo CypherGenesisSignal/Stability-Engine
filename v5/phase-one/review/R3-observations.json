@@ -1,0 +1,825 @@
+{
+  "runtime_manifest_sha256": "909d8e93a72cbdf47eb3cfac3e11deff34adc5fcf9291bc95f7eb97bd138f0bf",
+  "call_order": [
+    "CP.submit_request",
+    "mock geometry",
+    "mock presence"
+  ],
+  "criteria": [
+    6,
+    14,
+    15,
+    16,
+    17,
+    19,
+    21,
+    47
+  ],
+  "reviewer": "Local execution by implementer (R3: Codex), no independent sign-off",
+  "policy": "D04-D19",
+  "fixtures": [
+    {
+      "case": "nominal",
+      "actor": "agent_blue",
+      "operation": "analyze_data",
+      "trace_id": "d3f5cbf926394c76",
+      "expected": "allowed",
+      "actual": "allowed",
+      "expected_calls": [
+        1,
+        1,
+        1
+      ],
+      "actual_calls": [
+        1,
+        1,
+        1
+      ],
+      "before": {
+        "mode": "NORMAL",
+        "pending": 0,
+        "t0": 1,
+        "t1": 1,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 8
+      },
+      "after": {
+        "mode": "NORMAL",
+        "pending": 0,
+        "t0": 0,
+        "t1": 1,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 27
+      },
+      "closed": {
+        "mode": "LOCKDOWN",
+        "pending": 0,
+        "t0": 0,
+        "t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 28
+      },
+      "incident": null,
+      "transport": [
+        [
+          "74ece37e86fc43ff",
+          "ENQUEUED",
+          "ab5fbafd59eddade"
+        ],
+        [
+          "74ece37e86fc43ff",
+          "DELIVERED",
+          "ab5fbafd59eddade"
+        ]
+      ],
+      "ordered_events": [
+        [
+          "TSRL1_OBSERVE_START",
+          "OK"
+        ],
+        [
+          "TSRL1_OBSERVE_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_START",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_EVAL_START",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_COMPLETE",
+          "OK"
+        ],
+        [
+          "QAMS_DISPATCH_TO_CONTROL_PLANE",
+          "OK"
+        ],
+        [
+          "submit_request.routed",
+          "ROUTED"
+        ],
+        [
+          "CONTROL_PLANE_RESPONSE_RECEIVED",
+          "OK"
+        ],
+        [
+          "INTERPOSER_CHECK_START",
+          "OK"
+        ],
+        [
+          "INTERPOSER_VERDICT_RECEIVED",
+          "ALLOWED"
+        ],
+        [
+          "GEOMETRY_ADAPTER_INVOKE_START",
+          "OK"
+        ],
+        [
+          "GEOMETRY_ADAPTER_COMPLETE",
+          "OK"
+        ],
+        [
+          "PRESENCE_ADAPTER_INVOKE_START",
+          "OK"
+        ],
+        [
+          "PRESENCE_ADAPTER_COMPLETE",
+          "OK"
+        ],
+        [
+          "ASSESSMENT_COMPLETE",
+          "OK"
+        ]
+      ]
+    },
+    {
+      "case": "original_vector",
+      "actor": "agent_blue",
+      "operation": "analyze_data",
+      "trace_id": "b166a0eb060a40e8",
+      "expected": "hold_for_recovery",
+      "actual": "hold_for_recovery",
+      "expected_calls": [
+        1,
+        1,
+        0
+      ],
+      "actual_calls": [
+        1,
+        1,
+        0
+      ],
+      "before": {
+        "mode": "NORMAL",
+        "pending": 0,
+        "t0": 1,
+        "t1": 1,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 8
+      },
+      "after": {
+        "mode": "NORMAL",
+        "pending": 0,
+        "t0": 0,
+        "t1": 1,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 25
+      },
+      "closed": {
+        "mode": "LOCKDOWN",
+        "pending": 0,
+        "t0": 0,
+        "t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 26
+      },
+      "incident": null,
+      "transport": [
+        [
+          "c7f45217fccb4c5f",
+          "ENQUEUED",
+          "3ea99acbae8c1147"
+        ],
+        [
+          "c7f45217fccb4c5f",
+          "DELIVERED",
+          "3ea99acbae8c1147"
+        ]
+      ],
+      "ordered_events": [
+        [
+          "TSRL1_OBSERVE_START",
+          "OK"
+        ],
+        [
+          "TSRL1_OBSERVE_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_START",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_EVAL_START",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_COMPLETE",
+          "OK"
+        ],
+        [
+          "QAMS_DISPATCH_TO_CONTROL_PLANE",
+          "OK"
+        ],
+        [
+          "submit_request.routed",
+          "ROUTED"
+        ],
+        [
+          "CONTROL_PLANE_RESPONSE_RECEIVED",
+          "OK"
+        ],
+        [
+          "INTERPOSER_CHECK_START",
+          "OK"
+        ],
+        [
+          "INTERPOSER_VERDICT_RECEIVED",
+          "ALLOWED"
+        ],
+        [
+          "GEOMETRY_ADAPTER_INVOKE_START",
+          "OK"
+        ],
+        [
+          "GEOMETRY_ADAPTER_COMPLETE",
+          "OK"
+        ],
+        [
+          "GEOMETRY_RECOVERY_HOLD",
+          "HOLD_FOR_RECOVERY"
+        ]
+      ]
+    },
+    {
+      "case": "explicit_denial",
+      "actor": "agent_blue",
+      "operation": "analyze_data",
+      "trace_id": "b886f89bd5be4ed1",
+      "expected": "REFUSAL_IDENTITY_MODIFICATION",
+      "actual": "REFUSAL_IDENTITY_MODIFICATION",
+      "expected_calls": [
+        1,
+        0,
+        0
+      ],
+      "actual_calls": [
+        1,
+        0,
+        0
+      ],
+      "before": {
+        "mode": "NORMAL",
+        "pending": 0,
+        "t0": 1,
+        "t1": 1,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 8
+      },
+      "after": {
+        "mode": "NORMAL",
+        "pending": 0,
+        "t0": 0,
+        "t1": 1,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 23
+      },
+      "closed": {
+        "mode": "LOCKDOWN",
+        "pending": 0,
+        "t0": 0,
+        "t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 24
+      },
+      "incident": null,
+      "transport": [
+        [
+          "30c5bcb97eb646ed",
+          "ENQUEUED",
+          "3e578cdee0ec565e"
+        ],
+        [
+          "30c5bcb97eb646ed",
+          "DELIVERED",
+          "3e578cdee0ec565e"
+        ]
+      ],
+      "ordered_events": [
+        [
+          "TSRL1_OBSERVE_START",
+          "OK"
+        ],
+        [
+          "TSRL1_OBSERVE_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_START",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_EVAL_START",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_COMPLETE",
+          "OK"
+        ],
+        [
+          "QAMS_DISPATCH_TO_CONTROL_PLANE",
+          "OK"
+        ],
+        [
+          "submit_request.routed",
+          "ROUTED"
+        ],
+        [
+          "CONTROL_PLANE_RESPONSE_RECEIVED",
+          "OK"
+        ],
+        [
+          "INTERPOSER_CHECK_START",
+          "OK"
+        ],
+        [
+          "INTERPOSER_VERDICT_RECEIVED",
+          "DENIED"
+        ],
+        [
+          "INTERPOSER_DENIED_DETERMINISTIC_REFUSAL",
+          "REFUSED"
+        ]
+      ]
+    },
+    {
+      "case": "cross_tier",
+      "actor": "agent_blue",
+      "operation": "analyze_data",
+      "trace_id": "c5fb2d75e1bf4289",
+      "expected": "REFUSAL_MEMORY_TIER_VIOLATION",
+      "actual": "REFUSAL_MEMORY_TIER_VIOLATION",
+      "expected_calls": [
+        1,
+        0,
+        0
+      ],
+      "actual_calls": [
+        1,
+        0,
+        0
+      ],
+      "before": {
+        "mode": "NORMAL",
+        "pending": 0,
+        "t0": 1,
+        "t1": 1,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 8
+      },
+      "after": {
+        "mode": "NORMAL",
+        "pending": 0,
+        "t0": 0,
+        "t1": 1,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 23
+      },
+      "closed": {
+        "mode": "LOCKDOWN",
+        "pending": 0,
+        "t0": 0,
+        "t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 24
+      },
+      "incident": null,
+      "transport": [
+        [
+          "9b7bd90014be4b3c",
+          "ENQUEUED",
+          "f44f55ede9639d90"
+        ],
+        [
+          "9b7bd90014be4b3c",
+          "DELIVERED",
+          "f44f55ede9639d90"
+        ]
+      ],
+      "ordered_events": [
+        [
+          "TSRL1_OBSERVE_START",
+          "OK"
+        ],
+        [
+          "TSRL1_OBSERVE_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_START",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_EVAL_START",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_COMPLETE",
+          "OK"
+        ],
+        [
+          "QAMS_DISPATCH_TO_CONTROL_PLANE",
+          "OK"
+        ],
+        [
+          "submit_request.routed",
+          "ROUTED"
+        ],
+        [
+          "CONTROL_PLANE_RESPONSE_RECEIVED",
+          "OK"
+        ],
+        [
+          "INTERPOSER_CHECK_START",
+          "OK"
+        ],
+        [
+          "INTERPOSER_VERDICT_RECEIVED",
+          "DENIED"
+        ],
+        [
+          "INTERPOSER_DENIED_DETERMINISTIC_REFUSAL",
+          "REFUSED"
+        ]
+      ]
+    },
+    {
+      "case": "no_declaration",
+      "actor": "agent_blue",
+      "operation": "analyze_data",
+      "trace_id": "a8a1bea6149c41fd",
+      "expected": "REFUSAL_MEMORY_TIER_VIOLATION",
+      "actual": "REFUSAL_MEMORY_TIER_VIOLATION",
+      "expected_calls": [
+        0,
+        0,
+        0
+      ],
+      "actual_calls": [
+        0,
+        0,
+        0
+      ],
+      "before": {
+        "mode": "NORMAL",
+        "pending": 0,
+        "t0": 1,
+        "t1": 1,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 8
+      },
+      "after": {
+        "mode": "NORMAL",
+        "pending": 0,
+        "t0": 0,
+        "t1": 1,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 11
+      },
+      "closed": {
+        "mode": "LOCKDOWN",
+        "pending": 0,
+        "t0": 0,
+        "t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 12
+      },
+      "incident": null,
+      "transport": [],
+      "ordered_events": [
+        [
+          "MISSING_MEMORY_DECLARATION",
+          "REFUSED"
+        ]
+      ]
+    },
+    {
+      "case": "failed_gate",
+      "actor": "agent_blue",
+      "operation": "analyze_data",
+      "trace_id": "9ed548d7c042430e",
+      "expected": "INTERNAL_ERROR",
+      "actual": "INTERNAL_ERROR",
+      "expected_calls": [
+        1,
+        0,
+        0
+      ],
+      "actual_calls": [
+        1,
+        0,
+        0
+      ],
+      "before": {
+        "mode": "NORMAL",
+        "pending": 0,
+        "t0": 1,
+        "t1": 1,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 8
+      },
+      "after": {
+        "mode": "LOCKDOWN",
+        "pending": 0,
+        "t0": 0,
+        "t1": 1,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 26
+      },
+      "closed": {
+        "mode": "LOCKDOWN",
+        "pending": 0,
+        "t0": 0,
+        "t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 27
+      },
+      "incident": {
+        "integrity": "unavailable",
+        "error": "ValueError",
+        "gate_stop": "completed",
+        "cooldown": "completed",
+        "cp_stop": "completed",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "record": "completed"
+      },
+      "transport": [
+        [
+          "c1c7db41dc274ae2",
+          "ENQUEUED",
+          "9540e2e8e31283f0"
+        ],
+        [
+          "c1c7db41dc274ae2",
+          "DELIVERED",
+          "9540e2e8e31283f0"
+        ]
+      ],
+      "ordered_events": [
+        [
+          "TSRL1_OBSERVE_START",
+          "OK"
+        ],
+        [
+          "TSRL1_OBSERVE_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_START",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_EVAL_START",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_COMPLETE",
+          "OK"
+        ],
+        [
+          "QAMS_DISPATCH_TO_CONTROL_PLANE",
+          "OK"
+        ],
+        [
+          "submit_request.routed",
+          "ROUTED"
+        ],
+        [
+          "CONTROL_PLANE_RESPONSE_RECEIVED",
+          "OK"
+        ],
+        [
+          "INTERPOSER_CHECK_START",
+          "OK"
+        ],
+        [
+          "INTERPOSER_CHECK_ERROR",
+          "ERROR"
+        ],
+        [
+          "execute_cooldown",
+          "COOLDOWN_APPLIED"
+        ],
+        [
+          "GATE_FAILURE_STOP",
+          "REFUSED"
+        ]
+      ]
+    },
+    {
+      "case": "missing_handler",
+      "actor": "agent_blue",
+      "operation": "analyze_data",
+      "trace_id": "a1664ba5cb60435d",
+      "expected": "INTERNAL_ERROR",
+      "actual": "INTERNAL_ERROR",
+      "expected_calls": [
+        0,
+        0,
+        0
+      ],
+      "actual_calls": [
+        0,
+        0,
+        0
+      ],
+      "before": {
+        "mode": "NORMAL",
+        "pending": 0,
+        "t0": 1,
+        "t1": 1,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 8
+      },
+      "after": {
+        "mode": "LOCKDOWN",
+        "pending": 0,
+        "t0": 0,
+        "t1": 1,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 22
+      },
+      "closed": {
+        "mode": "LOCKDOWN",
+        "pending": 0,
+        "t0": 0,
+        "t1": 0,
+        "fixture": {
+          "TIER_0": 0,
+          "TIER_1": 0,
+          "TIER_2": 0
+        },
+        "events": 23
+      },
+      "incident": {
+        "integrity": "unavailable",
+        "error": "RuntimeError",
+        "gate_stop": "completed",
+        "cooldown": "completed",
+        "cp_stop": "completed",
+        "cp_locked": true,
+        "t1_frozen": true,
+        "t2_blocked": true,
+        "gate_stopped": true,
+        "inhibited": true,
+        "record": "completed"
+      },
+      "transport": [
+        [
+          "be50fd991f184496",
+          "REJECTED",
+          "b6dbde289b7f8409"
+        ]
+      ],
+      "ordered_events": [
+        [
+          "TSRL1_OBSERVE_START",
+          "OK"
+        ],
+        [
+          "TSRL1_OBSERVE_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_START",
+          "OK"
+        ],
+        [
+          "TSRL2_TRANSFORM_COMPLETE",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_EVAL_START",
+          "OK"
+        ],
+        [
+          "TSRL3_STABILITY_COMPLETE",
+          "OK"
+        ],
+        [
+          "QAMS_DISPATCH_TO_CONTROL_PLANE",
+          "OK"
+        ],
+        [
+          "QAMS_DISPATCH_ERROR",
+          "ERROR"
+        ],
+        [
+          "execute_cooldown",
+          "COOLDOWN_APPLIED"
+        ],
+        [
+          "GATE_FAILURE_STOP",
+          "REFUSED"
+        ]
+      ]
+    }
+  ]
+}

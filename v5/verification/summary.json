@@ -1,0 +1,22 @@
+{
+  "groups": 44,
+  "status": {
+    "MATCH": 40,
+    "WITHHELD": 4
+  },
+  "local_coverage": {
+    "Reference observation": 20,
+    "Supplemental observation": 4,
+    "No experiment": 4,
+    "Detached negative control": 2,
+    "Return simulation": 14
+  },
+  "unresolved": {
+    "S05": "M3: no approved excursion and re-entry fixture or path rule.",
+    "S06": "M3: no approved in-domain start with an inadmissible endpoint. N03 starts outside.",
+    "S07": "M5: no approved cancellation signal, termination evidence or bound.",
+    "S08": "M5: no approved duration, callback execution boundary or late-output policy."
+  },
+  "integration": "No protected state target. No positive acceptance decisions.",
+  "canonical_sha256": "3d47e74e776b19a8265dec5812d591d96078abf702214a0a64e950b9213baadb"
+}

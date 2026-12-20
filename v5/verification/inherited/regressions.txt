@@ -1,0 +1,28 @@
+test_R22_controls (__main__.Boundary.test_R22_controls) ... ok
+test_R22_independent_witness (__main__.Boundary.test_R22_independent_witness) ... ok
+test_R23_correlator_reference (__main__.Boundary.test_R23_correlator_reference) ... ok
+test_R23_missing_gate (__main__.Boundary.test_R23_missing_gate) ... ok
+test_R23_return_detachment (__main__.Boundary.test_R23_return_detachment) ... ok
+test_R23_structural_fields (__main__.Boundary.test_R23_structural_fields) ... ok
+test_R24_priority_and_null (__main__.Boundary.test_R24_priority_and_null) ... ok
+test_R25_projection_edges (__main__.Boundary.test_R25_projection_edges) ... ok
+test_R26_descriptive_only (__main__.Boundary.test_R26_descriptive_only) ... ok
+test_R45_inventory_only (__main__.Boundary.test_R45_inventory_only) ... ok
+test_R46_no_baseline_change (__main__.Boundary.test_R46_no_baseline_change) ... ok
+test_B04_prerequisite (__main__.HostControls.test_B04_prerequisite) ... ok
+test_D17_lifetimes (__main__.HostControls.test_D17_lifetimes) ... ok
+test_L01_L03_L04 (__main__.HostControls.test_L01_L03_L04) ... ok
+test_R29_R32_observed_challenges (__main__.Units.test_R29_R32_observed_challenges) ... ok
+test_R29_fixed_catalog (__main__.Units.test_R29_fixed_catalog) ... ok
+test_R30_host_actions (__main__.Units.test_R30_host_actions) ... ok
+test_R30_no_false_confirmation (__main__.Units.test_R30_no_false_confirmation) ... ok
+test_R31_compound_and_invalid (__main__.Units.test_R31_compound_and_invalid) ... ok
+test_R31_six_reports (__main__.Units.test_R31_six_reports) ... ok
+test_R32_dispute_without_vote (__main__.Units.test_R32_dispute_without_vote) ... ok
+test_R32_invalid_and_replay (__main__.Units.test_R32_invalid_and_replay) ... ok
+test_R33_each_failure (__main__.Units.test_R33_each_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.130s
+
+OK
