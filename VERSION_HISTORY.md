@@ -1,5 +1,12 @@
 # Stability Engine Version History
 
+## v5.0.0-preview.1 · First anniversary technical preview
+
+Target 21 December 2026. This is a research prototype for evaluation. Phase One R3 covers B00 to B03. Phase Two Checkpoint 1 covers bounded B04 and B05 experiments. Checkpoint 2 records an offline B06 study. The [current roadmap](Roadmap.md) and [decision guide](v5/docs/ARCHITECTURE.md) govern the preview.
+
+The material below preserves the prior repository history, including the former planned v5.0 scope, counts, status statements and collaborator terminology. Those plans are historical. The preview does not claim the entire consolidation release.
+
+
 ## Lineage
 
 Stability Engine evolved from Sentinel Vector, an earlier cybersecurity-first multi-agent orchestration architecture. Sentinel Vector exposed a deeper systems problem: agents were not only failing because of hostile inputs, but because the runtime environment lacked hard structural constraints for identity, memory, capability, geometry, and continuity.

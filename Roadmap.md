@@ -1,67 +1,18 @@
-# 🛣️ Sentinel Vector Roadmap
+# Stability Engine roadmap
 
-**Version:** 0.1 (2025-09-01)  
-**Author:** ZeroGray Ops
+## December 2026 preview
 
----
+The milestone is a reproducible research handoff. Phase One R3 is closed at its local prototype boundary. Phase Two CP1 is accepted for its demonstrated fixtures. CP2 is the offline numerical study selected for this preview. Packaging the study does not approve any dependent policy.
 
-## 📌 Purpose
+| Area | What remains before expansion |
+|---|---|
+| B00 to B03 | Keep [24 full requirements](v5/coordination/Ratified_dispositions.csv) blocked. Preserve the distinction between local satisfaction and deferral. No further Phase One remediation cycle is scheduled. |
+| B04 | X14 and X26 leave drift response, recovery policy and mathematical interpretation unresolved. |
+| B05 | Safe mode, restoration authority, dissent policy and operational unit lifecycles require separate decisions. |
+| B06 | [M1 through M6](v5/correction/Decisions.md) remain open. S05 through S08 stay withheld. |
+| B07 | [Qualification planning](v5/docs/QUALIFICATION.md) only. Cilow is limited to persistent memory. URIEL-3b requires architectural and mathematical qualification. |
+| B08 | Deferred. No implementation, deployment date or activation is implied. |
 
-Sentinel Vector is a multi-agent security simulation framework.  
-**Goal:** Orchestrate Red / Blue / Green / Purple agents to run attack, defense, recon, and coordination in one structured pipeline.
+The historical Presence Engine backend is retired from the active roadmap. Its mock remains only for lineage and regression replay. Unassigned obligations remain with the owner for disposition.
 
----
-
-## 🔄 Phases
-
-**1. Stub CLI (✅ Current)**  
-- Implemented `sv_cli.py` with argparse.
-- Supports role-based subcommands: `attack`, `detect`, `recon`, `report`.
-- Outputs logs, stub JSON artifacts, and Markdown reports.
-- Clear `# TODO` hooks for AI integration.
-
-**2. Simulation Expansion (⏳ Next)**  
-- Expand stubs into richer fake outputs using Codex or similar tooling.
-- Each role simulates realistic but safe activity:
-  - Red → fake SQL injection payloads.
-  - Blue → detection sweeps, anomaly tagging.
-  - Green → DNS/WHOIS recon stubs.
-  - Purple → consolidate into structured report.
-
-**3. Pipeline Wiring**  
-- Replace stub calls with existing Sentinel Vector modules:
-  - `modules/recon/`
-  - `modules/analyze/`
-  - `modules/report/`
-- Connect CLI to `pipeline/etl.py`, `ioc_normalize.py`, `render_md.py`, etc.
-- Artifacts flow into `cases/` with hash manifests and audit logs.
-
-**4. AI Agent Integration**  
-- Plug AI models into role hooks:
-  - Red Agents: simulate attack vectors + payload generation.
-  - Blue Agents: parse logs, flag anomalies, suggest defenses.
-  - Green Agents: run OSINT sweeps, normalize IOCs.
-  - Purple Agent: orchestrator; consolidate findings, generate reports.
-
-**5. Production Hardening**  
-- Add profiles for lab, default, and hardened deployments.
-- Ensure encrypted vault storage for evidence.
-- Expand reporting into executive + technical templates.
-- Add CI/CD tests (`tests/unit`, `tests/integration`).
-
----
-
-## 📂 Milestone Outputs
-
-- **Cases:** Structured per-date folders, with artifacts + notes.
-- **Reports:** Markdown + PDF bundles.
-- **Audit:** JSON logs with timestamps + SHA256 manifest.
-
----
-
-## 🚀 Vision
-
-Sentinel Vector evolves from a CLI stub into a multi-agent simulation lab, powered by AI and structured pipelines.  
-**Final goal:** Provide companies and teams with safe, repeatable red/blue/purple exercises to test defenses and strengthen detection.
-
-docs: add roadmap and strategic vision
+Next review concerns the preview files and publication scope. Any future implementation needs separate authorization. The [previous roadmap](https://github.com/CypherGenesisSignal/Stability-Engine/blob/1bd31752429a67ccb5afdfeef9de42a00373610e/Roadmap.md) is historical.
