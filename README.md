@@ -2,6 +2,8 @@
 
 Multi-agent runtime constraint framework for structural integrity, invariant enforcement, and controlled execution.
 
+**First Anniversary Technical Preview (21 December 2026):** [v5.0.0-preview.1](https://github.com/CypherGenesisSignal/Stability-Engine/releases/tag/v5.0.0-preview.1) is now available as a research prototype for independent technical evaluation. See the [preview README](https://github.com/CypherGenesisSignal/Stability-Engine/blob/v5.0.0-preview.1/README.md) for the implementation, reproduction instructions, evidence, and limitations. The default branch (`main`) retains the established v4.x baseline; the preview is maintained separately on `v5.0-dev`.
+
 ## Project Status
 
 Stability Engine is a deterministic runtime-constraint architecture for multi-agent AI systems. It governs the environment agents operate within rather than tuning agent behavior. Its core concern is preserving structural continuity across identity, capability, memory, geometry, and execution.
@@ -11,9 +13,9 @@ The current public implementation line is:
 - **v4.0** - contract-defined architecture and runnable demo baseline
 - **v4.1** - hostile-audited structural baseline with critical runtime-path remediation
 - **v4.2** - released Integrity Unit holonomic drift correction prototype
-- **v5.0** - planned future consolidation release
+- **v5.0.0-preview.1** - first-anniversary research prototype / technical preview, covering accepted checkpoints B00–B06
 
-The repository contains historical Sentinel Vector code, the standalone v4.2 Integrity Unit correction prototype, and a working copy of the latest v4.1 runtime scaffold with bounded v4.2 contract enforcement changes under `runtime/sentinel_vector_demo`.
+The `main` branch contains historical Sentinel Vector code, the standalone v4.2 Integrity Unit correction prototype, and a working copy of the v4.1 runtime scaffold with bounded v4.2 contract enforcement changes under `runtime/sentinel_vector_demo`.
 
 The project is not integration-ready, production-ready, adversarially hardened, cryptographically enforced, or hardware-isolated.
 
@@ -29,7 +31,7 @@ Joe Kasper approved the consolidated structural contract, including Clauses 15.1
 
 The contract preserves transaction-scoped Human Prime authority, separates audit evidence from agent recall, and keeps numerical convergence separate from execution permission. Approval of the contract does not certify runtime conformance. Clause 15.4 requires explicit numerical acceptance and failure-handling choices before integration; it does not select those choices.
 
-Joe confirmed the uploaded v4.1 scaffold as the latest runtime. Its working copy and source provenance are now included under `runtime/`. The historical release files remain unchanged. See the conformance document for implemented changes and open integration work.
+For the v4.x baseline, Joe confirmed the uploaded v4.1 scaffold as the runtime reference. Its working copy and source provenance are now included under `runtime/`. The historical release files remain unchanged. See the conformance document for implemented changes and open integration work.
 
 ## Architecture
 
@@ -101,9 +103,9 @@ The published release is available at [Zenodo DOI 10.5281/zenodo.21752941](https
 
 See the [v4.2 release documentation](releases/v4.2/SEv4.2_01_README.md) for the complete bounded scope, maturity posture, adapter boundary, manifest, and validation evidence.
 
-## Current Maturity
+## v4.x Baseline Maturity
 
-The findings below describe the inherited release scope. The working runtime now rejects symbolic Tier 2 authorization, requires explicit memory direction, fixes geometry binding per instance, and separates operational evidence from agent memory. See [runtime notes](runtime/sentinel_vector_demo/README.md) for precise behavior and remaining gaps.
+The findings below describe the inherited release scope on `main`, not the v5.0 technical preview. The working runtime now rejects symbolic Tier 2 authorization, requires explicit memory direction, fixes geometry binding per instance, and separates operational evidence from agent memory. See [runtime notes](runtime/sentinel_vector_demo/README.md) for precise behavior and remaining gaps.
 
 ### Reported release implementation scope
 
@@ -172,7 +174,7 @@ Stability Engine releases are scoped by what the artifact actually earns.
 
 - **v4.1** remains the hostile-audited structural baseline after remediation of critical live runtime paths.
 - **v4.2** is the published, narrow Integrity Unit holonomic drift correction prototype increment. It does not claim completed Integrity Unit or URIEL-3b integration.
-- **v5.0** remains reserved for future repository normalization, broader operational-unit implementation, collaborator interface consolidation, expanded runtime integration, and renewed hostile audit.
+- **v5.0.0-preview.1** is the published research prototype covering B00–B06, with bounded local experiments and offline numerical characterization. It does not claim production readiness, live correction, positive Tier 2 activation, or qualified external integrations.
 
 ## What This Project Is Not
 
